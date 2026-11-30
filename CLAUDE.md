@@ -18,6 +18,8 @@ harjoitteet/
   harjoite-laadinta/        # uuden harjoitteen laatiminen
   harjoituspaiva-kokoaminen/# harjoituspäivän kokoaminen pankista
   harjoitekaavio/           # kenttäkaaviot (tyyli D)
+  harjoituspaiva-pdf/       # harjoituspäivän suunnitelma A4-PDF:ksi
+  harjoitusviikko-pdf/      # harjoitusviikon suunnitelma A4-PDF:ksi
 schema/harjoite.schema.json # frontmatterin rakenne
 tools/tarkista.py           # tarkistus (ajetaan myös GitHub Actionsissa)
 tools/kaavio.py             # kaaviokirjasto (tyyli D)
