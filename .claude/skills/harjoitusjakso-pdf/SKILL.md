@@ -200,14 +200,16 @@ def etusivu(j, vari):
                      f"<span class='muted'>{w['pelin_keskus']} · {w['painopiste']}</span></td></tr>" for w in vkt)
         lohkot = "".join(f"<div class='lohko' style='border-color:{tumma}'><div class='lo' style='color:{tumma}'>{nimi}</div>{a[k]}</div>"
                          for k, nimi in LOHKOT if a.get(k))
+        vp = f"<div class='vp'><b>Vastinpari:</b> {a['vastinpari']}</div>" if a.get("vastinpari") else ""
         kortit += f"""<div class='kortti' style='border-color:{tumma};background:{vaalea}'>
 <div class='ots' style='background:{tumma}'>{a['nimi']}<br><span>{a['viikot']}</span></div>
-<div class='sis'><div>{a['kuvaus']}</div>{f"<div class='vp'><b>Vastinpari:</b> {a['vastinpari']}</div>" if a.get('vastinpari') else ''}
+<div class='sis'><div>{a['kuvaus']}</div>{vp}
 <div class='lohko' style='border-color:{tumma}'><div class='lo' style='color:{tumma}'><span class='star'>★</span> Pääharjoitteet</div><table class='pa'>{pa}</table></div>
 {lohkot}</div></div>"""
+    mit = f"<br><b>Mittarit:</b> {j['mittarit']}" if j.get("mittarit") else ""
     ajat = "".join(f"<div><b>{h['aika']}</b><br>{h['paikka']}</div>" for h in j["harjoitukset"])
     return f"""<h1>{j['otsikko']}</h1><div class='sub'>{j['alaotsikko']}</div>
-<div class='tavoite'><b>Jakson tavoite:</b> {j['tavoite']}{f"<br><b>Mittarit:</b> {j['mittarit']}" if j.get('mittarit') else ''}</div>
+<div class='tavoite'><b>Jakson tavoite:</b> {j['tavoite']}{mit}</div>
 <div class='kortit'>{kortit}</div><div class='ajat'>{ajat}</div>
 <ul class='huom'>{li(j.get('huomiot', []))}</ul>"""
 
