@@ -5,7 +5,7 @@ description: "Laadi jalkapallojoukkueen usean viikon harjoitusjakso harjoitepank
 
 # Harjoitusjakso PDF:ksi
 
-Tuottaa vaakasuuntaisen A4-PDF:n usean viikon harjoitusjaksosta: sivulla 1 jakson tavoite ja kortti jokaisesta alavaiheesta, sen jälkeen viikot rullaavina riveinä ylhäältä alas (4 viikkoa sivulla). PDF on **suunnitelmataso**: siinä ei ole harjoitesivuja. Viikon tarkka suunnitelma tehdään `harjoitusviikko-pdf`-skillillä jakson rivin pohjalta. Harjoitteet haetaan **aina harjoitepankista**.
+Tuottaa vaakasuuntaisen A4-PDF:n usean viikon harjoitusjaksosta: sivulla 1 jakson tavoite ja kortti jokaisesta alavaiheesta viikkokortteineen, sen jälkeen jokaisen viikon sisältö ylhäältä alas (2 viikkoa sivulla). Harjoituspäiviä ei toisteta viikoittain, koska ne ovat valmentajille tuttuja. PDF on **suunnitelmataso**: siinä ei ole harjoitesivuja. Viikon tarkka suunnitelma tehdään `harjoitusviikko-pdf`-skillillä viikon sisällön pohjalta. Harjoitteet haetaan **aina harjoitepankista**.
 
 ## 1. Kysy lähtötiedot
 
@@ -25,7 +25,7 @@ Poimi pyynnöstä se, mikä on jo annettu. **Kysy loput yhdellä kertaa ennen su
 
 **Kysy tarvittaessa** (kun asia tulee esiin tai vastauksissa on aukko):
 - **Psyykkiset teemat ja puhesäännöt:** onko seuralla tai valmentajalla omat. Muuten skill ehdottaa ne.
-- **Vaihtuva viikkorytmi:** vaihtuuko harjoituspaikka tai -aika kesken jakson (esim. sali → kenttä). Merkitse muutos niiden viikkojen soluihin (`paikka`).
+- **Vaihtuva viikkorytmi:** vaihtuuko harjoituspaikka tai -aika kesken jakson (esim. sali → kenttä). Kerro muutos niiden viikkojen tavoitteessa ja sovita harjoitteet paikkaan.
 - **Pääharjoite ilman `variaatiot.md`:tä:** kerro käyttäjälle, ettei helpotus- ja vaikeutustasoja ole pankissa, ja kysy, käytetäänkö harjoitetta perusmuodossa koko viikon vai valitaanko toinen. Älä keksi tasoja.
 
 Kerro vastauksessa, mitä oletuksia käytettiin.
@@ -50,36 +50,38 @@ git clone --depth 1 https://github.com/sibulius/futisvalmennus.git
 - **Peräkkäiset lohkot + yhdistävä viikko:** viimeinen viikko on yhdistävä viikko, jossa kaikki alavaiheet ovat samassa harjoitteessa tai harjoituksessa. Muut viikot jaetaan alavaiheille tasan; ylimääräiset viikot annetaan ensimmäisille alavaiheille. Esim. 8 viikkoa ja 3 alavaihetta → 3 + 2 + 2 + 1 yhdistävä, 8 viikkoa ja 2 alavaihetta → 4 + 3 + 1.
 - Jos jaksossa on alle 2 viikkoa alavaihetta kohden, kerro siitä käyttäjälle ja ehdota vähemmän alavaiheita tai pidempää jaksoa.
 - **Lohkon sisällä** pelin keskus kasvaa viikko viikolta: 1v1 → 2v1 → 2v2 → 3v2/3v3. Kahden viikon lohkossa 1v1–2v1 → 2v2–3v3.
-- **Viikon pääharjoite:** valitse jokaiselle viikolle yksi pankin harjoite, joka vastaa viikon alavaihetta ja pelin keskusta. Se toistuu **viikon jokaisessa harjoituksessa**, jotta pelaajat oppivat sen säännöt ja pääsevät keskittymään sisältöön. Pääharjoite vaikeutuu viikon aikana sen `variaatiot.md`:n mukaan: 3 harjoitusta → helpotus → perusmuoto → vaikeutus, 2 harjoitusta → perusmuoto → vaikeutus, 4 harjoitusta → helpotus → perusmuoto → perusmuoto → vaikeutus.
-- **Tukevat harjoitteet** (1–2 per harjoitus) valmistavat pääharjoitteeseen tai laajentavat sitä: viikon alussa pienempi pelin keskus tai tekniikka/orientaatio (esim. 1v1 ennen 2v2-pääharjoitetta), viikon lopussa laajempi tai pelinomaisempi (esim. 3v3 tai peli). Pääharjoite ja tukevat harjoitteet ovat harjoituspäivän rastit ja orientaatio `harjoitusviikko-pdf`:n rakenteessa.
+- **Viikon pääharjoite:** valitse jokaiselle viikolle yksi pankin harjoite, joka vastaa viikon alavaihetta ja pelin keskusta. Se toistuu **viikon jokaisessa harjoituksessa**, jotta pelaajat oppivat sen säännöt ja pääsevät keskittymään sisältöön. Viikkosuunnitelmassa pääharjoite vaikeutuu viikon aikana sen `variaatiot.md`:n mukaan (helpotus → perusmuoto → vaikeutus); jakson PDF:ssä näytetään vain harjoitteen nimi.
+- **Tukevat harjoitteet** (yhteensä 2–4 viikossa) jaetaan **valmistaviin** (pienempi pelin keskus tai tekniikka/orientaatio, esim. 1v1 ennen 2v2-pääharjoitetta) ja **laajentaviin** (laajempi tai pelinomaisempi, esim. 3v3 tai peli). Ne ovat harjoituspäivien rastit ja orientaatio `harjoitusviikko-pdf`:n rakenteessa.
 - Sovita harjoitteet paikkaan: salissa pienemmät alueet, ison maalin ja maalivahdin harjoitteet halliin tai kentälle.
 - **Tukeva harjoite enintään kerran viikossa** (pääharjoite on ainoa, joka toistuu viikon sisällä). Edellisen viikon pääharjoite sopii seuraavan viikon tukevaksi harjoitteeksi. Jakson aikana sama harjoite saa toistua, kun se on eri viikolla ja vaikeutettuna (merkitse "(vaikeutus)").
 - **Puuttuva harjoite:** jos pankista ei löydy sopivaa harjoitetta, kirjoita soluun kursiivilla esim. `<i>Pankista puuttuu 3v3-viimeistely</i>` äläkä keksi harjoitetta tilalle. Luettele aukot yhteenvedon huomioissa.
-- **Fysiikka, tekniikka ja psyykkinen jokaiselle alavaiheelle** (myös yhdistävälle viikolle), kukin 1–2 lauseella:
+- **Viikon tavoite ja mittarit:** tavoite 2–3 lauseella (mitä pelaajat osaavat viikon lopussa, miten viikko etenee); mittarit 1–2 havaittavaa asiaa, yleensä pääharjoitteen onnistumisen mittarista.
+- **Roolit ja avainasiat:** 3–5 roolia (1H, 2H, 3H, 1P, 2P, 3P tai harjoitteen erityisrooli, esim. päätypelaaja, kiinteä hyökkääjä, maalivahti) ja kullekin 1–2 avainasiaa, pääasiassa pääharjoitteen valmennuspisteistä. Puolustajien avainasiat kuvaavat alavaiheen vastinparia (`sanasto.yml`:n `vastinpari`).
+- **Fysiikka, tekniikka, psyykkinen ja puhesääntö jokaiselle viikolle**, kukin 1 lauseella:
   - *Fysiikka:* alavaihetta tukeva ominaisuus `sanasto.yml`:n fysiikka-alavaiheista (nopeus, ketteryys, voima, kestävyys) + 1–2 pankin fysiikka- tai alkulämmittelyharjoitetta kursiivilla. Esim. rakentaminen → ketteryys, murtautuminen → nopeus.
   - *Tekniikka:* alavaiheen ydintaito tekniikka-alavaiheista (esim. vastaanotto, havainnointi, kuljettaminen, ohittaminen, laukominen) + 1–2 pankin tekniikkaharjoitetta kursiivilla. Nämä sopivat orientaatioksi.
   - *Psyykkinen:* yksi teema, esim. rohkeus pyytää palloa, uskallus yrittää uudelleen, rauhallisuus maalin edessä, kommunikointi (puhesääntö) tai itsearviointi.
-  - Psyykkisiä teemoja ei ole sanastossa: ne ovat ehdotuksia, jotka kerrotaan käyttäjälle muokattaviksi. Jos käyttäjä antaa omat teemat, käytä niitä.
-- **Vastinpari:** kerro jokaisen alavaiheen kortissa sen vastinpari `sanasto.yml`:stä (`vastinpari`, esim. murtautuminen ↔ syvyyden puolustaminen) ja mitä puolustajat (tai hyökkääjät) harjoittelevat samoissa harjoitteissa 1 lauseella. Vastinpari ei muuta harjoitteiden valintaa.
-- **Ottelu- ja lomaviikot:** ottelua edeltävä harjoitus kevyempi; lomaviikolla solun painopisteeksi "Loma" tai "Ei harjoitusta" eikä pääharjoitetta. Lyhentynyt viikko ei siirrä alavaiheiden lohkoja, ellei käyttäjä halua.
+  - *Puhesääntö:* lyhyt huuto, joka liittyy viikon teemaan (esim. "Käänny!", "Syvälle!", "Laukaise!").
+  - Psyykkisiä teemoja ja puhesääntöjä ei ole sanastossa: ne ovat ehdotuksia, jotka kerrotaan käyttäjälle muokattaviksi. Jos käyttäjä antaa omat, käytä niitä.
+- **Ottelu- ja lomaviikot:** kerro ne viikon tavoitteessa (esim. "Ottelu la – to:n harjoitus kevyempi"); lomaviikolla tavoitteeksi "Loma" ilman harjoitteita. Lyhentynyt viikko ei siirrä alavaiheiden lohkoja, ellei käyttäjä halua.
 - Yhdistävän viikon viimeisessä harjoituksessa jakson mittarit (esim. maalit, läpimurrot, onnistuneet avaukset pelinomaisessa pelissä).
 
 ## 4. Sisältö
 
 **Sivu 1 – alavaihekortit**
 - Otsikko: "Harjoitusjakso N (vk A–B / vvvv) – Päävaihe".
-- Alaotsikko: Päävaihe · Alavaiheet · Kesto (viikot, harjoitusten määrä) · Pelaajat.
-- **Jakson tavoite** 1–2 lauseella: mitä joukkue osaa jakson lopussa ja miten jakso etenee. Samaan laatikkoon **Mittarit** (2–3).
-- Alaotsikossa myös ikäluokka, maalivahdit ja valmentajien määrä.
-- **Kortti per alavaihe** (vierekkäin, yhdistävä viikko viimeisenä, skripti värittää): nimi ja viikot, tavoite `sanasto.yml`:stä, vastinpari, **★ Pääharjoitteet** viikoittain (nimi, pelin keskus, viikon painopiste) sekä lohkot **Fysiikka**, **Tekniikka** ja **Psyykkinen**.
-- **Harjoitukset joka viikko** korttien alla: päivä ja kellonaika, paikka ja koko.
-- Enintään 2 huomiota (pankin aukot, paikkojen erityispiirteet, ottelut). Kortin tekstit lyhyiksi, jotta sivu mahtuu yhdelle sivulle.
+- Alaotsikko: Päävaihe · Alavaiheet · Kesto (viikot, harjoitusten määrä) · Ikä · Pelaajat ja MV · Valmentajat.
+- **Jakson tavoite** 1–2 lauseella ja samassa laatikossa **Mittarit** (2–3).
+- **Kortti per alavaihe** (vierekkäin, yhdistävä viikko viimeisenä, skripti värittää): nimi ja viikot, tavoite `sanasto.yml`:stä (1 lause) ja sen sisällä **viikkokortti jokaisesta alavaiheen viikosta nousevassa järjestyksessä**: viikko ja päivämäärät, viikon tavoite ja mittarit.
+- Enintään 2 huomiota korttien alla (pankin aukot, ottelut). Tekstit lyhyiksi, jotta sivu mahtuu yhdelle sivulle.
 
-**Sivut 2– – viikot**
-- Rivi per viikko, 4 viikkoa sivulla, rivit vuorotellen valkoinen ja vaaleanharmaa.
-- Vasen sarake: viikko ja päivämäärät, alavaihe (värimerkki), viikon painopiste (2–5 sanaa) ja pelin keskus (esim. "1v1–2v1").
-- Sarake per harjoituspäivä: ylimpänä korostettuna **★ pääharjoitteen nimi ja taso** (helpotus / perusmuoto / vaikeutus), sen alla päivän painopiste (esim. "2v1: syötä vai kuljeta") ja tukevat harjoitteet pankin nimillä (1–2 nimeä, erotin " · ").
-- Poikkeava paikka tai aika näkyy solun yläreunassa (`paikka`); ottelut ja lomat solun painopisteenä.
+**Sivut 2– – viikkojen sisältö (2 viikkoa sivulla)**, jokainen viikko taulukkona:
+1. Otsikkorivi (15 pt, alavaiheen värillä): viikko, päivämäärät, alavaihe, pelin keskus.
+2. **Viikon tavoite** omassa solussaan, korostettuna.
+3. Neljä solua: **Fysiikka · Tekniikka · Psyykkinen · Puhesääntö**.
+4. Kaksi yhtä leveää solua: vasemmalla **Harjoitteet** yksisarakkeisena taulukkona pelkillä nimillä järjestyksessä valmistavat → ★ pääharjoite (korostettu) → laajentavat; oikealla **Roolit ja avainasiat** rooli per rivi (hyökkääjät punaisella, puolustajat sinisellä).
+5. **Mittarit.**
+- Kaikki teksti otsikkoriviä lukuun ottamatta samalla fonttikoolla (8,8 pt).
 - Ei pelaajien nimiä, valmentajien nimiä eikä muita joukkuekohtaisia tietoja.
 
 ## 5. PDF:n tuottaminen
@@ -87,7 +89,7 @@ git clone --depth 1 https://github.com/sibulius/futisvalmennus.git
 1. Laske viikkojen päivämäärät Pythonilla: `datetime.date.fromisocalendar(vuosi, viikko, 1)` ja `(..., 7)` → muoto `11.1.–17.1.`.
 2. Kirjoita tiedot tiedostoon `jakso.json` (rakenne alla).
 3. Kirjoita alla oleva skripti tiedostoon `jaksosuunnitelma_pdf.py` ja aja: `pip install weasyprint --break-system-packages` ja `python jaksosuunnitelma_pdf.py jakso.json YYYY-JaksoN.pdf`.
-4. Tarkista: `pdfinfo` → sivumäärä = skriptin tulostama odotettu määrä (1 + viikot / 4 ylöspäin pyöristettynä). Jos sivuja on enemmän, etusivun kortit tai jokin viikkorivi ei mahdu: lyhennä niiden tekstiä. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
+4. Tarkista: `pdfinfo` → sivumäärä = skriptin tulostama odotettu määrä (1 + viikot / 2 ylöspäin pyöristettynä). Jos sivuja on enemmän, etusivun kortit tai jokin viikko ei mahdu: lyhennä tavoitteita, avainasioita tai mittareita. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
 5. Lähetä PDF käyttäjälle ja kerro lyhyesti: viikkojen jako alavaiheille, eteneminen, pankin aukot ja mitkä kohdat ovat omia lisäyksiä tai arvauksia (esim. painopisteiden muotoilu, mittarit, salin koko).
 
 ### jakso.json
@@ -99,52 +101,78 @@ git clone --depth 1 https://github.com/sibulius/futisvalmennus.git
  "alatunniste": "Harjoitusjakso 2 / 2027",
  "tavoite": "Joukkue vie pallon keskialueen linjojen läpi, murtautuu ... viimeinen viikko yhdistää kaikki.",
  "mittarit": "läpimurrot 1v1-tilanteista, onnistuneet syvyyssyötöt pelissä, laukaukset maalia kohti",
- "harjoitukset": [
-  {"aika": "Ti 18.00–19.00", "paikka": "Liikuntasali, n. 30 × 18 m – rastien alueet pienennetään", "paikka_lyhyt": "Liikuntasali (60 min)"},
-  {"aika": "To 17.30–19.00", "paikka": "Jalkapallohalli, n. 60 × 40 m", "paikka_lyhyt": "Jalkapallohalli (90 min)"}
- ],
  "alavaiheet": [
-  {"nimi": "Rakentaminen", "viikot": "vk 2–4",
-   "kuvaus": "Pallon vieminen linjojen läpi keskialueella, pelisuunnan ja painopisteen vaihto.",
-   "vastinpari": "Keskialueen puolustaminen: puolustajat sulkevat syöttölinjoja ja valitsevat riistohetken.",
-   "fysiikka": "Ketteryys: irtautuminen varjosta, suunnanmuutokset.<br><i>Suunnanmuutokset KPS, Sivulaukka KPS</i>",
-   "tekniikka": "Vastaanotto avoimella vartalolla, havainnointi ennen vastaanottoa.<br><i>Vastaanotot ympyrässä, Havainnointi värikartioilla</i>",
-   "psyykkinen": "Rohkeus pyytää palloa paineessa; puhe: \"Aikaa!\" / \"Käänny!\""},
-  {"nimi": "Yhdistävä viikko", "viikot": "vk 9", "yhdistava": true, "kuvaus": "Kaikki alavaiheet samassa harjoitteessa ...",
-   "fysiikka": "...", "tekniikka": "...", "psyykkinen": "..."}
+  {
+   "nimi": "Rakentaminen",
+   "viikot": "vk 2–4",
+   "kuvaus": "Pallon vieminen linjojen läpi keskialueella, pelisuunnan ja painopisteen vaihto."
+  },
+  {
+   "nimi": "Yhdistävä viikko",
+   "viikot": "vk 9",
+   "yhdistava": true,
+   "kuvaus": "Kaikki alavaiheet samassa harjoitteessa ..."
+  }
  ],
- "huomiot": ["<b>Pankin aukot:</b> 3v3-viimeistelyharjoite puuttuu (vk 8), merkitty kursiivilla viikkotaulukossa."],
- "viikkohuomiot": ["<b>★ Pääharjoite</b> toistuu viikon jokaisessa harjoituksessa (helpotus → perusmuoto → vaikeutus); <b>tukevat harjoitteet</b> valmistavat siihen tai laajentavat sitä. Viikon tarkka suunnitelma tehdään harjoitusviikko-pdf-skillillä."],
+ "huomiot": [
+  "<b>Pankin aukot:</b> 3v3-viimeistelyharjoite puuttuu (vk 8), merkitty kursiivilla."
+ ],
  "viikot": [
-  {"viikko": 2, "paivat": "11.1.–17.1.", "alavaihe": "Rakentaminen",
-   "painopiste": "Vapautuminen ja kääntyminen", "pelin_keskus": "1v1–2v2",
+  {
+   "viikko": 2,
+   "paivat": "11.1.–17.1.2027",
+   "alavaihe": "Rakentaminen",
+   "pelin_keskus": "1v1–2v2",
+   "tavoite": "Keskipelaajat irtautuvat puolustajan varjosta syöttölinjalle ja ottavat ensimmäisen kosketuksen avoimella vartalolla menosuuntaan. Viikon lopussa vapautuminen onnistuu myös, kun puolustajat saavat riistää.",
+   "fysiikka": "Ketteryys: lyhyet suunnanmuutokset irtautumisessa (<i>Suunnanmuutokset KPS</i>).",
+   "tekniikka": "Vastaanotto avoimella vartalolla molemmilla jaloilla, katse olan yli ennen vastaanottoa.",
+   "psyykkinen": "Rohkeus pyytää palloa myös paineessa.",
+   "puhesaanto": "\"Aikaa!\" / \"Käänny!\" vastaanottajalle.",
+   "valmistavat": [
+    "Selkä hyökkäyssuuntaan 1v1",
+    "Havainnointi värikartioilla"
+   ],
    "paaharjoite": "Vapautuminen varjosta 2v2",
-   "harjoitukset": [
-    {"painopiste": "1v1: vapaudu ja käänny", "paaharjoite": "helpotus", "tukiharjoitteet": "Selkä hyökkäyssuuntaan 1v1 · Havainnointi värikartioilla"},
-    {"painopiste": "2v2: varjosta vapaaksi", "paaharjoite": "vaikeutus", "tukiharjoitteet": "Pallokaaos varjossa", "paikka": "Poikkeus: tekonurmi"}
-   ]}
+   "laajentavat": [
+    "Pallokaaos varjossa",
+    "Loppupeli 2v2"
+   ],
+   "roolit": [
+    [
+     "1H",
+     "Liiku ulos varjosta ennen syöttöä, avaa vartalo ja ota ensimmäinen kosketus menosuuntaan molemmilla jaloilla."
+    ],
+    [
+     "2H",
+     "Ota kulma 1H:hon, jotta syöttövaihtoehto on aina tarjolla."
+    ],
+    [
+     "Päätypelaaja",
+     "Katso ennen syöttöä, kumpi keskipelaaja on vapaana; syötä etummaiselle jalalle."
+    ]
+   ],
+   "mittarit": "Pallo päädystä toiseen useammin kuin puolustajat riistävät (pääharjoite, vaikeutus). Onnistuneet käännökset 1v1:ssä."
+  }
  ]
 }
 ```
 
 - `viikot[].alavaihe` on täsmälleen sama nimi kuin `alavaiheet[].nimi` (väri haetaan sen perusteella). Yhdistävällä viikolla `"yhdistava": true` → harmaa.
-- `viikot[].paaharjoite` on viikon pääharjoitteen nimi; `harjoitukset[].paaharjoite` on sen taso kyseisenä päivänä ja `tukiharjoitteet` päivän tukevat harjoitteet.
-- `mittarit`, `vastinpari` ja `harjoitukset[].paikka` ovat vapaaehtoisia; `paikka` vain, kun paikka tai aika poikkeaa sarakkeen otsikosta.
-- `viikot[].harjoitukset` on samassa järjestyksessä kuin `harjoitukset` (sarake per harjoituspäivä). Poikkeava viikko (ottelu, loma): kirjoita se solun painopisteeksi, esim. "Ottelu" tai "Ei harjoitusta".
+- `valmistavat` ja `laajentavat` ovat listoja harjoitteiden nimistä pankin `nimi`-kentän mukaan; puuttuva harjoite kursiivilla, esim. `"<i>Pankista puuttuu 3v3-viimeistely</i>"`.
+- `roolit` on lista pareja `[rooli, avainasiat]`. Rooli, jossa on vain P-kirjain (1P, "2P, 3P"), näkyy sinisellä, vain H-kirjain punaisella, muut ruskealla.
+- `fysiikka`, `tekniikka`, `psyykkinen`, `puhesaanto`, `tavoite` ja `mittarit` ovat viikkokohtaisia tekstejä (HTML sallittu, esim. `<i>` pankin harjoitteen nimelle).
 - Joukkueen nimi alatunnisteeseen vain, jos käyttäjä antaa sen.
 
 ### jaksosuunnitelma_pdf.py
 
 ```python
-"""Harjoitusjakson PDF (A4 vaaka): etusivulla alavaihekortit (tavoite, pääharjoitteet,
-fysiikka, tekniikka, psyykkinen), sen jälkeen viikkotaulukko 4 viikkoa sivulla.
+"""Harjoitusjakson PDF (A4 vaaka): etusivulla alavaihekortit, joissa viikkokortit
+(tavoite ja mittarit), sen jälkeen viikkojen sisältö, 2 viikkoa sivulla.
 Käyttö: python jaksosuunnitelma_pdf.py jakso.json tulos.pdf"""
 import json, sys, weasyprint
 
 VARIT = [("#1e3a8a", "#dbe4f5"), ("#b91c1c", "#f8dede"), ("#b45309", "#f6e7d3"), ("#047857", "#d5efe5")]
 YHD = ("#374151", "#e5e7eb")  # yhdistävä viikko
-VIIKKOJA_SIVULLA = 4
-LOHKOT = [("fysiikka", "Fysiikka"), ("tekniikka", "Tekniikka"), ("psyykkinen", "Psyykkinen")]
 
 CSS = """
 @page { size: A4 landscape; margin: 10mm 12mm 9mm 12mm;
@@ -157,30 +185,26 @@ h1 { color: #b91c1c; font-size: 17pt; margin: 0 0 1mm; }
 .kortti { flex: 1; border: 1px solid; }
 .kortti .ots { color: #fff; font-weight: bold; padding: 1.8mm 2.5mm; font-size: 11pt; }
 .kortti .ots span { font-weight: normal; font-size: 8.5pt; }
-.kortti .sis { padding: 1.6mm 2.5mm 2mm; font-size: 8.5pt; }
-.lohko { margin-top: 1.6mm; background: #fff; border-left: 2.5px solid; padding: 1mm 1.8mm; }
-.lohko .lo { font-weight: bold; font-size: 8.3pt; margin-bottom: 0.3mm; }
-.vp { margin-top: 1.2mm; font-size: 8.2pt; color: #333; } .vp b { color: #111; }
-.poik { padding: 1mm 2mm 0; font-size: 7.8pt; color: #b45309; font-weight: bold; }
-.pa td { border: none; padding: 0.4mm 0; vertical-align: top; } .pa td.v { width: 10mm; color: #555; }
-.muted { color: #555; font-size: 7.8pt; }
-.ajat { display: flex; gap: 3mm; margin-top: 3mm; }
-.ajat div { flex: 1; background: #f3f4f6; padding: 1.6mm 3mm; font-size: 8.8pt; } .ajat b { color: #1e3a8a; }
+.kortti .sis { padding: 1.6mm 2.5mm 2mm; font-size: 8pt; line-height: 1.22; }
+.vkortti { background: #fff; border-left: 2.5px solid; padding: 1.1mm 1.8mm; margin-top: 1.5mm; }
+.vkortti .vo { font-weight: bold; font-size: 8.6pt; margin-bottom: 0.4mm; } .vkortti .vo span { font-weight: normal; color: #555; font-size: 7.6pt; }
+.vkortti .vm { margin-top: 0.6mm; color: #333; }
 .huom { font-size: 8.8pt; margin-top: 2mm; } ul { margin: 0; padding-left: 5mm; }
 table { border-collapse: collapse; width: 100%; }
-.viikot { page-break-before: always; table-layout: fixed; }
-.viikot td, .viikot th { border: 1px solid #9ca3af; vertical-align: top; text-align: left; }
-.viikot th { background: #1e3a8a; color: #fff; font-size: 9.5pt; padding: 1.4mm 2mm; } .viikot th span { font-weight: normal; font-size: 8pt; }
-.viikot th.vk { width: 38mm; }
-.viikot td.vk { padding: 1.6mm 2mm; height: 36mm; } .viikot tr.g td.vk { background: #e9ecef; }
-.vk .nro { font-size: 12pt; font-weight: bold; } .vk .pv { color: #555; font-size: 8pt; }
-.tag { display: inline-block; color: #fff; font-weight: bold; font-size: 8pt; padding: 0.4mm 1.6mm; border-radius: 1mm; margin: 0.8mm 0; }
-.vk .ka { font-size: 8.5pt; margin-top: 0.6mm; }
-.viikot td.pv { padding: 0; }
-.ph { border-left: 3px solid; padding: 1.5mm 2mm; font-size: 9.2pt; } .ph .taso { font-size: 8.3pt; font-weight: bold; }
 .star { color: #b91c1c; }
-.pp { padding: 1.4mm 2mm 0; font-size: 8.8pt; } .tu { padding: 1mm 2mm 1.4mm; font-size: 8.3pt; color: #444; }
-tr { page-break-inside: avoid; }
+.vkt { width: 100%; border-collapse: collapse; margin-bottom: 3mm; page-break-inside: avoid; table-layout: fixed; font-size: 8.8pt; line-height: 1.25; }
+.vkt.uusi { page-break-before: always; }
+.vkt > tbody > tr > td { border: 1px solid #9ca3af; vertical-align: top; padding: 1.4mm 2.2mm; }
+.vkt .wots td { color: #fff; font-size: 15pt; font-weight: bold; padding: 1.5mm 2.5mm; }
+.vkt .wots span { font-weight: normal; }
+.vkt .wtav td { border-left: 4px solid #b91c1c; background: #fef2f2; } .vkt .wtav b { color: #b91c1c; }
+.vkt .wlo td { background: #f3f4f6; } .vkt .wlo b { display: block; color: #1e3a8a; margin-bottom: 0.3mm; }
+.vkt .wotsikko { font-weight: bold; color: #1e3a8a; margin-bottom: 0.8mm; }
+.vkt .harj, .vkt .roolit { width: 100%; border-collapse: collapse; }
+.vkt .harj td, .vkt .roolit td { border: 1px solid #cbd5e1; padding: 1.2mm 2mm; vertical-align: top; }
+.vkt .harj .rooli { color: #555; } .vkt .harj .n { font-weight: bold; } .vkt .harj tr.paa td { border-left: 3px solid; }
+.vkt .roolit td.r { width: 24mm; font-weight: bold; }
+.vkt .wmit b { color: #1e3a8a; }
 """
 
 
@@ -196,45 +220,44 @@ def etusivu(j, vari):
     for a in j["alavaiheet"]:
         tumma, vaalea = vari[a["nimi"]]
         vkt = [w for w in j["viikot"] if w["alavaihe"] == a["nimi"]]
-        pa = "".join(f"<tr><td class='v'>vk {w['viikko']}</td><td><b>{w.get('paaharjoite', '–')}</b><br>"
-                     f"<span class='muted'>{w['pelin_keskus']} · {w['painopiste']}</span></td></tr>" for w in vkt)
-        lohkot = "".join(f"<div class='lohko' style='border-color:{tumma}'><div class='lo' style='color:{tumma}'>{nimi}</div>{a[k]}</div>"
-                         for k, nimi in LOHKOT if a.get(k))
-        vp = f"<div class='vp'><b>Vastinpari:</b> {a['vastinpari']}</div>" if a.get("vastinpari") else ""
+        vkk = "".join(f"""<div class='vkortti' style='border-color:{tumma}'>
+<div class='vo' style='color:{tumma}'>Viikko {w['viikko']} <span>{w['paivat']}</span></div>
+<div><b>Tavoite:</b> {w.get('tavoite', '')}</div><div class='vm'><b>Mittarit:</b> {w.get('mittarit', '')}</div></div>""" for w in vkt)
         kortit += f"""<div class='kortti' style='border-color:{tumma};background:{vaalea}'>
 <div class='ots' style='background:{tumma}'>{a['nimi']}<br><span>{a['viikot']}</span></div>
-<div class='sis'><div>{a['kuvaus']}</div>{vp}
-<div class='lohko' style='border-color:{tumma}'><div class='lo' style='color:{tumma}'><span class='star'>★</span> Pääharjoitteet</div><table class='pa'>{pa}</table></div>
-{lohkot}</div></div>"""
+<div class='sis'><div>{a['kuvaus']}</div>{vkk}</div></div>"""
     mit = f"<br><b>Mittarit:</b> {j['mittarit']}" if j.get("mittarit") else ""
-    ajat = "".join(f"<div><b>{h['aika']}</b><br>{h['paikka']}</div>" for h in j["harjoitukset"])
     return f"""<h1>{j['otsikko']}</h1><div class='sub'>{j['alaotsikko']}</div>
 <div class='tavoite'><b>Jakson tavoite:</b> {j['tavoite']}{mit}</div>
-<div class='kortit'>{kortit}</div><div class='ajat'>{ajat}</div>
+<div class='kortit'>{kortit}</div>
 <ul class='huom'>{li(j.get('huomiot', []))}</ul>"""
 
 
-def viikkosivut(j, vari):
-    head = "<tr><th class='vk'>Viikko</th>" + "".join(
-        f"<th>{h['aika']}<br><span>{h.get('paikka_lyhyt', h['paikka'])}</span></th>" for h in j["harjoitukset"]) + "</tr>"
-    out = ""
-    for alku in range(0, len(j["viikot"]), VIIKKOJA_SIVULLA):
-        rivit = ""
-        for i, w in enumerate(j["viikot"][alku:alku + VIIKKOJA_SIVULLA], start=alku):
-            tumma, vaalea = vari[w["alavaihe"]]
-            solut = ""
-            for p in w["harjoitukset"]:
-                ph = (f"<div class='ph' style='border-color:{tumma};background:{vaalea}'><span class='star'>★</span> <b>{w['paaharjoite']}</b>"
-                      f"<br><span class='taso' style='color:{tumma}'>{p.get('paaharjoite', '').capitalize()}</span></div>") if w.get("paaharjoite") else ""
-                tu = f"<div class='tu'><b>Tukevat:</b> {p['tukiharjoitteet']}</div>" if p.get("tukiharjoitteet") else ""
-                poik = f"<div class='poik'>{p['paikka']}</div>" if p.get("paikka") else ""
-                solut += f"<td class='pv'>{poik}{ph}<div class='pp'>{p['painopiste']}</div>{tu}</td>"
-            rivit += (f"<tr class='{'g' if i % 2 else ''}'><td class='vk'><span class='nro'>Viikko {w['viikko']}</span><br>"
-                      f"<span class='pv'>{w['paivat']}</span><br><span class='tag' style='background:{tumma}'>{w['alavaihe']}</span>"
-                      f"<div class='ka'><b>{w['painopiste']}</b><br>Pelin keskus: {w['pelin_keskus']}</div></td>{solut}</tr>")
-        out += f"<table class='viikot'><thead>{head}</thead>{rivit}</table>"
-    return out + f"<ul class='huom'>{li(j.get('viikkohuomiot', []))}</ul>"
 
+def rooliväri(k):
+    if "P" in k and "H" not in k: return "#1e3a8a"
+    if "H" in k and "P" not in k: return "#b91c1c"
+    return "#92400e"
+
+
+def viikkosivut(j, vari):
+    out = ""
+    for i, w in enumerate(j["viikot"]):
+        c, v = vari[w["alavaihe"]]
+        h = "".join(f"<tr><td><span class='rooli'>Valmistava:</span> <span class='n'>{n}</span></td></tr>" for n in w.get("valmistavat", []))
+        h += (f"<tr class='paa' style='background:{v}'><td style='border-left-color:{c}'><span class='rooli' style='color:{c};font-weight:bold'>Pääharjoite:</span> "
+              f"<span class='n'><span class='star'>★</span> {w['paaharjoite']}</span></td></tr>")
+        h += "".join(f"<tr><td><span class='rooli'>Laajentava:</span> <span class='n'>{n}</span></td></tr>" for n in w.get("laajentavat", []))
+        r = "".join(f"<tr><td class='r' style='color:{rooliväri(k)}'>{k}</td><td>{t}</td></tr>" for k, t in w["roolit"])
+        out += f"""<table class='vkt{' uusi' if i % 2 == 0 else ''}'>
+<colgroup><col style='width:25%'><col style='width:25%'><col style='width:25%'><col style='width:25%'></colgroup>
+<tr class='wots'><td colspan='4' style='background:{c};border-color:{c}'>Viikko {w['viikko']} <span>{w['paivat']} · {w['alavaihe']} · pelin keskus {w['pelin_keskus']}</span></td></tr>
+<tr class='wtav'><td colspan='4'><b>Viikon tavoite:</b> {w['tavoite']}</td></tr>
+<tr class='wlo'><td><b>Fysiikka</b>{w['fysiikka']}</td><td><b>Tekniikka</b>{w['tekniikka']}</td><td><b>Psyykkinen</b>{w['psyykkinen']}</td><td><b>Puhesääntö</b>{w['puhesaanto']}</td></tr>
+<tr><td colspan='2'><div class='wotsikko'>Harjoitteet</div><table class='harj'>{h}</table></td>
+<td colspan='2'><div class='wotsikko'>Roolit ja avainasiat</div><table class='roolit'>{r}</table></td></tr>
+<tr class='wmit'><td colspan='4'><b>Mittarit:</b> {w['mittarit']}</td></tr></table>"""
+    return out
 
 if __name__ == "__main__":
     j = json.load(open(sys.argv[1], encoding="utf-8"))
@@ -242,5 +265,5 @@ if __name__ == "__main__":
     css = CSS.replace("ALATUNNISTE", j["alatunniste"].replace('"', "'"))
     html = f"<html><head><meta charset='utf-8'><style>{css}</style></head><body>{etusivu(j, vari)}{viikkosivut(j, vari)}</body></html>"
     weasyprint.HTML(string=html).write_pdf(sys.argv[2])
-    print(sys.argv[2], "– odotettu sivumäärä", 1 + -(-len(j["viikot"]) // VIIKKOJA_SIVULLA))
+    print(sys.argv[2], "– odotettu sivumäärä", 1 + -(-len(j["viikot"]) // 2))
 ```
