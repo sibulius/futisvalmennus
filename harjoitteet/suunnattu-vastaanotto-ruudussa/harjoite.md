@@ -2,7 +2,6 @@
 tunniste: suunnattu-vastaanotto-ruudussa
 nimi: Suunnattu vastaanotto ruudussa
 vaihe: tekniikka
-alavaihe: vastaanotto
 peliteot: [vastaanotto, syottaminen]
 painopiste: Liike palloa kohti, avoin vartalo ja ohjaava ensimmäinen kosketus ruudusta ulos sivulle
 ika: [U12, U13]

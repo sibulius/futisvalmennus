@@ -2,7 +2,6 @@
 tunniste: pusku-maaliin-kartion-kierrosta
 nimi: Pusku maaliin kartion kierrosta
 vaihe: tekniikka
-alavaihe: puskeminen
 peliteot: [puskeminen, juoksun_ajoittaminen]
 painopiste: Kartion nopea kierto, ajoitettu liike heitetyn pallon alle ja pusku isoon maaliin, minkä jälkeen puskija torjuu maalivahtina vastustajan puskun
 ika: []

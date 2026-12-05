@@ -2,7 +2,6 @@
 tunniste: laukaus-kartion-kierrosta
 nimi: Laukaus kartion kierrosta
 vaihe: tekniikka
-alavaihe: laukominen
 peliteot: [laukominen, kuljettaminen]
 painopiste: Pallon työntö kartioportin läpi, nopea kierto kartion ympäri, laukaus liikkeestä maalin kulmaan ja eteen torjutun pallon viimeistely
 ika: [U12, U13]

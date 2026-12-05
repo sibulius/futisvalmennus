@@ -2,7 +2,6 @@
 tunniste: seinasyotto-ja-vastaanotto-eteenpain
 nimi: Seinäsyöttö ja vastaanotto eteenpäin
 vaihe: tekniikka
-alavaihe: vastaanotto
 peliteot: [vastaanotto, syottaminen, syottolinjan_tarjoaminen]
 painopiste: Liikkuminen pelattavaksi, seinäsyöttö yhdellä kosketuksella, peliasentoon asettuminen ja vastaanotto avoimella vartalolla kasvot hyökkäyssuuntaan eteenpäin syöttöä varten
 ika: [U10, U11, U12, U13]

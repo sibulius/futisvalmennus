@@ -14,7 +14,7 @@ Suodata `harjoitteet/*/harjoite.md` frontmatterin perusteella. Ohita `_malli`.
 
 ## 3. Rakenna eteneminen
 - Tekniikkaharjoitteet (`vaihe: tekniikka`) sopivat lämmittelyyn tai rastiksi,
-  kun teeman taito (alavaihe, esim. `vastaanotto`) vastaa harjoituspäivän teemaa.
+  kun teeman taito (tekniikkaharjoitteen `peliteot`, esim. `vastaanotto`) vastaa harjoituspäivän teemaa.
 - Alkulämmittelyharjoitteet (`vaihe: alkulammittely`) harjoituksen alkuun ja
   fysiikkaharjoitteet (`vaihe: fysiikka`) teeman mukaan, esim. nopeus heti
   lämmittelyn jälkeen. Loppufysiikka (`vaihe: loppufysiikka`)

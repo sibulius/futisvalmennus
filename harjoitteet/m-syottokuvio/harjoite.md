@@ -2,7 +2,6 @@
 tunniste: m-syottokuvio
 nimi: M-syöttökuvio
 vaihe: tekniikka
-alavaihe: syottaminen
 peliteot: [syottaminen, vastaanotto]
 painopiste: Tarkka maasyöttö ja avoimella vartalolla otettu vastaanotto, josta pallo lähtee eteenpäin sivulle
 ika: [U12, U13]

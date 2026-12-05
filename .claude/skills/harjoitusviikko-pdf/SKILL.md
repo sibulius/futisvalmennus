@@ -35,7 +35,7 @@ git clone --depth 1 https://github.com/sibulius/futisvalmennus.git
 ```
 
 - Lue `CLAUDE.md`, `sanasto.yml` ja `.claude/skills/harjoituspaiva-kokoaminen/SKILL.md`.
-- Suodata `harjoitteet/*/harjoite.md` frontmatterin perusteella: `vaihe`, `alavaihe`, `pelin_keskus.roolit`, `ika`. Ohita `_malli`.
+- Suodata `harjoitteet/*/harjoite.md` frontmatterin perusteella: `vaihe`, `alavaihe` (tekniikassa `peliteot`), `pelin_keskus.roolit`, `ika`. Ohita `_malli`.
 - Lue valittujen harjoitteiden `harjoite.md` ja `variaatiot.md` kokonaan.
 - Kaaviot: `python harjoitteet/<tunniste>/piirra_kaavio.py --png` → `kaavio.png` (vaatii `cairosvg`). Jos piirtoskriptiä ei ole, muunna `kaavio.svg` PNG:ksi cairosvg:llä.
 - Jos repoa ei saa haettua, kerro siitä käyttäjälle äläkä korvaa pankkia omilla harjoitteilla kysymättä.

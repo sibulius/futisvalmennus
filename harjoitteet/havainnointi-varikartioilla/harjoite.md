@@ -2,7 +2,6 @@
 tunniste: havainnointi-varikartioilla
 nimi: Havainnointi värikartioilla
 vaihe: tekniikka
-alavaihe: havainnointi
 peliteot: [havainnointi, vastaanotto, syottaminen]
 painopiste: Tilannekuvan hakeminen ennen pallon saamista ja päätös syöttösuunnasta sen perusteella
 ika: [U12, U13]

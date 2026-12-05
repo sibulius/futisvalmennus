@@ -2,7 +2,6 @@
 tunniste: karkupallo-1v1
 nimi: Karkupallo 1v1
 vaihe: tekniikka
-alavaihe: kuljettaminen
 peliteot: [kuljettaminen, kaantyminen]
 painopiste: Tiukka käännös kartion ympäri pallo lähellä jalkaa ja kiihdytys suoralla
 ika: [U12, U13]
