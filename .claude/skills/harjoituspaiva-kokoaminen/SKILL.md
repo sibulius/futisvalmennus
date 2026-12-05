@@ -20,8 +20,6 @@ Suodata `harjoitteet/*/harjoite.md` frontmatterin perusteella. Ohita `_malli`.
   lämmittelyn jälkeen. Loppufysiikka (`vaihe: loppufysiikka`)
   harjoituksen loppuun.
 - Lämmittely → pienestä keskuksesta (1v1, 2v1) laajempaan (3v2, 3v3) → peli.
-- Hyödynnä `vastinpari`-kenttää: pelissä toinen joukkue harjoittelee alavaihetta,
-  toinen sen vastinparia.
 - Kestojen summa = kokonaiskesto; varaa aikaa siirtymiin ja juomatauoille.
 
 ## 4. Tulos

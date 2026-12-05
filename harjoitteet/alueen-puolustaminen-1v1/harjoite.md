@@ -21,8 +21,7 @@ valineet: [pallot, kartiot, liivit]
 ## Tavoite
 Puolustaja oppii painostamaan pallollista, ohjaamaan hänet lähemmän sivurajan
 yli ja ajoittamaan riiston hetkeen, jolloin hyökkääjä tekee virheen, esimerkiksi
-liian pitkän kosketuksen. Harjoite on vastinpari harjoitteelle
-Hyökkääminen alueelle 1v1 (`hyokkaaminen-alueelle-1v1`).
+liian pitkän kosketuksen.
 
 ## Järjestelyt
 - Suorakaiteen muotoinen alue 16 × 8 m: pelialue 12 m ja sen kummassakin

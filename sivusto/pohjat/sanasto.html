@@ -13,7 +13,6 @@
   {% for ak, a in v.alavaiheet.items() %}
     <dt>{% if vk in kaytetyt_vaiheet %}<a href="../vaiheet/{{ vk }}/?alavaihe={{ ak }}">{{ a.nimi }}</a>{% else %}{{ a.nimi }}{% endif %}</dt>
     <dd>{% if a.tavoite %}{{ a.tavoite }}{% endif %}
-      {% if a.vastinpari %}<span class="pieni"> · Vastinpari: {{ sn.alavaihe(a.vastinpari) }}</span>{% endif %}
     </dd>
   {% endfor %}
   </dl>

@@ -36,17 +36,6 @@
 </section>
 {% endif %}
 
-{% if vastinpari %}
-<section class="vastinpari">
-  <h2>Vastinpari: {{ sn.alavaihe(vastinpari) }}</h2>
-  {% if vastinparin %}
-  <ul>{% for x in vastinparin %}<li><a href="{{ juuri }}harjoitteet/{{ x.tunniste }}/">{{ x.nimi }}</a></li>{% endfor %}</ul>
-  {% else %}
-  <p>Pankissa ei vielä ole vastinparin harjoitteita.</p>
-  {% endif %}
-</section>
-{% endif %}
-
 <p class="toiminnot">
   <button type="button" onclick="window.print()">Tulosta</button>
   <a href="https://github.com/{{ repo }}/edit/{{ haara }}/harjoitteet/{{ h.tunniste }}/harjoite.md">Muokkaa GitHubissa</a>

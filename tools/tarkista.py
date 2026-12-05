@@ -46,14 +46,6 @@ def tarkista_sanasto(s: dict) -> None:
             if ak in kaikki_alavaiheet:
                 virhe(p, f"alavaihe '{ak}' esiintyy useassa vaiheessa")
             kaikki_alavaiheet[ak] = a or {}
-    for ak, a in kaikki_alavaiheet.items():
-        vp = a.get("vastinpari")
-        if vp is None:
-            continue
-        if vp not in kaikki_alavaiheet:
-            virhe(p, f"{ak}: tuntematon vastinpari '{vp}'")
-        elif kaikki_alavaiheet[vp].get("vastinpari") != ak:
-            virhe(p, f"{ak} ↔ {vp}: vastinpari ei ole molemminpuolinen")
 
     # Peliteot: tunnisteet yksikäsitteisiä, roolien peliteot sanastosta
     teot = set()
