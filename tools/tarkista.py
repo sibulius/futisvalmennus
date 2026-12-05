@@ -55,6 +55,21 @@ def tarkista_sanasto(s: dict) -> None:
         elif kaikki_alavaiheet[vp].get("vastinpari") != ak:
             virhe(p, f"{ak} ↔ {vp}: vastinpari ei ole molemminpuolinen")
 
+    # Peliteot: tunnisteet yksikäsitteisiä, roolien peliteot sanastosta
+    teot = set()
+    for rk, ryhma in (s.get("peliteot") or {}).items():
+        for tk in ryhma["teot"]:
+            if tk in teot:
+                virhe(p, f"peliteko '{tk}' esiintyy useassa ryhmässä")
+            teot.add(tk)
+    roolit = {r for ryhma in s["pelin_keskus"]["roolit"].values() for r in ryhma}
+    for rooli, lista in (s["pelin_keskus"].get("roolien_peliteot") or {}).items():
+        if rooli not in roolit:
+            virhe(p, f"roolien_peliteot: tuntematon rooli '{rooli}'")
+        for tk in lista:
+            if tk not in teot:
+                virhe(p, f"roolien_peliteot.{rooli}: tuntematon peliteko '{tk}'")
+
 
 # --- Harjoite --------------------------------------------------------------
 def rakenna_skeema(s: dict) -> dict:
