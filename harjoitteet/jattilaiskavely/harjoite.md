@@ -41,7 +41,3 @@ Valitaan 1–2 kerrallaan.
 - Kädet ovat suorina korvien vieressä, eivät eteenpäin kallistuneina.
 - Vatsa on tiukkana ja selkä suorana, katse eteenpäin.
 - Polvet pysyvät lähes suorina.
-
-## Onnistumisen mittari
-Pelaaja kävelee koko matkan päkiöillä kantapäiden koskematta maahan, ja
-kädet ja vartalo pysyvät suorina loppuun asti.

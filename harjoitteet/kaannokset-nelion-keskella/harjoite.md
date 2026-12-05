@@ -49,7 +49,3 @@ Valitaan 1–2 kerrallaan.
 - Laske painopistettä ja jarruta tukijalalla pallon viereen.
 - Käännä pallo yhdellä kosketuksella niin, että se jää lähelle eikä karkaa.
 - Kiihdytä heti käännöksen jälkeen: ensimmäinen kosketus vie palloa kohti omaa kulmaa.
-
-## Onnistumisen mittari
-Pelaaja kääntyy jokaisella käännöstavalla kummallakin jalalla ilman ylimääräisiä
-kosketuksia, pallo pysyy käännöksessä lähellä eikä keskellä tule törmäyksiä.

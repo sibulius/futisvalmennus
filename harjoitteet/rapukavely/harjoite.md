@@ -41,7 +41,3 @@ Valitaan 1–2 kerrallaan.
   alla.
 - Askeleet ovat lyhyitä ja rauhallisia.
 - Pää on vartalon jatkeena, katse ylöspäin.
-
-## Onnistumisen mittari
-Pelaaja etenee koko matkan lantio ylhäällä ja käsi ja vastakkainen jalka
-liikkuvat yhtä aikaa.

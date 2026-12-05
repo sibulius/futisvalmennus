@@ -38,7 +38,3 @@ Valitaan 1–2 kerrallaan.
 - Vartalo pysyy pystyssä, katse pallossa.
 - Vapaa jalka ei kosketa maata kiinnioton aikana.
 - Heitto on parin rinnan korkeudelle, jotta pari ehtii ottaa sen kiinni.
-
-## Onnistumisen mittari
-Pari heittää koko jakson ilman, että kummankaan vapaa jalka koskettaa
-maata.

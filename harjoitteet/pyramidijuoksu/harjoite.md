@@ -43,7 +43,3 @@ Valitaan 1–2 kerrallaan.
 - Jarruta rajalle lyhyillä askelilla ja käänny matalana.
 - Vaihda kääntöjalkaa, niin että käännyt vuorotellen kumpaankin suuntaan.
 - Palautuksessa kävele ja hengitä rauhallisesti, älä istu.
-
-## Onnistumisen mittari
-Laskevan puolen tulokset ovat lähes samat kuin nousevan puolen, eikä
-rajoja oikaista.

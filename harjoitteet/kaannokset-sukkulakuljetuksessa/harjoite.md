@@ -50,8 +50,3 @@ Valitaan 1–2 kerrallaan.
 - Kiihdytä heti käännöksen jälkeen: ensimmäinen kosketus vie palloa uuteen suuntaan.
 - Nosta katse käännöksen jälkeen ennen seuraavaa viivaa.
 - Tee käännös vuorotellen kummallakin jalalla ja kumpaankin suuntaan.
-
-## Onnistumisen mittari
-Pelaaja kääntää pallon viivan takaa ilman ylimääräisiä kosketuksia, pallo
-pysyy käännöksissä lähellä ja aika paranee kierros kierrokselta myös
-heikommalla jalalla tehdyissä käännöksissä.

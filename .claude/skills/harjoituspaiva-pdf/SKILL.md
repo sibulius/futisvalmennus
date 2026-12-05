@@ -69,7 +69,7 @@ Muilla kestoilla jaa samassa suhteessa: lämmittely ja orientaatio kumpikin n. 1
 - **Älä kirjoita valmentajien nimiä tai tehtäviä** – valmentajat jakavat tehtävät erikseen. Harjoitesivulla näytetään vain tarvittava valmentajamäärä.
 - Älä listaa pelaajia tai tasoryhmien kokoonpanoja.
 - Kulku ja helpotus/vaikeutus pankista tiivistettynä. Avainasiat (1–3, lihavoitu alku) valitaan pankin valmennuspisteistä.
-- Lisää aina nämä osat, vaikka ne puuttuisivat pankista: Näkökulmat (Tekninen, Taktinen, Fyysinen, Psyykkinen + Puhesääntö), Kysymykset (3), Mittari.
+- Lisää aina nämä osat, vaikka ne puuttuisivat pankista: Näkökulmat (Tekninen, Taktinen, Fyysinen, Psyykkinen + Puhesääntö), Kysymykset (3).
 - Terminologia: 1. puolustaja / 1P, "Pallo takaisin", "sisempi laitakaista".
 - Kerro vastauksessa käyttäjälle, mitkä kohdat ovat omia lisäyksiä tai arvauksia (esim. salin koko, kysymykset).
 
@@ -82,7 +82,7 @@ Muilla kestoilla jaa samassa suhteessa: lämmittely ja orientaatio kumpikin n. 1
 
 ## 6. Harjoitesivut
 
-Yksi sivu per harjoite: otsikko "Osa: Nimi" + aika, painopiste, vasemmalla kaavio ja Perustiedot (Kesto, Pelaajat, Valmentajat = määrä, Välineet, Alue), oikealla Kulku, Avainasiat, Näkökulmat, Kysymykset, Mittari, Helpotus ja vaikeutus sekä pankin tunniste.
+Yksi sivu per harjoite: otsikko "Osa: Nimi" + aika, painopiste, vasemmalla kaavio ja Perustiedot (Kesto, Pelaajat, Valmentajat = määrä, Välineet, Alue), oikealla Kulku, Avainasiat, Näkökulmat, Kysymykset, Helpotus ja vaikeutus sekä pankin tunniste.
 
 ## 7. PDF:n tuottaminen
 
@@ -109,7 +109,7 @@ Yksi sivu per harjoite: otsikko "Osa: Nimi" + aika, painopiste, vasemmalla kaavi
      "valineet": "...", "alue": "16 × 8 m ...",
      "kulku": ["..."], "avainasiat": ["<b>...</b> ..."],
      "nakokulmat": [["Tekninen", "..."], ["Taktinen", "..."], ["Fyysinen", "..."], ["Psyykkinen", "..."], ["Puhesääntö", "..."]],
-     "kysymykset": ["...", "...", "..."], "mittari": "...", "helpotus": "...", "vaikeutus": "..."}
+     "kysymykset": ["...", "...", "..."], "helpotus": "...", "vaikeutus": "..."}
   ]
 }
 ```
@@ -176,7 +176,6 @@ def sivu(o):
  <h2>Avainasiat pelaajille</h2><ol>{li(o['avainasiat'])}</ol>
  <h2>Näkökulmat</h2><table class="nak">{nak}</table>
  <h2>Kysymykset</h2><ul>{li(o['kysymykset'])}</ul>
- <h2>Mittari</h2><div>{o['mittari']}</div>
  <h2>Helpotus ja vaikeutus</h2><div><b>Helpotus:</b> {o['helpotus']}<br><b>Vaikeutus:</b> {o['vaikeutus']}</div>
  <div class="lahde">Harjoitepankki: {o['tunniste']}</div>
 </div></div></div>"""

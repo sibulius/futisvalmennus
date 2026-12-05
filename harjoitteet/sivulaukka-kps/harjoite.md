@@ -56,8 +56,3 @@ Valitaan 1–2 kerrallaan.
 - Liiku nopein, lyhyin askelin ja pidä lantio ja hartiat kohti vastakkaista päätyä.
 - Jarruta kartiolla ulkojalalla ja työnnä heti uuteen suuntaan.
 - Uusi lähtijä: seuraa kisaa ja lähde heti, kun tulos on selvä.
-
-## Onnistumisen mittari
-Pelaajat liikkuvat koko matkan sivulaukalla matalassa asennossa jalat
-ristiin menemättä, vaihtavat suuntaa kartioilla nopeasti, pysähtyvät kohtaamisessa hallitusti ja lähtevät heti
-uudelleen liikkeelle.

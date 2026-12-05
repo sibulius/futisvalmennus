@@ -52,7 +52,3 @@ syötön perään tuleva tuki luo maalialueelle ylivoiman.
   menevän syötön perässä tueksi (2v1 maalialueella).
 - **Kiinteä hyökkääjä:** liiku pois puolustajan varjosta ja ota pallo vastaan
   avoimella vartalolla.
-
-## Onnistumisen mittari
-Pallo kulkee omalta alueelta kiinteälle hyökkääjälle muutamalla syötöllä, ja
-syötön perään tulee tuki, josta syntyy maalipaikka.

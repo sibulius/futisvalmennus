@@ -58,7 +58,3 @@ Valitaan 1–2 kerrallaan.
 - Maalivahti: perusasento ennen vastustajan laukausta, paino päkiöillä ja
   kädet valmiina.
 - Maalivahti: asetu pallon ja maalin keskikohdan väliselle linjalle.
-
-## Onnistumisen mittari
-Yhä useampi laukaus menee maalivahdin ohi maaliin, ja laukoja ehtii omaan
-maaliin valmiiksi ennen vastustajan laukausta.

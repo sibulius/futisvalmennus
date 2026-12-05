@@ -58,7 +58,3 @@ Valitaan 1–2 kerrallaan.
   jalkaan.
 - **Kaikki:** katse ylös, koska toisen parin heitot ja juoksut risteävät
   keskellä.
-
-## Onnistumisen mittari
-Pallo pysyy haltuunoton jälkeen hallinnassa ja syöttö lähtee viimeistään
-toisella kosketuksella, ja pallot kiertävät neliössä keskeytyksettä.

@@ -58,7 +58,3 @@ Valitaan 1–2 kerrallaan.
 - Pidä vauhti tasaisena koko kisan ajan: viimeinen vuoro yhtä nopea kuin
   ensimmäinen.
 - Palautuksessa kävele ja hengitä rauhallisesti, älä istu.
-
-## Onnistumisen mittari
-Pelaajat juoksevat vuoronsa täydellä teholla vielä kisan lopussa, pallot
-jäävät viivojen taakse eikä viivoja oikaista.

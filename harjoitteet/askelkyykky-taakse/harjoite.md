@@ -47,7 +47,3 @@ Valitaan 1–2 kerrallaan.
 - Ylävartalo pysyy pystyssä, katse eteenpäin.
 - Takapolvi laskeutuu hallitusti, se ei kopsahda maahan.
 - Askel taakse on tarpeeksi pitkä, jotta etupolvi jää nilkan päälle.
-
-## Onnistumisen mittari
-Jokaisen pelaajan polvi pysyy linjassa varpaiden kanssa koko sarjan ajan,
-ja paluu lähtöasentoon onnistuu horjumatta myös viimeisillä toistoilla.

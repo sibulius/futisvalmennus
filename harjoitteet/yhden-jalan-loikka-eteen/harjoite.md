@@ -46,7 +46,3 @@ Valitaan 1–2 kerrallaan.
 - Alastulo on pehmeä: nilkka, polvi ja lonkka joustavat yhdessä.
 - Tukijalan polvi pysyy varpaiden suuntaisesti eikä painu sisäänpäin.
 - Pidossa ylävartalo on ryhdikäs, eikä pelaaja horju.
-
-## Onnistumisen mittari
-Pelaaja laskeutuu jokaisella loikalla tukijalalle ja pitää asennon ja
-ylös tuodun jalan ylhäällä 2 sekuntia ilman lisäaskelta.

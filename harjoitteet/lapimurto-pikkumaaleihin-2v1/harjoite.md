@@ -60,9 +60,3 @@ Valitaan 1–2 kerrallaan.
 - **2H:** pysy leveällä tai syvällä, jotta puolustaja ei voi peittää molempia.
 - **1H ja 2H pallonmenetyksen jälkeen:** heti painostamaan ja pallo takaisin
   viidessä sekunnissa, ettei puolustaja pääse isolle maalille.
-
-## Onnistumisen mittari
-Parit tekevät ratkaisunsa ennen kuin puolustaja on ehtinyt asettua, ja maalit
-syntyvät syötöistä vapaalle silloin, kun puolustaja sitoutuu palloon. Pallon
-menetettyään pari voittaa pallon takaisin yhä useammin ennen kuin puolustaja
-pääsee laukaisemaan isoon maaliin.

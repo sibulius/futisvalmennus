@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Keskivartalo on tiukkana, eikä lantio taitu taakse.
 - Ylävartalo työskentelee: hartiat vakaina, kädet liikkuvat nopeasti.
 - Tökkäys on kevyt, ei lyönti.
-
-## Onnistumisen mittari
-Pelaaja pysyy hyvässä polviasennossa koko kierroksen ja tökkää pariaan
-useammin kuin pari häntä.

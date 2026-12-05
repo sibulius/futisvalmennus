@@ -61,8 +61,3 @@ Valitaan 1–2 kerrallaan.
   hipattua hänet.
 - Kun olet väsynyt tai tilanne on huono, käänny heti ja vaihda uusi
   pelaaja peliin läpyllä.
-
-## Onnistumisen mittari
-Pelaajat lähtevät liikkeelle viiveettä läpyn jälkeen, juoksevat
-täydellä vauhdilla ja tekevät ratkaisuja vastustajan sijainnin mukaan:
-he hippaavat, houkuttelevat tai vaihtavat pelaajaa oikealla hetkellä.

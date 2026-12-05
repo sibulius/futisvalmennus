@@ -59,7 +59,3 @@ Valitaan 1–2 kerrallaan.
 - Laukoja: tarkkuus ennen voimaa – tähtää maalin kulmaan.
 - Syöttäjä: syötä maalintekoalueelle juoksun eteen sopivalla vauhdilla.
 - Maalivahti: ehdi perusasentoon ennen syöttöä ja siirry pallon mukana.
-
-## Onnistumisen mittari
-Laukoja kohtaa syötön maalintekoalueella pysähtymättä, ja yhä useampi
-suoralaukaus menee maaliin.

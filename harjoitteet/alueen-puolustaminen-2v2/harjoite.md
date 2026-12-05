@@ -61,8 +61,3 @@ Valitaan 1–2 kerrallaan.
 - **2P:** varmistusetäisyys on niin lyhyt, että ehdit väliin, jos 1P ohitetaan.
 - **2P:** kun pallo syötetään toiselle hyökkääjälle, sinusta tulee 1P ja parisi siirtyy 2P:ksi.
 - **1P, 2P:** puhukaa: kuka painostaa, kuka varmistaa.
-
-## Onnistumisen mittari
-Puolustajat vaihtavat 1P- ja 2P-roolia sujuvasti pallon liikkuessa, ja hyökkääjät
-joutuvat yhä useammin sivurajan suuntaan tai menettävät pallon
-syötönkatkoon. Puolustajien pisteitä lasketaan intervallin aikana.

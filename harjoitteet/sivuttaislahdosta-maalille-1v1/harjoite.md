@@ -59,8 +59,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** tempon muutos: kiihdytys heti käännöksen jälkeen kohti maalia.
 - **1H:** vartalo pallon ja puolustajan väliin suojaamaan palloa.
 - **1H:** pallon menetyksen jälkeen heti puolustamaan, ettei puolustaja pääse kuljettamaan rajan yli.
-
-## Onnistumisen mittari
-Hyökkääjät saavat käännöksellä etumatkan ja pääsevät laukaisemaan yhä useammin.
-Puolustajat ehtivät maalin puoleiselle linjalle ja ohjaavat hyökkääjiä sivulle,
-ja pallon voitot johtavat kuljetukseen lähtöpäädyn rajan yli.

@@ -39,7 +39,3 @@ Valitaan 1–2 kerrallaan.
 - Lasku on hitaampi kuin nousu.
 - Jalkapohjat pysyvät maassa koko liikkeen ajan.
 - Leuka ei paina rintaan, katse on eteenpäin.
-
-## Onnistumisen mittari
-Pelaaja tekee kaikki toistot hallitusti ilman vauhtia, ja jalat pysyvät
-maassa.

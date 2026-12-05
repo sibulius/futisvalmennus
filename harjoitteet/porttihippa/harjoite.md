@@ -60,8 +60,3 @@ Valitaan 1–2 kerrallaan.
 - Hippaaja: kun saat kosketuksen, jatka saman tien kohti vastustajan
   porttia, sillä uusi hippaaja odottaa jo.
 - Juokse koko matka täysillä oman porttisi ohi asti.
-
-## Onnistumisen mittari
-Pelaajat lähtevät liikkeelle viiveettä, juoksevat koko matkan täydellä
-vauhdilla ja kääntyvät portin takana hidastamatta turhaan, ja ketju
-jatkuu ilman odottelua.

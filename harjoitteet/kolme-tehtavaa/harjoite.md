@@ -52,7 +52,3 @@ riistäjän.
   eikä näe sinua.
 - **Tehtävän vaihtuessa:** uusi tehtävä alkaa heti. Pallon menettänyt kääntyy
   saman tien riistämään, ja hipattu ottaa liivin ja lähtee jahtiin.
-
-## Onnistumisen mittari
-Pelaajat vaihtavat tehtävää ilman viivettä, pallolliset pitävät pallon
-pidempään, ja riistäjät katsovat olan yli ennen kuin lähtevät prässäämään.

@@ -50,7 +50,3 @@ Valitaan 1–2 kerrallaan.
 - **Puskija:** suuntaa pusku alas kohti maalivahdin jalkoja tai kulmaan.
 - **Maalivahti:** valmiusasento ja paino päkiöillä ennen heittoa.
 - **Heittäjä:** heitä pehmeä kaari puskijan otsan korkeudelle.
-
-## Onnistumisen mittari
-Pusku lähtee otsasta kohti maalia, ja vuorot vaihtuvat sujuvasti ilman
-odottelua.

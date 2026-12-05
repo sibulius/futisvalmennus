@@ -70,8 +70,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** pallo lähellä jalkoja, jotta suuntaa voi vaihtaa nopeasti.
 - **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti oman joukkueen
   maaleja; pallon menettänyt siirtyy heti puolustamaan.
-
-## Onnistumisen mittari
-Hyökkääjät tekevät maaleja kumpaankin maaliin suunnanmuutoksen jälkeen eivätkä
-hyökkää aina samaan. Puolustajat pakottavat hyökkääjän yhä useammin
-valitsemaan suunnan liian aikaisin. Pisteitä lasketaan joukkueittain.

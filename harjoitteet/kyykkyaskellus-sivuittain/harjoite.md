@@ -40,7 +40,3 @@ Valitaan 1–2 kerrallaan.
 - Polvet osoittavat varpaiden suuntaan eivätkä painu sisäänpäin.
 - Selkä on suorana ja rinta ylhäällä.
 - Jalat eivät mene ristiin eivätkä kopsahda yhteen.
-
-## Onnistumisen mittari
-Pelaaja etenee koko matkan matalassa asennossa niin, että lantio ei nouse
-askelten välissä.

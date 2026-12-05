@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Jalat pysyvät suorina, kun ne kävelevät käsien luo.
 - Kädet kävelevät pienin askelin, ja hartiat pysyvät tukevina.
 - Liike on rauhallinen, ei kiirettä.
-
-## Onnistumisen mittari
-Pelaaja pitää keskivartalon tiukkana jokaisessa ääriasennossa ja tuo
-jalat käsien luo polvia koukistamatta.

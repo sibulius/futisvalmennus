@@ -54,8 +54,3 @@ Valitaan 1–2 kerrallaan.
   uudelleen liikkeelle.
 - Uusi lähtijä: seuraa kisaa ja lähde heti, kun tulos on selvä.
 - Voittaja: kiihdytä heti uudelleen täyteen vauhtiin.
-
-## Onnistumisen mittari
-Pelaajat juoksevat koko matkan täydellä vauhdilla, pysähtyvät
-kohtaamisessa hallitusti ja lähtevät heti uudelleen liikkeelle, eikä
-radalle synny odottelua.

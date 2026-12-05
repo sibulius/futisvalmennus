@@ -49,8 +49,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** hyökkää puolustajaa kohti vauhdilla, jotta hänen on pakko pysähtyä.
 - **1H:** harhautus ajoissa ja kiihdytys ohituksen jälkeen.
 - **1H:** nopea laukaus ohituksen jälkeen, sillä aikaa on vain 5 sekuntia.
-
-## Onnistumisen mittari
-Hyökkääjät lähtevät vastaanotosta suoraan eteenpäin ja ehtivät laukaista
-aikarajan sisällä. Puolustajat pakottavat yhä useamman hyökkääjän sivulle
-pois maalin edestä.

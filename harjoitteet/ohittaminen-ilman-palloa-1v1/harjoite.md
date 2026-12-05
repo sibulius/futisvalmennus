@@ -67,10 +67,3 @@ Valitaan 1–2 kerrallaan.
 - **1P:** ohjaa hyökkääjä sivurajaa kohti.
 - **Roolin vaihtuessa:** koskettanut kääntyy heti kohti vastakkaista päätyä
   ja kiihdyttää; kosketettu siirtyy heti puolustamaan.
-
-## Onnistumisen mittari
-Hyökkääjät tekevät harhautuksen ennen kohtaamista ja kiihdyttävät sen jälkeen
-eivätkä juokse suoraan puolustajan ohi. Puolustajat pysähtyvät hallitusti
-ennen kohtaamista eivätkä lähde harhautuksen mukaan, ja yhä useampi hyökkääjä
-ohjautuu sivurajalle. Kosketuksen jälkeen kumpikin reagoi uuteen rooliinsa
-viipymättä. Porttien läpi juoksuja lasketaan kierroksittain.

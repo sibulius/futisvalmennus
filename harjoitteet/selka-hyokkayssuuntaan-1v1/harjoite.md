@@ -53,7 +53,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** katse olan yli ennen vastaanottoa: missä puolustaja on, missä on tilaa.
 - **1H:** ensimmäinen kosketus pois puolustajasta, sille puolelle jossa on tilaa.
 - **1H:** vartalo pallon ja puolustajan väliin, jos kääntyminen ei heti onnistu.
-
-## Onnistumisen mittari
-Hyökkääjät tarkistavat olan yli ennen jokaista vastaanottoa ja kääntyvät
-ensimmäisellä kosketuksella yhä useammin.

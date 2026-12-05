@@ -45,7 +45,3 @@ Valitaan 1–2 kerrallaan.
 - Lantio ja varpaat osoittavat eteenpäin koko liikkeen ajan.
 - Tukijalan polvi on hieman koukussa ja paino koko jalkapohjalla.
 - Heilautus lähtee lonkasta, jalka on rento.
-
-## Onnistumisen mittari
-Pelaaja heilauttaa jalan vyötärön korkeudelle tasaisessa rytmissä ja
-pysyy tasapainossa tukijalalla koko sarjan ajan.

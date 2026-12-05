@@ -41,7 +41,3 @@ Valitaan 1–2 kerrallaan.
 - Kyynärpäät osoittavat vinosti taakse, eivät suoraan sivuille.
 - Lasku on hallittu ja hitaampi kuin nousu.
 - Katse on maassa käsien edessä, niska jatkaa selän linjaa.
-
-## Onnistumisen mittari
-Pelaaja tekee kaikki toistot täydellä liikeradalla, ja vartalo pysyy
-suorana koko sarjan ajan.

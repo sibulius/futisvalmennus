@@ -65,9 +65,3 @@ Valitaan 1–2 kerrallaan.
 - **3P:** älä nouse samalle linjalle 2P:n kanssa: kolmio 1P–2P–3P pitää puolustuksen syvänä.
 - **1P, 2P, 3P:** kun pallo syötetään, roolit vaihtuvat: uutta pallollista lähin on 1P, hänen vierellään 2P ja kauimpana 3P.
 - **1P, 2P, 3P:** puhukaa: kuka painostaa, kuka varmistaa, kuka pitää tasapainon.
-
-## Onnistumisen mittari
-Puolustajat vaihtavat 1P-, 2P- ja 3P-rooleja sujuvasti pallon liikkuessa, eikä
-pitkä syöttö heikolle puolelle johda maaliin. Hyökkääjät joutuvat yhä useammin
-sivurajan suuntaan tai menettävät pallon syötönkatkoon. Puolustajien pisteitä
-lasketaan intervallin aikana.

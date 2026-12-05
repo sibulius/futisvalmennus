@@ -43,7 +43,3 @@ Valitaan 1–2 kerrallaan.
 - Vatsa on tiukkana, selkä ei notkistu.
 - Nostettu käsi ja jalka ovat vartalon jatkeena, eivät korkeammalla.
 - Liike on hidas ja hallittu, hengitys jatkuu pidon aikana.
-
-## Onnistumisen mittari
-Pelaaja pitää lantion paikallaan ja vartalon suorana jokaisen noston ajan,
-myös sarjan viimeisillä toistoilla.

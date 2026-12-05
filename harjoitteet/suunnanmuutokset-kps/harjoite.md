@@ -56,8 +56,3 @@ Valitaan 1–2 kerrallaan.
 - Kierrä kartio tiukasti, katse jo uudessa suunnassa.
 - Kiihdytä jokaisen käännöksen ja kivi-paperi-saksien jälkeen heti
   täyteen vauhtiin.
-
-## Onnistumisen mittari
-Pelaajat kiertävät kartiot tiukasti ja hallitusti, eivät liukastu tai
-kaarra leveästi jyrkissä käännöksissä, ja kiihdyttävät jokaisen
-käännöksen jälkeen täyteen vauhtiin.

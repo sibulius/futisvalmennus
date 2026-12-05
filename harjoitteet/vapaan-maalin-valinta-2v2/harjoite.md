@@ -44,7 +44,3 @@ Puolustajat harjoittelevat parina kahden maalin suojaamista.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä ja tarkista olan yli,
   kumpi maali on vapaana; ensimmäinen kosketus pois paineesta sitä kohti.
 - **Kaikki:** maali vain laukaisualueelta – hae tilaa ja ajoitusta, älä laukaise kaukaa.
-
-## Onnistumisen mittari
-Hyökkääjät tekevät suurimman osan maaleistaan vapaaseen maaliin pelin
-painopisteen vaihdon tai ensimmäisen kosketuksen suunnanmuutoksen jälkeen.

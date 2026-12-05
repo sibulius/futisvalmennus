@@ -50,7 +50,3 @@ Valitaan 1–2 kerrallaan.
 - Kannusta joukkuekaveria ja ole valmiina lähtöön ennen kuin hän tulee
   vaihtoon.
 - Palautuksessa kävele jonossa ja hengitä rauhallisesti, älä istu.
-
-## Onnistumisen mittari
-Kierrosajat pysyvät lähes samoina kisan alusta loppuun, eikä kulmia
-oikaista.

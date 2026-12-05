@@ -58,8 +58,3 @@ Valitaan 1–2 kerrallaan.
 - Sopikaa joukkueena, kuka vartioi, kuka ryöstää ja kuka pelastaa.
 - Pelasta vanki silloin, kun vartijat ovat sidottuina muihin ryöstäjiin.
 - Kuljeta pallo pesään pehmeillä kosketuksilla ja katse ylhäällä.
-
-## Onnistumisen mittari
-Pelaajat liikkuvat jatkuvasti ja lähtevät vastustajan alueelle omasta
-aloitteestaan. Joukkueet jakavat tehtäviä keskenään, ja vankeja
-pelastetaan aktiivisesti.

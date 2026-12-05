@@ -61,9 +61,3 @@ Valitaan 1–2 kerrallaan.
   kosketuksen.
 - **1P riiston jälkeen:** ensimmäinen kosketus pois painostajasta ja nopea
   hyökkäys isoon maaliin.
-
-## Onnistumisen mittari
-Puolustajat pysäyttävät hyökkääjän vauhdin ennen maaleja ja pakottavat hänet
-yhä useammin varjossa olevan maalin suuntaan tai sivurajalle. Riistojen
-jälkeen hyökkäys isoon maaliin lähtee ilman viivettä. Pisteitä lasketaan
-kierroksittain.

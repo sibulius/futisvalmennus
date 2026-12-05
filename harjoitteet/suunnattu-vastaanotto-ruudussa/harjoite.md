@@ -52,7 +52,3 @@ Valitaan 1–2 kerrallaan.
   takaa, jalkapohjapysäytys ja käännös takaisin omaan jonoon.
 - **Syöttäjä:** maasyöttö vastaanottajan etujalalle, sopivalla vauhdilla.
 - **Syöttäjä:** ajoita lähtö ruutuun edellisen pelaajan ensimmäiseen kosketukseen.
-
-## Onnistumisen mittari
-Pallo lähtee ensimmäisellä kosketuksella ruudun sivusta ulos ilman toista
-korjaavaa kosketusta yhä useammin, myös heikommalla jalalla.

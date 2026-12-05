@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - **Keskipelaaja:** molempien jalkojen käyttö.
 - **Keskipelaaja:** kommunikointi: pyydä syöttöä tai heittoa kuuluvalla äänellä.
 - **Syöttäjä:** syötä vasta, kun keskipelaaja on liikkeellä ja vartalo auki.
-
-## Onnistumisen mittari
-Keskipelaajat lähtevät syöttäjää kohti vinosti ja kääntyvät ensimmäisellä
-kosketuksella kohti seuraavaa syöttäjää yhä useammin, myös heikommalla jalalla.

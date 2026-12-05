@@ -56,8 +56,3 @@ Valitaan 1–2 kerrallaan.
 - **1P:** pidä etäisyys, joka ei päästä hyökkääjää ohi mutta ei myöskään anna hänen kiertää.
 - **1P:** riisto vasta, kun hyökkääjä tekee virheen (liian pitkä kosketus, katse pallossa, huono asento).
 - **1P:** jos et voi riistää, jatka ohjaamista äläkä syöksy.
-
-## Onnistumisen mittari
-Puolustajat pakottavat yhä useamman hyökkääjän sivurajan suuntaan ja
-riistävät pallon useammin oikealla hetkellä kuin syöksymällä. Puolustajan
-pisteitä lasketaan intervallin aikana.

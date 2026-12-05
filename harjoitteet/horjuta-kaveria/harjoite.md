@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Keskivartalo on jännitettynä ennen kuin pari tönäisee.
 - Tönäisy tehdään kämmenellä olkapäähän, ei kasvoihin eikä lyöden.
 - Selän takana oleva käsi pysyy paikallaan koko jakson ajan.
-
-## Onnistumisen mittari
-Pelaaja pysyy tönäisyn jälkeen yhdellä jalalla ja palauttaa asentonsa
-hallitusti.
