@@ -173,12 +173,7 @@ def rakenna() -> int:
     for h in harjoitteet:
         h["kaikki_alavaiheet"] = [h["alavaihe"]] + list(h.get("myos_alavaiheet") or [])
         h["kaikki_vaiheet"] = list(dict.fromkeys(sn.alavaiheet[a][0] for a in h["kaikki_alavaiheet"]))
-        # Peliteot: alavaiheista (esim. tekniikka) sekä harjoiteltavien roolien peliteoista
-        # (pelin_keskus.roolit → sanaston roolien_peliteot; vastaroolit eivät tuo tekoja).
-        roolien = [x for r in (h.get("pelin_keskus") or {}).get("roolit", [])
-                   for x in s["pelin_keskus"].get("roolien_peliteot", {}).get(r, [])]
-        loydetyt = set(sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])) | set(roolien)
-        h["peliteot"] = [tk for tk in sn.peliteot if tk in loydetyt]
+        h["peliteot"] = sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
 
     if KOHDE.exists():
         shutil.rmtree(KOHDE)
@@ -317,10 +312,12 @@ def rakenna() -> int:
              piilota={"tilanne", "rooli"},
              suodattimet=suodatinvalinnat(s, sn, pk_harjoitteet), otsikko="Pelin keskus")
 
-    # Peliteot: tekonapit ryhmittäin, harjoitteet yhtenä listana.
+    # Peliteot: tekonapit ryhmittäin, lista ryhmiteltynä teoittain.
     teko_lkm = {tk: sum(tk in h["peliteot"] for h in pt_harjoitteet) for tk in sn.peliteot}
     kirjoita("peliteot", listaus, harjoitteet=pt_harjoitteet, vaihe="peliteot", osio="peliteot",
-             ryhmat=[(None, None, pt_harjoitteet)],  # yksi lista: harjoitteella on useita tekoja
+             ryhma_kentta="peliteot",
+             ryhmat=[(tk, sn.peliteot[tk]["nimi"], [h for h in pt_harjoitteet if tk in h["peliteot"]])
+                     for tk, n in teko_lkm.items() if n],
              napit=[{"kentta": "peliteko", "otsikko": "Peliteko",
                      "rivit": [(ryhma["nimi"], [(tk, tt["nimi"], teko_lkm[tk]) for tk, tt in ryhma["teot"].items()])
                                for ryhma in s["peliteot"].values()]}],
