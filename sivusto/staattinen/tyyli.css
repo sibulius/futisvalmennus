@@ -98,6 +98,8 @@ button { width: auto; cursor: pointer; align-self: end; }
 
 /* Kortit (matala vaakakortti) */
 .ryhmaotsikko { font-size: 1.15rem; margin: 24px 0 10px; }
+.osasto-otsikko { font-size: 1.45rem; margin: 36px 0 4px; padding-bottom: 4px; border-bottom: 2px solid var(--korostus); }
+.korttirivi { font-size: .85rem; font-weight: 600; color: var(--heikko); margin: 12px 0 6px; }
 .kortit { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
 .kortti a { display: flex; height: 100%; text-decoration: none; color: inherit;

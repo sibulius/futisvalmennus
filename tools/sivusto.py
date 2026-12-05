@@ -243,8 +243,10 @@ def rakenna() -> int:
         {"avain": "peliteot", "nimi": "Peliteot",
          "kuvaus": "Harjoitteet pelaajan kentällä suorittaman teon mukaan.",
          "maara": len(pt_harjoitteet),
-         "linkit": [(f"peliteot/?peliteko={tk}", tt["nimi"], n) for tk, tt in sn.peliteot.items()
-                    if (n := sum(tk in h["peliteot"] for h in pt_harjoitteet))]},
+         "linkit": [],
+         "rivit": [(ryhma["nimi"], linkit) for ryhma in s["peliteot"].values()
+                   if (linkit := [(f"peliteot/?peliteko={tk}", tt["nimi"], n) for tk, tt in ryhma["teot"].items()
+                                  if (n := sum(tk in h["peliteot"] for h in pt_harjoitteet))])]},
         {"avain": "oheisharjoittelu", "nimi": sn.ryhmat["oheisharjoittelu"]["nimi"],
          "kuvaus": "Alkulämmittely, fysiikka ja loppufysiikka aiheittain.",
          "maara": len(ryhman_harjoitteet("oheisharjoittelu")),
@@ -316,8 +318,9 @@ def rakenna() -> int:
     teko_lkm = {tk: sum(tk in h["peliteot"] for h in pt_harjoitteet) for tk in sn.peliteot}
     kirjoita("peliteot", listaus, harjoitteet=pt_harjoitteet, vaihe="peliteot", osio="peliteot",
              ryhma_kentta="peliteot",
-             ryhmat=[(tk, sn.peliteot[tk]["nimi"], [h for h in pt_harjoitteet if tk in h["peliteot"]])
-                     for tk, n in teko_lkm.items() if n],
+             osastot=[(ryhma["nimi"], [(tk, tt["nimi"], [h for h in pt_harjoitteet if tk in h["peliteot"]])
+                                        for tk, tt in ryhma["teot"].items() if teko_lkm[tk]])
+                      for ryhma in s["peliteot"].values() if any(teko_lkm[tk] for tk in ryhma["teot"])],
              napit=[{"kentta": "peliteko", "otsikko": "Peliteko",
                      "rivit": [(ryhma["nimi"], [(tk, tt["nimi"], teko_lkm[tk]) for tk, tt in ryhma["teot"].items()])
                                for ryhma in s["peliteot"].values()]}],

@@ -100,13 +100,18 @@
 </form>
 
 <p id="maara" class="maara" aria-live="polite">{{ harjoitteet | length }} harjoitetta</p>
-{% for ryhma, nimi, lista in ryhmat %}
+{% for osasto, osaston_ryhmat in osastot or [(None, ryhmat)] %}
+<div class="osasto">
+{% if osasto %}<h2 class="osasto-otsikko">{{ osasto }}</h2>{% endif %}
+{% for ryhma, nimi, lista in osaston_ryhmat %}
 <section class="ryhma">
-  {% if nimi %}<h2 class="ryhmaotsikko">{{ nimi }}</h2>{% endif %}
+  {% if nimi %}<{{ "h3" if osasto else "h2" }} class="ryhmaotsikko">{{ nimi }}</{{ "h3" if osasto else "h2" }}>{% endif %}
   <ul class="kortit">
     {% for h in lista %}{% include "kortti.html" %}{% endfor %}
   </ul>
 </section>
+{% endfor %}
+</div>
 {% endfor %}
 <p id="tyhja" class="tyhja" hidden>Ei harjoitteita näillä valinnoilla.</p>
 {% if vaihe %}<p class="kaikki-linkki"><a href="{{ juuri }}harjoitteet/">Kaikki harjoitteet ja suodattimet vaiheiden yli →</a></p>{% endif %}

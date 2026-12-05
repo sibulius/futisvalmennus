@@ -15,11 +15,14 @@ peliteon tai oheisharjoittelun aiheen mukaan – tai hae kaikista {{ maara }} ha
   <li class="vaihekortti">
     <h2><a href="{{ o.avain }}/">{{ o.nimi }}</a></h2>
     <p class="maara">{{ o.kuvaus }}{% if o.maara %} · {{ o.maara }} harjoite{{ "tta" if o.maara != 1 }}{% endif %}</p>
+    {% for rivi, linkit in o.rivit or [(None, o.linkit)] %}
+    {% if rivi %}<h3 class="korttirivi">{{ rivi }}</h3>{% endif %}
     <ul class="alavaiheet">
-      {% for href, nimi, n in o.linkit %}
+      {% for href, nimi, n in linkit %}
       <li>{% if n != 0 %}<a href="{{ href }}">{{ nimi }}{% if n %} <span class="lkm">{{ n }}</span>{% endif %}</a>{% else %}<span class="tyhja-alavaihe">{{ nimi }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
+    {% endfor %}
   </li>
   {% endfor %}
 </ul>

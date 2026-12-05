@@ -4,6 +4,7 @@
   const lomake = document.getElementById("suodattimet");
   const kortit = Array.from(document.querySelectorAll(".kortti"));
   const ryhmat = Array.from(document.querySelectorAll(".ryhma"));
+  const osastot = Array.from(document.querySelectorAll(".osasto"));
   const maara = document.getElementById("maara");
   const tyhja = document.getElementById("tyhja");
   const lisat = document.getElementById("lisasuodattimet");
@@ -65,6 +66,7 @@
     }
     const n = nakyvat.size;
     for (const r of ryhmat) r.hidden = !r.querySelector(".kortti:not([hidden])");
+    for (const o of osastot) o.hidden = !o.querySelector(".kortti:not([hidden])");
     maara.textContent = n + " / " + kaikkiaan + " harjoitetta";
     tyhja.hidden = n !== 0;
     if (tallenna) {
