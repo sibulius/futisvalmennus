@@ -20,6 +20,7 @@ harjoitteet/
   harjoitekaavio/           # kenttäkaaviot (tyyli D)
   harjoituspaiva-pdf/       # harjoituspäivän suunnitelma A4-PDF:ksi
   harjoitusviikko-pdf/      # harjoitusviikon suunnitelma A4-PDF:ksi
+  harjoitusjakso-pdf/       # usean viikon harjoitusjakso A4-PDF:ksi
 schema/harjoite.schema.json # frontmatterin rakenne
 tools/tarkista.py           # tarkistus (ajetaan myös GitHub Actionsissa)
 tools/kaavio.py             # kaaviokirjasto (tyyli D)
