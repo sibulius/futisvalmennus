@@ -3,6 +3,7 @@ tunniste: kolme-tehtavaa
 nimi: Kolme tehtävää
 vaihe: tekniikka
 alavaihe: havainnointi
+peliteot: [havainnointi, suojaaminen, prassaaminen, riistaminen]
 painopiste: Jatkuva tilannekuva, pallon suojaaminen ja riiston yrittäminen, kun oma tehtävä vaihtuu kesken pelin
 ika: []
 kesto_min: 12

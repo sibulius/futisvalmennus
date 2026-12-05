@@ -162,7 +162,7 @@ def rakenna() -> int:
     for h in harjoitteet:
         h["kaikki_alavaiheet"] = [h["alavaihe"]]
         h["kaikki_vaiheet"] = list(dict.fromkeys(sn.alavaiheet[a][0] for a in h["kaikki_alavaiheet"]))
-        h["peliteot"] = sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
+        h["peliteot"] = h.get("peliteot") or sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
 
     if KOHDE.exists():
         shutil.rmtree(KOHDE)

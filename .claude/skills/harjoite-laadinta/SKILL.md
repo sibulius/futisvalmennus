@@ -17,6 +17,8 @@ Jos käyttäjä antaa vapaan kuvauksen, päättele luokittelu ja näytä se hyv�
 
 ## 3. Tarkista luokittelu
 - Yksi päävaihe ja yksi alavaihe; toissijaisia alavaiheita ei merkitä.
+- Tekniikkaharjoitteeseen merkitään `peliteot`-kenttään harjoitellut peliteot
+  (sanasto.yml → peliteot), pääpeliteko ensin.
 - Roolit kuuluvat vaiheen `sallitut_roolit`-listaan. Merkitse vain harjoittelevan
   puolen roolit (hyökkäämisessä 1H–3H, puolustamisessa 1P–3P); vastustajan rooleja ei merkitä.
   Siirtymissä tilanne on jo muuttunut: roolit ovat joko hyökkäyksen (1H) tai puolustuksen (1P).

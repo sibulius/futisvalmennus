@@ -28,6 +28,10 @@
     "puoli": { "type": "string" },
     "tehtavat": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
     "painopiste": { "type": "string", "minLength": 3 },
+    "peliteot": {
+      "description": "Harjoitteen peliteot (valinnainen); ilman kenttää peliteot päätellään alavaiheesta.",
+      "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true
+    },
     "ika": { "type": "array", "items": { "type": "string", "pattern": "^U[0-9]{1,2}$" }, "uniqueItems": true },
     "kesto_min": { "type": "integer", "minimum": 1, "maximum": 120 },
     "pelaajat": { "type": "integer", "minimum": 1, "maximum": 40 },
