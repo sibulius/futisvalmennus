@@ -58,5 +58,3 @@ Valitaan 1–2 kerrallaan.
   ennen kuin puolustaja ehtii asettua.
 - **1H:** kuljeta puolustajaa kohti, ja kun hän sitoutuu, syötä vapaalle.
 - **2H:** pysy leveällä tai syvällä, jotta puolustaja ei voi peittää molempia.
-- **1H ja 2H pallonmenetyksen jälkeen:** heti painostamaan ja pallo takaisin
-  viidessä sekunnissa, ettei puolustaja pääse isolle maalille.

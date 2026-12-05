@@ -50,6 +50,4 @@ toiseen.
   kosketus menosuuntaan – molemmilla jaloilla.
 - **2H:** ota kulma 1H:hon, jotta syöttövaihtoehto on aina tarjolla.
 - **Päätypelaaja:** katso ennen syöttöä, kumpi keskipelaaja on vapaana; syötä etummaiselle jalalle.
-- **Roolinvaihto:** riiston jälkeen katse heti omaan päätypelaajaan; pallon
-  menettänyt joukkue siirtyy välittömästi puolustamaan.
 - **Kaikki:** katso olan yli ennen vastaanottoa.

@@ -65,6 +65,3 @@ Valitaan 1–2 kerrallaan.
 - **2H ja 3H:** tarjoudu leveyteen tai syvyyteen pois puolustajan varjosta,
   jotta 1H:lla on syöttövaihtoehto.
 - **2H ja 3H:** seuraa laukausta maalille toisen pallon varalta.
-- **Roolin vaihtuessa:** kun pallo menee toiselle jonolle, käänny heti
-  puolustamaan ja ota lähin vastustaja tai syöttölinja.
-- **Maalivahti:** ohjaa puolustajia ja asetu laukaisukulman mukaan.

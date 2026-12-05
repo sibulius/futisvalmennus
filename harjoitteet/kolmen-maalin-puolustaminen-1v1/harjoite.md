@@ -59,5 +59,3 @@ Valitaan 1–2 kerrallaan.
   kohti tai sivurajalle.
 - **1P:** riisto vasta, kun hyökkääjä tekee virheen, esimerkiksi liian pitkän
   kosketuksen.
-- **1P riiston jälkeen:** ensimmäinen kosketus pois painostajasta ja nopea
-  hyökkäys isoon maaliin.

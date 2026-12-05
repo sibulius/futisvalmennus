@@ -60,4 +60,3 @@ Valitaan 1–2 kerrallaan.
   hidastaminen – älä mene riistoon yksin, vaan odota apua.
 - **Takaa tuleva (2P):** täysi spurtti ja paluu pallon ja maalin väliin.
 - **Kommunikointi:** kumpi painostaa pallollista, kumpi ottaa vapaan.
-- **Pallon voiton jälkeen:** nopea hyökkäys isoon maaliin.
