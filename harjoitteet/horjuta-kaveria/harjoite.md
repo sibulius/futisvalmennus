@@ -3,7 +3,6 @@ tunniste: horjuta-kaveria
 nimi: Horjuta kaveria
 vaihe: fysiikka
 alavaihe: tasapaino
-paineistaminen: ei
 painopiste: Tasapaino ja keskivartalon hallinta yhdellä jalalla, kun pari yrittää horjuttaa tönäisyillä
 ika: [U8, U9, U10, U11, U12, U13, U14, U15]
 kesto_min: 5

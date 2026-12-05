@@ -4,8 +4,6 @@ nimi: Syöttö kiinteälle hyökkääjälle 3v3
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
 myos_alavaiheet: [avaaminen]
-alue: koko_kentta
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 3v3

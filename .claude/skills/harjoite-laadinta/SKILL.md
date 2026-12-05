@@ -20,14 +20,13 @@ Jos käyttäjä antaa vapaan kuvauksen, päättele luokittelu ja näytä se hyv�
   alavaihetta, lisää se `myos_alavaiheet`-kenttään (enintään 2) ja kerro siitä käyttäjälle.
 - Roolit kuuluvat vaiheen `sallitut_roolit`-listaan.
 - Tilanteen lukumäärä ja roolit eivät ole ristiriidassa (2v1 → 1H, 2H vs. 1P).
-- Paineistaminen: ei, passiivinen, puoliaktiivinen tai aktiivinen (sanasto.yml).
 - Kaistat vain, jos harjoite kohdistuu niihin; vasen/oikea hyökkäyssuuntaan.
 - Vakiotilanteissa `puoli` ja `tehtavat`.
 - Tekninen drilli ilman vastustajaa ja pelin vaihetta: `vaihe: tekniikka`,
-  alavaiheeksi harjoiteltava taito, `paineistaminen: ei`; `pelin_keskus` ja `alue` jätetään pois.
+  alavaiheeksi harjoiteltava taito; `pelin_keskus` jätetään pois.
 - Lämmittelyksi tehty harjoite: `vaihe: alkulammittely`; fyysistä ominaisuutta
   kehittävä harjoite: `vaihe: fysiikka`; harjoituksen lopuksi tehtävä
-  fyysinen osio: `vaihe: loppufysiikka`. Kuten tekniikassa, `pelin_keskus` ja `alue`
+  fyysinen osio: `vaihe: loppufysiikka`. Kuten tekniikassa, `pelin_keskus`
   jätetään pois (sanastossa `ilman_pelin_keskusta: true`).
 
 ## 4. Luo tiedostot

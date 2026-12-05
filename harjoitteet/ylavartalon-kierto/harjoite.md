@@ -3,7 +3,6 @@ tunniste: ylavartalon-kierto
 nimi: Ylävartalon kierto
 vaihe: alkulammittely
 alavaihe: dynaaminen_liikkuvuus
-paineistaminen: ei
 painopiste: Rintarangan ja hartioiden liikkuvuus kiertoliikkeessä ennen syöttöjä, laukauksia ja suunnanmuutoksia
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 2

@@ -3,7 +3,6 @@ tunniste: jalkaheiluri-eteen-ja-taakse
 nimi: Jalkaheiluri eteen ja taakse
 vaihe: alkulammittely
 alavaihe: dynaaminen_liikkuvuus
-paineistaminen: ei
 painopiste: Lonkan koukistajien ja takareisien liikkuvuus sekä tasapaino tukijalan varassa ennen kovempia suorituksia
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 4

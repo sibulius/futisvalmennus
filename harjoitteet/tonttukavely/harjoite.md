@@ -3,7 +3,6 @@ tunniste: tonttukavely
 nimi: Tonttukävely
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Etureisien ja pakaran aktivointi sekä lonkan ja nilkan liikkuvuus syvässä kyykyssä
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

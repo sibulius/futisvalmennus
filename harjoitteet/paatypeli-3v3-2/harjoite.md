@@ -4,8 +4,6 @@ nimi: Päätypeli 3v3+2
 vaihe: hyokkaaminen
 alavaihe: rakentaminen
 myos_alavaiheet: [keskialueen_puolustaminen]
-alue: keskikolmannes
-paineistaminen: aktiivinen
 pelin_keskus:
   tilanne: 3v2
   roolit: [1H, 2H, 3H]

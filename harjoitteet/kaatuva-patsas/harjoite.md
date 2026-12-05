@@ -3,7 +3,6 @@ tunniste: kaatuva-patsas
 nimi: Kaatuva patsas
 vaihe: loppufysiikka
 alavaihe: lihaskunto
-paineistaminen: ei
 painopiste: Takareisien jarruttava voima, kun vartalo kaatuu suorana polvien varassa eteen
 ika: [U12, U13, U14, U15]
 kesto_min: 8

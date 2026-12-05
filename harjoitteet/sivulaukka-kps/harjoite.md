@@ -3,7 +3,6 @@ tunniste: sivulaukka-kps
 nimi: Sivulaukka KPS
 vaihe: fysiikka
 alavaihe: ketteryys
-paineistaminen: ei
 painopiste: Nopea ja rytmikäs sivulaukka vuorotellen vasemmalle ja oikealle, suunnanmuutos ja pysähtyminen sivuttaisliikkeestä ja uudelleen liikkeelle lähteminen kivi-paperi-sakset-kisan jälkeen
 ika: [U8, U9, U10, U11, U12, U13]
 kesto_min: 10

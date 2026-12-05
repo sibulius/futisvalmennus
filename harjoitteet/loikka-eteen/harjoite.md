@@ -3,7 +3,6 @@ tunniste: loikka-eteen
 nimi: Loikka eteen
 vaihe: fysiikka
 alavaihe: voima
-paineistaminen: ei
 painopiste: Jalkojen räjähtävä voima tasajalkaloikassa sekä pehmeä ja hallittu alastulo pidolla
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 6

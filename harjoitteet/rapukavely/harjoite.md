@@ -3,7 +3,6 @@ tunniste: rapukavely
 nimi: Rapukävely
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Hartioiden, keskivartalon ja pakaroiden herättely, kun pelaaja etenee käsien ja jalkojen varassa lantio ylhäällä
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

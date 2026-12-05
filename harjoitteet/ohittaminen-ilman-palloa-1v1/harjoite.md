@@ -3,7 +3,6 @@ tunniste: ohittaminen-ilman-palloa-1v1
 nimi: Ohittaminen ilman palloa 1v1
 vaihe: tekniikka
 alavaihe: ohittaminen
-paineistaminen: aktiivinen
 painopiste: Vartaloharhautus sekä suunnan ja tempon muutokset ilman palloa; puolustajalla nopea lähtö vastaan, jarrutus ja ohjaaminen sivurajaa kohti; nopea reagointi roolin vaihtuessa
 ika: [U12, U13]
 kesto_min: 15

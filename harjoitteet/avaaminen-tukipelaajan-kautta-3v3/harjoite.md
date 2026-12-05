@@ -3,8 +3,6 @@ tunniste: avaaminen-tukipelaajan-kautta-3v3
 nimi: Avaaminen tukipelaajan kautta 3v3
 vaihe: hyokkaaminen
 alavaihe: avaaminen
-alue: koko_kentta
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 3v3

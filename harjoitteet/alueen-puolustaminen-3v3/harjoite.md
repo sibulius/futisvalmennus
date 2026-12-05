@@ -4,8 +4,6 @@ nimi: Alueen puolustaminen 3v3
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
 myos_alavaiheet: [prassaaminen]
-alue: oma_kolmannes
-paineistaminen: aktiivinen
 kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 3v3

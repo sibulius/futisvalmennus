@@ -35,7 +35,7 @@ tarkistuksen jokaisesta pushista ja pull requestista.
 
 Pankki julkaistaan osoitteessa <https://sibulius.github.io/futisvalmennus/>.
 Etusivulla pelin vaiheet ovat kortteina. Vaiheen sivulla harjoitteet on ryhmitelty
-alavaiheittain, ja niitä voi suodattaa alueen, tilanteen, roolin, paineistamisen,
+alavaiheittain, ja niitä voi suodattaa tilanteen, roolin,
 ikäluokan, keston ja pelaajamäärän mukaan. Kaikki harjoitteet -sivulla samat
 suodattimet toimivat vaiheiden yli. Suodatetun näkymän voi jakaa linkkinä.
 

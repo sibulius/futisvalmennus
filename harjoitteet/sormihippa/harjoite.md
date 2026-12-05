@@ -3,7 +3,6 @@ tunniste: sormihippa
 nimi: Sormihippa
 vaihe: alkulammittely
 alavaihe: lammittelyleikit
-paineistaminen: ei
 painopiste: Keskivartalon ja ylävartalon aktivointi kilpailullisessa parileikissä hyvässä polviasennossa
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 6

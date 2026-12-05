@@ -4,8 +4,6 @@ nimi: Ruletti maalille 2v1
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
 myos_alavaiheet: [viimeistely]
-alue: hyokkayskolmannes
-paineistaminen: aktiivinen
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]

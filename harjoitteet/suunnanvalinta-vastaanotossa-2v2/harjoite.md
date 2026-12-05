@@ -4,8 +4,6 @@ nimi: Suunnanvalinta vastaanotossa 2v2
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
 myos_alavaiheet: [viimeistely]
-alue: hyokkayskolmannes
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

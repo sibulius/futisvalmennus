@@ -4,7 +4,6 @@ nimi: Kuljetus ristikkäisiin kulmiin
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
 myos_alavaiheet: [kuljettaminen, syottaminen]
-paineistaminen: ei
 painopiste: Pallollinen lämmittely, jossa kuljetus ristikkäiseen kulmaan etenee eri jaloilla kuljettamisesta harhautuksiin ja syöttöön kuljetuksesta
 ika: []
 kesto_min: 12

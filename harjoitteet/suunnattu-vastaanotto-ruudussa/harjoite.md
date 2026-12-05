@@ -4,7 +4,6 @@ nimi: Suunnattu vastaanotto ruudussa
 vaihe: tekniikka
 alavaihe: vastaanotto
 myos_alavaiheet: [syottaminen]
-paineistaminen: ei
 painopiste: Liike palloa kohti, avoin vartalo ja ohjaava ensimmäinen kosketus ruudusta ulos sivulle
 ika: [U12, U13]
 kesto_min: 12

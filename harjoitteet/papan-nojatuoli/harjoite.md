@@ -3,7 +3,6 @@ tunniste: papan-nojatuoli
 nimi: Papan nojatuoli
 vaihe: loppufysiikka
 alavaihe: lihaskunto
-paineistaminen: ei
 painopiste: Etureisien voima, kun vartalo kallistuu suorana polvien varassa taaksepäin ja palaa takaisin
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 5

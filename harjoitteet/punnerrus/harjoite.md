@@ -3,7 +3,6 @@ tunniste: punnerrus
 nimi: Punnerrus
 vaihe: loppufysiikka
 alavaihe: lihaskunto
-paineistaminen: ei
 painopiste: Rinta-, olka- ja ojentajalihasten voima sekä keskivartalon pito, kun vartalo laskee ja nousee suorana linjana
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 4

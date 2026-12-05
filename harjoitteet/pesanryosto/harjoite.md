@@ -3,7 +3,6 @@ tunniste: pesanryosto
 nimi: Pesänryöstö
 vaihe: alkulammittely
 alavaihe: lammittelyleikit
-paineistaminen: ei
 painopiste: Lähdöt, suunnanmuutokset ja havainnointi joukkueleikissä, jossa pelaajat ryöstävät palloja vastustajan pesästä, vartioivat omaa aluettaan ja pelastavat vangiksi jääneitä
 ika: [U8, U9, U10, U11, U12, U13]
 kesto_min: 12

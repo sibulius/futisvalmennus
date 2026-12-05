@@ -3,7 +3,6 @@ tunniste: ympyraviesti
 nimi: Ympyräviesti
 vaihe: loppufysiikka
 alavaihe: loppujuoksut
-paineistaminen: ei
 painopiste: Toistuvien kovien kierrosten kestäminen joukkueiden välisessä viestikisassa, jossa palautus syntyy joukkuekavereiden juostessa
 ika: [U12, U13, U14, U15]
 kesto_min: 15

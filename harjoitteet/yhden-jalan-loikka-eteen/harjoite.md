@@ -3,7 +3,6 @@ tunniste: yhden-jalan-loikka-eteen
 nimi: Yhden jalan loikka eteen
 vaihe: fysiikka
 alavaihe: voima
-paineistaminen: ei
 painopiste: Tukijalan räjähtävä ponnistus ja polven nopea tuonti eteen sekä hallittu yhden jalan alastulo pidolla
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 8

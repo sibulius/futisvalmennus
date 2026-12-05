@@ -35,9 +35,6 @@
   {% for k, v in s.kaistat.items() %}<tr><th>{{ v.lyhenne }}</th><td>{{ v.nimi }}</td></tr>{% endfor %}
 </table>
 
-<h2>Paineistaminen</h2>
-<dl>{% for k, kuvaus in s.paineistaminen.items() %}<dt>{{ sn.paine(k) }}</dt><dd>{{ kuvaus }}</dd>{% endfor %}</dl>
-
 <h2>Luokittelusäännöt</h2>
 <ul>{% for r in s.saannot %}<li>{{ r }}</li>{% endfor %}</ul>
 {% endblock %}

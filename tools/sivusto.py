@@ -117,17 +117,11 @@ class Sanasto:
     def alavaihe(self, k):
         return self.alavaiheet[k][1]["nimi"]
 
-    def alue(self, k):
-        return self.s["alueet"][k]
-
     def kaista(self, k):
         return self.s["kaistat"][k]["nimi"]
 
     def kaista_lyh(self, k):
         return self.s["kaistat"][k]["lyhenne"]
-
-    def paine(self, k):
-        return k.capitalize() if k != "ei" else "Ei paineistusta"
 
     def vastinpari(self, alavaihe):
         return self.alavaiheet[alavaihe][1].get("vastinpari")
@@ -153,10 +147,8 @@ def suodatinvalinnat(s: dict, sn: "Sanasto", harjoitteet: list[dict]) -> dict:
         "vaiheet": [(k, v["nimi"], [(a, at["nimi"]) for a, at in v["alavaiheet"].items()
                                      if a in kaytetyt("kaikki_alavaiheet")])
                     for k, v in sn.vaiheet.items() if k in kaytetyt("kaikki_vaiheet")],
-        "alueet": [(k, v) for k, v in s["alueet"].items() if k in kaytetyt("alue")],
         "tilanteet": [t for t in s["pelin_keskus"]["tilanteet"] if t in tilanteet],
         "roolit": [r for r in sn.roolit if r in roolit],
-        "paineet": [(k, sn.paine(k)) for k in s["paineistaminen"] if k in kaytetyt("paineistaminen")],
         "iat": sorted(kaytetyt("ika"), key=ika_jarjestys),
         "kaistat": [(k, v["nimi"]) for k, v in s["kaistat"].items() if k in kaytetyt("kaistat")],
         "puolet": [p for p in s["vaiheet"].get("vakiotilanne", {}).get("puolet", []) if p in kaytetyt("puoli")],

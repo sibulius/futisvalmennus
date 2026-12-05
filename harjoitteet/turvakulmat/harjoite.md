@@ -4,7 +4,6 @@ nimi: Turvakulmat
 vaihe: alkulammittely
 alavaihe: lammittelyleikit
 myos_alavaiheet: [pallon_suojaaminen]
-paineistaminen: aktiivinen
 painopiste: Pallon suojaaminen ja kuljettaminen paineessa sekä aktiivinen prässääminen ja riistäminen pistekisana, jossa pallottomat yrittävät riistää pallon ja pallolliset pitää sen
 ika: [U9, U10, U11, U12, U13, U14, U15]
 kesto_min: 10

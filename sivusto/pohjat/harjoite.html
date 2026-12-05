@@ -14,12 +14,10 @@
   <tr><th>{{ sn.alavaiheen_nimi(h.vaihe) }}</th><td>{{ suodatin("alavaihe", h.alavaihe, sn.alavaihe(h.alavaihe)) }}</td></tr>
   {% if h.myos_alavaiheet %}<tr><th>Myös</th><td>{% for a in h.myos_alavaiheet %}{% set va = sn.alavaiheet[a][0] %}<a href="{{ juuri }}vaiheet/{{ va }}/?alavaihe={{ a }}">{{ sn.alavaihe(a) }}</a>{% if va != h.vaihe %} <span class="pieni">({{ sn.vaihe(va) }})</span>{% endif %}{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
   {% if h.peliteot %}<tr><th>Peliteot</th><td>{% for tk in h.peliteot %}<a href="{{ juuri }}peliteot/?peliteko={{ tk }}">{{ sn.peliteot[tk].nimi }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
-  {% if h.alue %}<tr><th>Alue</th><td>{{ suodatin("alue", h.alue, sn.alue(h.alue)) }}</td></tr>{% endif %}
   {% if pk.tilanne %}<tr><th>Pelin keskus</th><td>{{ suodatin("tilanne", pk.tilanne, pk.tilanne) }}:
     {% for r in pk.roolit %}{{ suodatin("rooli", r, r) }}{{ ", " if not loop.last }}{% endfor %}
     {% if pk.vastaroolit %} vastaan {% for r in pk.vastaroolit %}{{ suodatin("rooli", r, r) }}{{ ", " if not loop.last }}{% endfor %}{% endif %}
   </td></tr>{% endif %}
-  <tr><th>Paineistaminen</th><td>{{ suodatin("paineistaminen", h.paineistaminen, sn.paine(h.paineistaminen)) }}</td></tr>
   {% if h.kaistat %}<tr><th>Kaistat</th><td>{% for k in h.kaistat %}{{ suodatin("kaista", k, sn.kaista_lyh(k)) }} <span class="pieni">({{ sn.kaista(k) }})</span>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
   {% if h.puoli %}<tr><th>Puoli</th><td>{{ h.puoli }}</td></tr>{% endif %}
   {% if h.tehtavat %}<tr><th>Tehtävät</th><td>{{ h.tehtavat | join(", ") }}</td></tr>{% endif %}

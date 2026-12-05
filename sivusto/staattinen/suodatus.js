@@ -9,8 +9,8 @@
   const lisat = document.getElementById("lisasuodattimet");
   const vaiheValikko = lomake.elements.vaihe;          // vain Kaikki harjoitteet -sivulla
   const alavaihe = lomake.elements.alavaihe;          // select tai radionapit
-  const kentat = ["haku", "vaihe", "alavaihe", "peliteko", "alue", "tilanne", "rooli",
-                  "paineistaminen", "ika", "kaista", "puoli", "kesto", "pelaajat"];
+  const kentat = ["haku", "vaihe", "alavaihe", "peliteko", "tilanne", "rooli",
+                  "ika", "kaista", "puoli", "kesto", "pelaajat"];
   const kaikkiaan = new Set(kortit.map((k) => k.dataset.tunniste)).size;
   // Napit (radio) ovat aina näkyvissä; lisäsuodattimiin kuuluvat muut kentät.
   const lisaKentat = kentat.filter((k) => k !== "vaihe" && k !== "alavaihe" &&
@@ -31,7 +31,7 @@
     if (a.vaihe && !lista(d.vaiheet).includes(a.vaihe)) return false;
     if (a.alavaihe && !lista(d.alavaiheet).includes(a.alavaihe)) return false;
     if (a.peliteko && !lista(d.peliteot).includes(a.peliteko)) return false;
-    for (const k of ["alue", "tilanne", "paineistaminen", "puoli"]) {
+    for (const k of ["tilanne", "puoli"]) {
       if (a[k] && d[k] !== a[k]) return false;
     }
     if (a.rooli && !lista(d.roolit).includes(a.rooli)) return false;

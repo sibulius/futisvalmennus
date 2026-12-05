@@ -3,8 +3,6 @@ tunniste: avaamisen-loppupeli-4v4
 nimi: Avaamisen loppupeli 4v4
 vaihe: hyokkaaminen
 alavaihe: avaaminen
-alue: koko_kentta
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 3v2

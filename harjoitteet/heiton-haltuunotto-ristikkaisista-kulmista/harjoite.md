@@ -4,7 +4,6 @@ nimi: Heiton haltuunotto ristikkäisistä kulmista
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
 myos_alavaiheet: [vastaanotto, syottaminen]
-paineistaminen: ei
 painopiste: Pallollinen lämmittely, jossa pelaaja näyttää kädellä kosketuspinnan, ottaa sivurajaheittona heitetyn ilmapallon haltuun ja syöttää sen kulmaan, josta lähti
 ika: []
 kesto_min: 10

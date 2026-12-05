@@ -4,7 +4,6 @@ nimi: Loikka sivulle
 vaihe: fysiikka
 alavaihe: voima
 myos_alavaiheet: [ketteryys]
-paineistaminen: ei
 painopiste: Jalkojen räjähtävä voima sivusuuntaan ja hallittu alastulo yhdelle jalalle tasapainossa
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 6

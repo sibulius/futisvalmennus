@@ -3,7 +3,6 @@ tunniste: pohjepumppaus
 nimi: Pohjepumppaus
 vaihe: alkulammittely
 alavaihe: dynaaminen_liikkuvuus
-paineistaminen: ei
 painopiste: Pohkeiden ja akillesjänteiden liikkuvuus sekä takareisien avaaminen ennen juoksuja ja hyppyjä
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

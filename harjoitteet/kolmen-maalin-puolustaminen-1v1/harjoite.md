@@ -4,8 +4,6 @@ nimi: Kolmen maalin puolustaminen 1v1
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
 myos_alavaiheet: [prassaaminen, vastahyokkays]
-alue: oma_kolmannes
-paineistaminen: aktiivinen
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]
