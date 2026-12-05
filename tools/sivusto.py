@@ -123,9 +123,6 @@ class Sanasto:
     def kaista_lyh(self, k):
         return self.s["kaistat"][k]["lyhenne"]
 
-    def vastinpari(self, alavaihe):
-        return self.alavaiheet[alavaihe][1].get("vastinpari")
-
 
 def ika_jarjestys(ika: str) -> int:
     return int(ika[1:])
@@ -326,10 +323,8 @@ def rakenna() -> int:
         kohde.mkdir()
         if h["kaavio"]:
             shutil.copy2(h["kansio"] / "kaavio.svg", kohde / "kaavio.svg")
-        vp = sn.vastinpari(h["alavaihe"])
-        vastinparin = [x for x in harjoitteet if vp and vp in x["kaikki_alavaiheet"]]
         (kohde / "index.html").write_text(pohja.render(
-            **yhteiset, juuri="../../", h=h, vastinpari=vp, vastinparin=vastinparin,
+            **yhteiset, juuri="../../", h=h,
             osio=sn.ryhmasivu(sn.ryhma(h["vaihe"])),
             otsikko=h["nimi"]), encoding="utf-8")
 
