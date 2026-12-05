@@ -52,11 +52,19 @@ paineistaminen:
   puoliaktiivinen: Vastustajat saavat katkaista syöttöjä, mutta eivät riistä pallolliselta
   aktiivinen: Täysi paineistaminen ja riisto
 
+# --- Vaiheryhmät (verkkosivun pääjako) -----------------------------------
+# Vaihe kuuluu ryhmään `pelin_vaiheet`, ellei sille ole merkitty `ryhma`-avainta.
+# `alavaiheen_nimi` = millä nimellä alavaiheet näytetään ryhmän vaiheissa.
+vaiheryhmat:
+  pelin_vaiheet:    { nimi: Pelin vaiheet,    alavaiheen_nimi: Alavaihe }
+  oheisharjoitteet: { nimi: Oheisharjoitteet, alavaiheen_nimi: Aihe }
+
 # --- Pelin vaiheet ja alavaiheet ------------------------------------------
 vaiheet:
 
   alkulammittely:
     nimi: Alkulämmittely
+    ryhma: oheisharjoitteet
     sallitut_roolit: []
     ilman_pelin_keskusta: true     # pelin keskusta ja aluetta ei merkitä
     alavaiheet:
@@ -67,6 +75,7 @@ vaiheet:
 
   fysiikka:
     nimi: Fysiikka
+    ryhma: oheisharjoitteet
     sallitut_roolit: []
     ilman_pelin_keskusta: true
     alavaiheet:
@@ -182,6 +191,7 @@ vaiheet:
 
   loppufysiikka:
     nimi: Loppufysiikka
+    ryhma: oheisharjoitteet
     sallitut_roolit: []
     ilman_pelin_keskusta: true
     alavaiheet:

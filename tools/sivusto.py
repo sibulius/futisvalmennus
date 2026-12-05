@@ -89,11 +89,19 @@ class Sanasto:
         for va, vt in self.vaiheet.items():
             for aa, at in vt["alavaiheet"].items():
                 self.alavaiheet[aa] = (va, at)
+        self.ryhmat = s.get("vaiheryhmat") or {"pelin_vaiheet": {"nimi": "Pelin vaiheet"}}
         r = s["pelin_keskus"]["roolit"]
         self.roolit = {**r["hyokkaaminen"], **r["puolustaminen"]}
 
     def vaihe(self, k):
         return self.vaiheet[k]["nimi"]
+
+    def ryhma(self, vaihe):
+        return self.vaiheet[vaihe].get("ryhma", "pelin_vaiheet")
+
+    def alavaiheen_nimi(self, vaihe):
+        """Alavaiheen näkyvä nimi vaiheen ryhmässä (esim. oheisharjoitteissa "Aihe")."""
+        return self.ryhmat[self.ryhma(vaihe)].get("alavaiheen_nimi", "Alavaihe")
 
     def alavaihe(self, k):
         return self.alavaiheet[k][1]["nimi"]
@@ -167,19 +175,29 @@ def rakenna() -> int:
         trim_blocks=True,
         lstrip_blocks=True,
     )
+    env.tests["ryhmassa"] = lambda vk, rk: sn.ryhma(vk) == rk
     yhteiset = {"sn": sn, "repo": REPO, "haara": HAARA}
 
-    # Etusivu: vaiheet kortteina (sanaston järjestyksessä, myös tyhjät).
-    vaihekortit = []
-    for vk, v in sn.vaiheet.items():
-        omat = [h for h in harjoitteet if vk in h["kaikki_vaiheet"]]
-        vaihekortit.append({
-            "avain": vk, "nimi": v["nimi"], "maara": len(omat),
-            "alavaiheet": [(a, at["nimi"], sum(a in h["kaikki_alavaiheet"] for h in omat))
-                           for a, at in v["alavaiheet"].items()],
-        })
+    # Etusivu: vaiheet kortteina ryhmittäin (pelin vaiheet, oheisharjoitteet),
+    # ryhmän sisällä sanaston järjestyksessä, myös tyhjät.
+    vaiheryhmat = []
+    for rk, r in sn.ryhmat.items():
+        vaihekortit = []
+        for vk, v in sn.vaiheet.items():
+            if sn.ryhma(vk) != rk:
+                continue
+            omat = [h for h in harjoitteet if vk in h["kaikki_vaiheet"]]
+            vaihekortit.append({
+                "avain": vk, "nimi": v["nimi"], "maara": len(omat),
+                "alavaiheet": [(a, at["nimi"], sum(a in h["kaikki_alavaiheet"] for h in omat))
+                               for a, at in v["alavaiheet"].items()],
+            })
+        if vaihekortit:
+            vaiheryhmat.append({"avain": rk, "nimi": r["nimi"], "vaihekortit": vaihekortit,
+                                "maara": len({h["tunniste"] for h in harjoitteet if any(
+                                    sn.ryhma(v) == rk for v in h["kaikki_vaiheet"])})})
     (KOHDE / "index.html").write_text(env.get_template("etusivu.html").render(
-        **yhteiset, juuri="", vaihekortit=vaihekortit, maara=len(harjoitteet),
+        **yhteiset, juuri="", vaiheryhmat=vaiheryhmat, maara=len(harjoitteet),
         alavaihe_vaihe={a: va for a, (va, _) in sn.alavaiheet.items()},
         otsikko="Harjoitepankki"), encoding="utf-8")
 
@@ -202,7 +220,31 @@ def rakenna() -> int:
         (kohde / "index.html").write_text(listaus.render(
             **yhteiset, juuri="../../", harjoitteet=omat, ryhmat=ryhmat,
             suodattimet=suodatinvalinnat(s, sn, omat), vaihe=vk,
+            alavaiheen_nimi=sn.alavaiheen_nimi(vk), ylataso=sn.ryhmat[sn.ryhma(vk)]
+            if sn.ryhma(vk) != "pelin_vaiheet" else None, ylataso_avain=sn.ryhma(vk),
             otsikko=sn.vaihe(vk)), encoding="utf-8")
+
+    # Ryhmäsivut (muut kuin pelin vaiheet, esim. /oheisharjoitteet/): kaikki ryhmän
+    # harjoitteet, aiheet (alavaiheet) suodatusnappeina vaiheiden yli.
+    for rk, r in sn.ryhmat.items():
+        if rk == "pelin_vaiheet":
+            continue
+        vaiheet = [vk for vk in sn.vaiheet if sn.ryhma(vk) == rk]
+        omat = [h for h in harjoitteet if any(v in vaiheet for v in h["kaikki_vaiheet"])]
+        if not omat:
+            continue
+        ryhmat = [(a, at["nimi"], [h for h in omat if a in h["kaikki_alavaiheet"]])
+                  for vk in vaiheet for a, at in sn.vaiheet[vk]["alavaiheet"].items()]
+        ryhmat = [x for x in ryhmat if x[2]]
+        kohde = KOHDE / rk
+        kohde.mkdir(parents=True)
+        (kohde / "index.html").write_text(listaus.render(
+            **yhteiset, juuri="../", harjoitteet=omat, ryhmat=ryhmat,
+            suodattimet=suodatinvalinnat(s, sn, omat), vaihe=rk,
+            alavaiheen_nimi=r.get("alavaiheen_nimi", "Alavaihe"),
+            napit_vaiheittain=[(sn.vaihe(vk), [x for x in ryhmat if sn.alavaiheet[x[0]][0] == vk])
+                               for vk in vaiheet],
+            otsikko=r["nimi"]), encoding="utf-8")
 
     # Sanasto
     (KOHDE / "sanasto").mkdir()

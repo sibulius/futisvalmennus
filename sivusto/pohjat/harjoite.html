@@ -4,13 +4,14 @@
 {% set vaihesivu = juuri ~ "vaiheet/" ~ h.vaihe ~ "/" %}
 {% macro suodatin(avain, arvo, teksti) %}<a href="{{ vaihesivu }}?{{ avain }}={{ arvo | urlencode }}">{{ teksti }}</a>{% endmacro %}
 {% block sisalto %}
-<p class="murupolku"><a href="{{ juuri }}">Harjoitepankki</a> › <a href="{{ vaihesivu }}">{{ sn.vaihe(h.vaihe) }}</a> › <a href="{{ vaihesivu }}?alavaihe={{ h.alavaihe }}">{{ sn.alavaihe(h.alavaihe) }}</a></p>
+{% set rk = sn.ryhma(h.vaihe) %}
+<p class="murupolku"><a href="{{ juuri }}">Harjoitepankki</a> ›{% if rk != "pelin_vaiheet" %} <a href="{{ juuri }}{{ rk }}/">{{ sn.ryhmat[rk].nimi }}</a> ›{% endif %} <a href="{{ vaihesivu }}">{{ sn.vaihe(h.vaihe) }}</a> › <a href="{{ vaihesivu }}?alavaihe={{ h.alavaihe }}">{{ sn.alavaihe(h.alavaihe) }}</a></p>
 <h1>{{ h.nimi }}</h1>
 <p class="painopiste">{{ h.painopiste }}</p>
 
 <table class="luokittelu">
   <tr><th>Vaihe</th><td><a href="{{ vaihesivu }}">{{ sn.vaihe(h.vaihe) }}</a></td></tr>
-  <tr><th>Alavaihe</th><td>{{ suodatin("alavaihe", h.alavaihe, sn.alavaihe(h.alavaihe)) }}</td></tr>
+  <tr><th>{{ sn.alavaiheen_nimi(h.vaihe) }}</th><td>{{ suodatin("alavaihe", h.alavaihe, sn.alavaihe(h.alavaihe)) }}</td></tr>
   {% if h.myos_alavaiheet %}<tr><th>Myös</th><td>{% for a in h.myos_alavaiheet %}{% set va = sn.alavaiheet[a][0] %}<a href="{{ juuri }}vaiheet/{{ va }}/?alavaihe={{ a }}">{{ sn.alavaihe(a) }}</a>{% if va != h.vaihe %} <span class="pieni">({{ sn.vaihe(va) }})</span>{% endif %}{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
   {% if h.alue %}<tr><th>Alue</th><td>{{ suodatin("alue", h.alue, sn.alue(h.alue)) }}</td></tr>{% endif %}
   {% if pk.tilanne %}<tr><th>Pelin keskus</th><td>{{ suodatin("tilanne", pk.tilanne, pk.tilanne) }}:
