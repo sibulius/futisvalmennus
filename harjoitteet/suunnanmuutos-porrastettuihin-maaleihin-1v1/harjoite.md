@@ -7,7 +7,6 @@ myos_alavaiheet: [ohittaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Suunnanmuutos ja vartaloharhautus kahden eri suuntaan avautuvan maalin välillä; puolustajalla nopea lähtö, jarrutus ja asettuminen maalien väliin
 ika: [U12, U13]
 kesto_min: 12

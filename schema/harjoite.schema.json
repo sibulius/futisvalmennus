@@ -29,8 +29,7 @@
       "required": ["tilanne", "roolit"],
       "properties": {
         "tilanne": { "type": "string", "pattern": "^[1-9]v[1-9]$" },
-        "roolit": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true },
-        "vastaroolit": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+        "roolit": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true }
       }
     },
     "puoli": { "type": "string" },

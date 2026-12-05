@@ -6,7 +6,6 @@ alavaihe: viimeistely
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-  vastaroolit: [1P]
 painopiste: Pallollinen sitoo puolustajan kuljettamalla, syvyystuki vapautuu varjosta, ja kaksikko ratkaisee syötön tai oman laukauksen maalivahtia vastaan; puolustajalla syöttölinjan peittäminen ja hidastaminen
 ika: [U12, U13]
 kesto_min: 15

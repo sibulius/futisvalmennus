@@ -8,7 +8,6 @@ kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 2v2
   roolit: [1P, 2P]
-  vastaroolit: [1H, 2H]
 painopiste: 1P paineistaa ja ohjaa lähemmän sivurajan suuntaan, 2P sulkee syöttölinjan ja varmistaa; riiston ajoitus hyökkääjän virheestä
 ika: [U12, U13]
 kesto_min: 15

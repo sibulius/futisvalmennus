@@ -7,7 +7,6 @@ myos_alavaiheet: [viimeistely]
 pelin_keskus:
   tilanne: 3v3
   roolit: [1H, 2H, 3H]
-  vastaroolit: [1P, 2P, 3P]
 painopiste: Murtautuminen ja viimeistely aalloittain kasvavissa tilanteissa 1v0:sta 3v3:een; nopea vaihto hyökkääjästä puolustajaksi ja takaisin aina, kun seuraava pallo tulee
 ika: [U12, U13]
 kesto_min: 15

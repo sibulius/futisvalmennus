@@ -8,7 +8,6 @@ kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]
-  vastaroolit: [1H]
 painopiste: Paine pallolliselle, ohjaaminen lähemmän sivurajan yli ja riiston ajoitus hyökkääjän virheestä
 ika: [U12, U13]
 kesto_min: 15

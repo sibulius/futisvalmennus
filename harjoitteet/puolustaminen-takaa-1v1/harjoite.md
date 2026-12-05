@@ -7,7 +7,6 @@ myos_alavaiheet: [prassaaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]
-  vastaroolit: [1H]
 painopiste: Paluu takaa pallollisen rinnalle, vartalon käyttö ja pääsy pallon ja hyökkääjän väliin
 ika: [U12, U13]
 kesto_min: 12

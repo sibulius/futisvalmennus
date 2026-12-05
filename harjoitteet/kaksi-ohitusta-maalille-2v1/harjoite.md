@@ -7,7 +7,6 @@ myos_alavaiheet: [viimeistely]
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-  vastaroolit: [1P]
 painopiste: Kahden peräkkäisen puolustajan ohittaminen 2v1-ylivoimalla mahdollisimman nopeasti ja laukaus maalivahtia vastaan; syötön tai kuljetuksen valinta kahdesti puolustajan sijainnin mukaan
 ika: [U12, U13]
 kesto_min: 15

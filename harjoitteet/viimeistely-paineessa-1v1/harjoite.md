@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Nopea eteneminen kohti maalia ja laukaus, kun puolustaja painostaa sivulta; puolustajalla kiri, kulma pallolliseen ja laukauksen estäminen
 ika: [U12, U13]
 kesto_min: 15

@@ -142,7 +142,7 @@ def suodatinvalinnat(s: dict, sn: "Sanasto", harjoitteet: list[dict]) -> dict:
             h.get(kentta) if isinstance(h.get(kentta), list) else [h.get(kentta)]) if x}
     pk = [h["pelin_keskus"] for h in harjoitteet if h.get("pelin_keskus")]
     tilanteet = {p["tilanne"] for p in pk}
-    roolit = {r for p in pk for r in p["roolit"] + (p.get("vastaroolit") or [])}
+    roolit = {r for p in pk for r in p["roolit"]}
     return {
         "vaiheet": [(k, v["nimi"], [(a, at["nimi"]) for a, at in v["alavaiheet"].items()
                                      if a in kaytetyt("kaikki_alavaiheet")])
@@ -219,7 +219,7 @@ def rakenna() -> int:
 
     def roolin_harjoitteet(r):
         return [h for h in pk_harjoitteet
-                if r in h["pelin_keskus"]["roolit"] + (h["pelin_keskus"].get("vastaroolit") or [])]
+                if r in h["pelin_keskus"]["roolit"]]
 
     # Päävalikon osiot (etusivun kortit). Linkit ovat juuren suhteen.
     osiot = [

@@ -7,7 +7,6 @@ myos_alavaiheet: [vastahyokkays, vastaprassi]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Hyökkäys puolustajaa kohti kovassa vauhdissa ja läpimurto auki jäävään pikkumaaliin; puolustajalla nopea lähtö vastaan, jarrutus ja ohjaaminen; molemmilla siirtymä pallon vaihtaessa omistajaa
 ika: [U12, U13]
 kesto_min: 15

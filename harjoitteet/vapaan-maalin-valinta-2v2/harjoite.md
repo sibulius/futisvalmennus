@@ -8,7 +8,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 2v2
   roolit: [1H, 2H]
-  vastaroolit: [1P, 2P]
 painopiste: Orientoituminen ennen vastaanottoa ja ensimmäinen kosketus pois paineesta kohti vapaata maalia
 ika: [U12, U13]
 kesto_min: 15

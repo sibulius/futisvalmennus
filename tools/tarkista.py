@@ -89,7 +89,6 @@ def rakenna_skeema(s: dict) -> dict:
     pk = pr["pelin_keskus"]["properties"]
     pk["tilanne"]["enum"] = s["pelin_keskus"]["tilanteet"]
     pk["roolit"]["items"]["enum"] = roolit
-    pk["vastaroolit"]["items"]["enum"] = roolit
     pr["puoli"]["enum"] = vakio.get("puolet", [])
     pr["tehtavat"]["items"]["enum"] = vakio.get("tehtavat", [])
     return sk
@@ -132,12 +131,13 @@ def tarkista_harjoite(polku: Path, fm: dict, s: dict, validoija) -> None:
         for r in roolit:
             if r not in sallitut:
                 virhe(p, f"rooli '{r}' ei ole sallittu vaiheessa '{fm['vaihe']}'")
+    if len({r[-1] for r in roolit}) > 1:
+        virhe(p, "roolien on oltava vain toiselta puolelta (H tai P)")
     m = re.match(r"^(\d)v(\d)$", str(pk.get("tilanne", "")))
     if m:
         hyok, puol = int(m.group(1)), int(m.group(2))
-        kaikki = roolit + (pk.get("vastaroolit") or [])
-        h = [r for r in kaikki if r.endswith("H")]
-        pp = [r for r in kaikki if r.endswith("P")]
+        h = [r for r in roolit if r.endswith("H")]
+        pp = [r for r in roolit if r.endswith("P")]
         if len(h) > hyok:
             virhe(p, f"tilanne {pk['tilanne']}: hyökkääjärooleja {len(h)} > {hyok}")
         if len(pp) > puol:

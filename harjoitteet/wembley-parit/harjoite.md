@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 2v2
   roolit: [1H, 2H]
-  vastaroolit: [1P, 2P]
 painopiste: Viimeistely ruuhkassa, pallon suojaaminen ja parin yhteistyö, kun kaikki parit pelaavat samaa palloa
 ika: [U12, U13]
 kesto_min: 15

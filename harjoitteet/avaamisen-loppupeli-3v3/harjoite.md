@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-  vastaroolit: [1P]
 painopiste: Maalivahdin avaus ylivoimalla 2v1 ensimmäistä prässääjää vastaan
 ika: [U12, U13]
 kesto_min: 15
