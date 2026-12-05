@@ -3,7 +3,6 @@ tunniste: lapimurto-pikkumaaleihin-2v1
 nimi: Läpimurto pikkumaaleihin 2v1
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [vastaprassi, vastahyokkays]
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]

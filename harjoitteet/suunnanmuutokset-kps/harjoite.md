@@ -3,7 +3,6 @@ tunniste: suunnanmuutokset-kps
 nimi: Suunnanmuutokset KPS
 vaihe: fysiikka
 alavaihe: ketteryys
-myos_alavaiheet: [nopeus]
 painopiste: Nopeat 45, 90 ja 135 asteen suunnanmuutokset kartioiden ympäri, pysähtyminen kesken vauhdin ja uudelleen kiihdyttäminen kivi-paperi-sakset-kisan jälkeen
 ika: [U8, U9, U10, U11, U12, U13]
 kesto_min: 10

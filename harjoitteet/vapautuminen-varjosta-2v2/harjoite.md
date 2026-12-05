@@ -3,7 +3,6 @@ tunniste: vapautuminen-varjosta-2v2
 nimi: Vapautuminen varjosta 2v2
 vaihe: hyokkaaminen
 alavaihe: rakentaminen
-myos_alavaiheet: [vastahyokkays]
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

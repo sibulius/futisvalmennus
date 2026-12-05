@@ -3,7 +3,6 @@ tunniste: kaannokset-nelion-keskella
 nimi: Käännökset neliön keskellä
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
-myos_alavaiheet: [kaantyminen, kuljettaminen]
 painopiste: Pallollinen lämmittely, jossa pelaaja kuljettaa neliön keskustan läpi, kääntyy pallon kanssa vaihtuvalla käännöstavalla ja kuljettaa takaisin omaan kulmaan
 ika: []
 kesto_min: 10

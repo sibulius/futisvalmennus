@@ -3,7 +3,6 @@ tunniste: suoralaukaus-sivusyotosta
 nimi: Suoralaukaus sivusyötöstä
 vaihe: tekniikka
 alavaihe: laukominen
-myos_alavaiheet: [syottaminen]
 painopiste: Ajoitettu liike syötön eteen ja suoralaukaus yhdellä kosketuksella sivulta tulevasta maasyötöstä pikkumaaliin; syöttäjällä syötön ajoitus ja tarkkuus laukojan juoksun eteen
 ika: [U12, U13]
 kesto_min: 15

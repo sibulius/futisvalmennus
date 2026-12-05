@@ -3,7 +3,6 @@ tunniste: sivuttaislahdosta-maalille-1v1
 nimi: Sivuttaislähdöstä maalille 1v1
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [kaantyminen, viimeistely]
 kaistat: []
 pelin_keskus:
   tilanne: 1v1

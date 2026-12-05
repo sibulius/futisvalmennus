@@ -3,7 +3,6 @@ tunniste: 10-sekunnin-hippa
 nimi: 10 sekunnin hippa
 vaihe: fysiikka
 alavaihe: nopeus
-myos_alavaiheet: [ketteryys]
 painopiste: Räjähtävä lähtö, maksimaalinen nopeus lyhyillä matkoilla ja nopeat suunnanmuutokset hipatessa ja väistellessä
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 10
