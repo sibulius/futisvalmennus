@@ -4,8 +4,6 @@ nimi: Viimeistely kahteen maaliin 1v1
 vaihe: hyokkaaminen
 alavaihe: viimeistely
 myos_alavaiheet: [ohittaminen]
-alue: rangaistusalue
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 1v1

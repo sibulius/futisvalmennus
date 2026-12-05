@@ -3,7 +3,6 @@ tunniste: flamingo
 nimi: Flamingo
 vaihe: alkulammittely
 alavaihe: dynaaminen_liikkuvuus
-paineistaminen: ei
 painopiste: Etureiden ja lonkan koukistajien venytys liikkeessä, takareiden avaaminen sekä tasapaino tukijalan varassa
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 4

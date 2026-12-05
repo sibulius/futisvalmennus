@@ -4,7 +4,6 @@ nimi: M-syöttökuvio
 vaihe: tekniikka
 alavaihe: syottaminen
 myos_alavaiheet: [vastaanotto]
-paineistaminen: ei
 painopiste: Tarkka maasyöttö ja avoimella vartalolla otettu vastaanotto, josta pallo lähtee eteenpäin sivulle
 ika: [U12, U13]
 kesto_min: 15

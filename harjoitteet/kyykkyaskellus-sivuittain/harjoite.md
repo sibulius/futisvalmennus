@@ -3,7 +3,6 @@ tunniste: kyykkyaskellus-sivuittain
 nimi: Kyykkyaskellus sivuittain
 vaihe: loppufysiikka
 alavaihe: lihaskunto
-paineistaminen: ei
 painopiste: Reisien ja pakaroiden voima, kun pelaaja etenee sivuttain kyykkyasennossa lantio samalla korkeudella
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 5

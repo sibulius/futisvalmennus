@@ -3,8 +3,6 @@ tunniste: syvyystuesta-maalille-2v1
 nimi: Syvyystuesta maalille 2v1
 vaihe: hyokkaaminen
 alavaihe: viimeistely
-alue: rangaistusalue
-paineistaminen: aktiivinen
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]

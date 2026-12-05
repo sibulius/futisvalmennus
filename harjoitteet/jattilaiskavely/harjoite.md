@@ -3,7 +3,6 @@ tunniste: jattilaiskavely
 nimi: Jättiläiskävely
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Pohkeiden ja nilkan tukilihasten aktivointi sekä ryhdikäs, pitkä vartalo ennen juoksuja ja hyppyjä
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

@@ -3,7 +3,6 @@ tunniste: askelkyykky-eteen
 nimi: Askelkyykky eteen
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Etu- ja takareisien sekä pakaralihasten aktivointi ja polven hallinta ennen kovempia suorituksia
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 5

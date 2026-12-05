@@ -3,8 +3,6 @@ tunniste: avaaminen-tukipelaajan-kautta-2v2
 nimi: Avaaminen tukipelaajan kautta 2v2
 vaihe: hyokkaaminen
 alavaihe: avaaminen
-alue: koko_kentta
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

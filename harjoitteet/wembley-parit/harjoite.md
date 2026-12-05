@@ -3,8 +3,6 @@ tunniste: wembley-parit
 nimi: Wembley-parit
 vaihe: hyokkaaminen
 alavaihe: viimeistely
-alue: rangaistusalue
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

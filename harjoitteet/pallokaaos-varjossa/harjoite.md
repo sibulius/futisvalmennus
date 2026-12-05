@@ -3,8 +3,6 @@ tunniste: pallokaaos-varjossa
 nimi: Pallokaaos varjossa
 vaihe: hyokkaaminen
 alavaihe: rakentaminen
-alue: keskikolmannes
-paineistaminen: passiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

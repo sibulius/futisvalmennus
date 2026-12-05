@@ -3,7 +3,6 @@ tunniste: lantionnostot
 nimi: Lantionnostot
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Pakaroiden ja takareisien herättely, kun lantio nousee hartioiden ja polvien kanssa samaan linjaan
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

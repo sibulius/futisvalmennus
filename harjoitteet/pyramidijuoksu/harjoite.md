@@ -3,7 +3,6 @@ tunniste: pyramidijuoksu
 nimi: Pyramidijuoksu
 vaihe: loppufysiikka
 alavaihe: loppujuoksut
-paineistaminen: ei
 painopiste: Kovien juoksujen kestäminen nousevina ja laskevina työjaksoina 15–30–45–30–15 s, kun palautus on yhtä pitkä kuin työ ja vauhti pidetään tasaisena
 ika: [U12, U13, U14, U15]
 kesto_min: 12

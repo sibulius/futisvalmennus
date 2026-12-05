@@ -3,7 +3,6 @@ tunniste: mittarimato
 nimi: Mittarimato
 vaihe: alkulammittely
 alavaihe: lihasaktivointi
-paineistaminen: ei
 painopiste: Keskivartalon ja hartioiden herättely sekä takareisien avaaminen, kun kädet kävelevät ääriasentoon ja jalat seuraavat
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 3

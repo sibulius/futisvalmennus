@@ -4,8 +4,6 @@ nimi: Vapaan maalin valinta 2v2
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
 myos_alavaiheet: [rakentaminen]
-alue: hyokkayskolmannes
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

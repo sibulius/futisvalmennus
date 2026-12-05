@@ -3,8 +3,6 @@ tunniste: paine-edesta-ja-takaa-2v2
 nimi: Paine edestä ja takaa 2v2
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
-alue: oma_kolmannes
-paineistaminen: aktiivinen
 pelin_keskus:
   tilanne: 2v2
   roolit: [1P, 2P]

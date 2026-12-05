@@ -3,14 +3,6 @@
 # tätä tiedostoa – muuta termejä vain täällä.
 versio: 1
 
-# --- Kenttäalueet ----------------------------------------------------------
-alueet:
-  oma_kolmannes: Oma kolmannes
-  keskikolmannes: Keskikolmannes
-  hyokkayskolmannes: Hyökkäyskolmannes
-  rangaistusalue: Rangaistusalue ja sen edusta
-  koko_kentta: Koko kenttä
-
 # --- Kaistat (vapaaehtoinen, katsotaan aina hyökkäyssuuntaan) -------------
 kaistat:
   vasen_laitakaista:          { nimi: Vasen laitakaista,          lyhenne: VLK  }
@@ -44,13 +36,6 @@ pelin_keskus:
          merkkaaminen, purkaminen, blokkaaminen]
     2P: [ohjaaminen, katkaiseminen, peittaminen, merkkaaminen, varmistaminen, roolin_vaihtaminen]
     3P: [ohjaaminen, katkaiseminen, peittaminen, merkkaaminen, alueen_kontrollointi, roolin_vaihtaminen]
-
-# --- Paineistaminen --------------------------------------------------------
-paineistaminen:
-  ei: Ei paineistusta – vastustajia ei ole
-  passiivinen: Vastustajat ovat mukana, mutta eivät riistä (esim. kuljettavat omaa palloa)
-  puoliaktiivinen: Vastustajat saavat katkaista syöttöjä, mutta eivät riistä pallolliselta
-  aktiivinen: Täysi paineistaminen ja riisto
 
 # --- Vaiheryhmät (verkkosivun pääjako) -----------------------------------
 # Vaihe kuuluu ryhmään `pelin_vaiheet`, ellei sille ole merkitty `ryhma`-avainta.
@@ -110,22 +95,18 @@ vaiheet:
       avaaminen:
         nimi: Avaaminen
         tavoite: Pallon hallittu avaaminen omalta alueelta, ylivoiman luominen ensimmäistä prässilinjaa vastaan
-        alue: oma_kolmannes
         vastinpari: prassaaminen
       rakentaminen:
         nimi: Rakentaminen
         tavoite: Pallon vieminen linjojen läpi keskialueella, pelisuunnan ja painopisteen vaihto
-        alue: keskikolmannes
         vastinpari: keskialueen_puolustaminen
       murtautuminen:
         nimi: Murtautuminen
         tavoite: Puolustuslinjan rikkominen – syvyyssyötöt, juoksut selustaan, 1v1 laidoilla
-        alue: hyokkayskolmannes
         vastinpari: syvyyden_puolustaminen
       viimeistely:
         nimi: Viimeistely
         tavoite: Maalintekotilanteen luominen ja hyödyntäminen – keskitykset, laukaukset, toinen pallo
-        alue: rangaistusalue
         vastinpari: maalin_puolustaminen
 
   siirtyma_puolustukseen:
@@ -148,22 +129,18 @@ vaiheet:
       prassaaminen:
         nimi: Prässääminen
         tavoite: Vastustajan avaamisen häiritseminen, pallon riistäminen korkealla tai ohjaaminen laitaan/pitkään palloon
-        alue: hyokkayskolmannes
         vastinpari: avaaminen
       keskialueen_puolustaminen:
         nimi: Keskialueen puolustaminen
         tavoite: Linjojen välien sulkeminen, pelin ohjaaminen ja riistohetken valinta
-        alue: keskikolmannes
         vastinpari: rakentaminen
       syvyyden_puolustaminen:
         nimi: Syvyyden puolustaminen
         tavoite: Selustan suojaaminen, linjan hallinta, 1v1-puolustaminen laidoilla
-        alue: oma_kolmannes
         vastinpari: murtautuminen
       maalin_puolustaminen:
         nimi: Maalin puolustaminen
         tavoite: Laukausten estäminen, keskitysten puolustaminen, toisen pallon voittaminen
-        alue: rangaistusalue
         vastinpari: viimeistely
 
   siirtyma_hyokkaykseen:
@@ -268,14 +245,13 @@ peliteot:
 # --- Luokittelusäännöt (skillit ja CLAUDE.md) -----------------------------
 saannot:
   - Harjoitteella on yksi päävaihe ja yksi alavaihe, vaikka se sivuaisi muitakin.
-  - Jos harjoite opettaa selvästi myös toista alavaihetta, se merkitään kenttään myos_alavaiheet (enintään 2). Pelkkää sivuamista ei merkitä; pääluokitus ratkaisee alueen ja roolit.
+  - Jos harjoite opettaa selvästi myös toista alavaihetta, se merkitään kenttään myos_alavaiheet (enintään 2). Pelkkää sivuamista ei merkitä; pääluokitus ratkaisee roolit.
   - "Rakentaminen = keskikolmanneksen vaihe, ei omalta alueelta avaamista (se on avaaminen)."
-  - Tekniikka = tekninen drilli, jossa ei ole pelin vaihetta eikä pelin keskusta; alavaihe on harjoiteltava taito. Pelin keskusta ja aluetta ei merkitä, ja paineistaminen on yleensä 'ei'.
-  - Alkulämmittely, fysiikka ja loppufysiikka luokitellaan kuten tekniikka – alavaihe on harjoitteen pääasiallinen sisältö, eikä pelin keskusta tai aluetta merkitä. Lämmittelyleikeissä paineistaminen voi olla muu kuin 'ei'. Loppufysiikka on harjoituksen lopuksi tehtävä fyysinen osio; muut fyysiset harjoitteet ovat fysiikkaa.
+  - Tekniikka = tekninen drilli, jossa ei ole pelin vaihetta eikä pelin keskusta; alavaihe on harjoiteltava taito. Pelin keskusta ei merkitä.
+  - Alkulämmittely, fysiikka ja loppufysiikka luokitellaan kuten tekniikka – alavaihe on harjoitteen pääasiallinen sisältö, eikä pelin keskusta merkitä. Loppufysiikka on harjoituksen lopuksi tehtävä fyysinen osio; muut fyysiset harjoitteet ovat fysiikkaa.
   - Pallollinen lämmittely, jonka pääsisältö on yksi tekninen taito, luokitellaan tekniikaksi; alkulämmittely-vaihe on harjoitteille, jotka on tehty nimenomaan lämmittelyksi.
   - Vakiotilanteen kuviota opettava harjoite on vakiotilanne; vakiotilanteen jälkeistä peliä opettava luokitellaan alavaiheen mukaan.
   - Roolien on kuuluttava vaiheen sallittuihin rooleihin; siirtymissä sekä H- että P-roolit ovat sallittuja.
-  - Paineistaminen merkitään jokaiseen harjoitteeseen; kun paineistaminen on 'ei', vastarooleja ei ole.
   - Kaistat ovat vapaaehtoisia; merkitään vain, kun harjoite kohdistuu tiettyihin kaistoihin.
   - Ikäluokat merkitään sukupuolineutraalisti U-merkinnällä (esim. U12, U13).
   - Vasen ja oikea katsotaan aina harjoittelevan joukkueen hyökkäyssuuntaan, myös puolustusharjoitteissa.

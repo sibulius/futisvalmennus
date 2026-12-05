@@ -4,7 +4,6 @@ nimi: Kolme tehtävää
 vaihe: tekniikka
 alavaihe: havainnointi
 myos_alavaiheet: [prassaaminen, pallon_suojaaminen]
-paineistaminen: aktiivinen
 painopiste: Jatkuva tilannekuva, pallon suojaaminen ja riiston yrittäminen, kun oma tehtävä vaihtuu kesken pelin
 ika: []
 kesto_min: 12

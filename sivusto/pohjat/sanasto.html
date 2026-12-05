@@ -13,7 +13,6 @@
   {% for ak, a in v.alavaiheet.items() %}
     <dt>{% if vk in kaytetyt_vaiheet %}<a href="../vaiheet/{{ vk }}/?alavaihe={{ ak }}">{{ a.nimi }}</a>{% else %}{{ a.nimi }}{% endif %}</dt>
     <dd>{% if a.tavoite %}{{ a.tavoite }}{% endif %}
-      {% if a.alue %}<br><span class="pieni">Alue: {{ s.alueet[a.alue] }}</span>{% endif %}
       {% if a.vastinpari %}<span class="pieni"> · Vastinpari: {{ sn.alavaihe(a.vastinpari) }}</span>{% endif %}
     </dd>
   {% endfor %}
@@ -27,16 +26,10 @@
 </table>
 <p>Tilanteet (hyökkääjät v puolustajat): {{ s.pelin_keskus.tilanteet | join(", ") }}</p>
 
-<h2>Kenttäalueet</h2>
-<ul>{% for k, nimi in s.alueet.items() %}<li>{{ nimi }}</li>{% endfor %}</ul>
-
 <h2>Kaistat</h2>
 <table class="luokittelu">
   {% for k, v in s.kaistat.items() %}<tr><th>{{ v.lyhenne }}</th><td>{{ v.nimi }}</td></tr>{% endfor %}
 </table>
-
-<h2>Paineistaminen</h2>
-<dl>{% for k, kuvaus in s.paineistaminen.items() %}<dt>{{ sn.paine(k) }}</dt><dd>{{ kuvaus }}</dd>{% endfor %}</dl>
 
 <h2>Luokittelusäännöt</h2>
 <ul>{% for r in s.saannot %}<li>{{ r }}</li>{% endfor %}</ul>

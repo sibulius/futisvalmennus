@@ -3,7 +3,6 @@ tunniste: sukkulaviesti-5-10-15
 nimi: Sukkulaviesti 5–10–15
 vaihe: loppufysiikka
 alavaihe: loppujuoksut
-paineistaminen: ei
 painopiste: Toistuvien kovien juoksujen kestäminen ja nopea palautuminen joukkueiden välisessä viestikisassa, jossa pallot kuljetetaan 5, 10 ja 15 metrin viivojen taakse ja haetaan takaisin
 ika: [U12, U13, U14, U15]
 kesto_min: 15

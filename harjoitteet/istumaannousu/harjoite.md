@@ -3,7 +3,6 @@ tunniste: istumaannousu
 nimi: Istumaannousu
 vaihe: loppufysiikka
 alavaihe: lihaskunto
-paineistaminen: ei
 painopiste: Vatsalihasten voima ja hallinta, kun ylävartalo nousee selinmakuulta istumaan ja laskee takaisin
 ika: [U10, U11, U12, U13, U14, U15]
 kesto_min: 4

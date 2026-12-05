@@ -3,8 +3,6 @@ tunniste: viimeistely-paineessa-1v1
 nimi: Viimeistely paineessa 1v1
 vaihe: hyokkaaminen
 alavaihe: viimeistely
-alue: rangaistusalue
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 1v1

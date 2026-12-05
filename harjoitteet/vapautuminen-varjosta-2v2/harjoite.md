@@ -4,8 +4,6 @@ nimi: Vapautuminen varjosta 2v2
 vaihe: hyokkaaminen
 alavaihe: rakentaminen
 myos_alavaiheet: [vastahyokkays]
-alue: keskikolmannes
-paineistaminen: aktiivinen
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

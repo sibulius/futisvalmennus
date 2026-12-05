@@ -4,7 +4,6 @@ nimi: Kaarrejuoksu KPS
 vaihe: fysiikka
 alavaihe: nopeus
 myos_alavaiheet: [ketteryys]
-paineistaminen: ei
 painopiste: Nopea lähtö, kaarrejuoksu ja pysähtyminen kesken vauhdin sekä uudelleen kiihdyttäminen kivi-paperi-sakset-kisan jälkeen
 ika: [U8, U9, U10, U11, U12, U13]
 kesto_min: 10

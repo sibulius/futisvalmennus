@@ -4,7 +4,6 @@ nimi: Avoin vastaanotto ristikkäisistä kulmista
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
 myos_alavaiheet: [vastaanotto, syottaminen]
-paineistaminen: ei
 painopiste: Pallollinen lämmittely, jossa pelaaja liikkuu alueelle, pyytää syötön jalkaan avoimella vartalolla ja syöttää pallon takaisin kulmaan, josta lähti
 ika: []
 kesto_min: 10

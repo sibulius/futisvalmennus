@@ -39,13 +39,6 @@
         </select>
       </label>
       {% endif %}
-      {% if suodattimet.alueet %}
-      <label>Alue
-        <select name="alue"><option value="">Kaikki</option>
-          {% for k, nimi in suodattimet.alueet %}<option value="{{ k }}">{{ nimi }}</option>{% endfor %}
-        </select>
-      </label>
-      {% endif %}
       {% if suodattimet.tilanteet and "tilanne" not in (piilota or ()) %}
       <label>Tilanne
         <select name="tilanne"><option value="">Kaikki</option>
@@ -57,13 +50,6 @@
       <label>Rooli
         <select name="rooli"><option value="">Kaikki</option>
           {% for r in suodattimet.roolit %}<option value="{{ r }}">{{ r }} – {{ sn.roolit[r] }}</option>{% endfor %}
-        </select>
-      </label>
-      {% endif %}
-      {% if suodattimet.paineet | length > 1 %}
-      <label>Paineistaminen
-        <select name="paineistaminen"><option value="">Kaikki</option>
-          {% for k, nimi in suodattimet.paineet %}<option value="{{ k }}">{{ nimi }}</option>{% endfor %}
         </select>
       </label>
       {% endif %}
