@@ -31,6 +31,19 @@ pelin_keskus:
       2P: 2. puolustaja    # tukee/peittää ykköstä
       3P: 3. puolustaja    # tasapaino, tilan peitto
   tilanteet: [1v1, 2v1, 1v2, 2v2, 3v1, 3v2, 2v3, 3v3]
+  # Roolin peliteot (sanasto.yml → peliteot)
+  roolien_peliteot:
+    1H: [vastaanotto, syottaminen, keskittaminen, kuljettaminen, harhauttaminen, ohittaminen,
+         kaantyminen, suojaaminen, laukominen, puskeminen, heittaminen]
+    2H: [havainnointi, tilan_tayttaminen, tilan_tyhjentaminen, kaistan_vaihtaminen,
+         syottolinjan_tarjoaminen, juoksun_ajoittaminen, juoksun_suuntaaminen,
+         tuki_alapuolelta, tuki_ylapuolelta]
+    3H: [havainnointi, tilan_tayttaminen, tilan_tyhjentaminen, kaistan_vaihtaminen,
+         juoksun_ajoittaminen, juoksun_suuntaaminen]
+    1P: [prassaaminen, hidastaminen, ohjaaminen, riistaminen, katkaiseminen, peittaminen,
+         merkkaaminen, purkaminen, blokkaaminen]
+    2P: [ohjaaminen, katkaiseminen, peittaminen, merkkaaminen, varmistaminen, roolin_vaihtaminen]
+    3P: [ohjaaminen, katkaiseminen, peittaminen, merkkaaminen, alueen_kontrollointi, roolin_vaihtaminen]
 
 # --- Paineistaminen --------------------------------------------------------
 paineistaminen:
@@ -221,6 +234,9 @@ peliteot:
       merkkaaminen:     { nimi: Merkkaaminen,     kuvaus: Vastustajan seuraaminen ja vartioiminen }
       purkaminen:       { nimi: Purkaminen,       kuvaus: Pallon pelaaminen pois vaaralliselta alueelta }
       blokkaaminen:     { nimi: Blokkaaminen,     kuvaus: Laukauksen tai keskityksen estäminen vartalolla }
+      varmistaminen:    { nimi: Varmistaminen,    kuvaus: Sijoittuminen prässäävän pelaajan taakse siltä varalta, että hänet ohitetaan }
+      alueen_kontrollointi: { nimi: Alueen kontrollointi, kuvaus: Oman vastuualueen ja sinne tulevien pelaajien ja pallojen hallinta }
+      roolin_vaihtaminen: { nimi: Roolin vaihtaminen, kuvaus: Siirtyminen puolustajan roolista toiseen (1P, 2P, 3P) tilanteen muuttuessa }
 
   maalivahtina:
     nimi: Maalivahtina
