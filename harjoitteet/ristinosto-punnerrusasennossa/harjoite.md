@@ -2,7 +2,7 @@
 tunniste: ristinosto-punnerrusasennossa
 nimi: Ristinosto punnerrusasennossa
 vaihe: loppufysiikka
-alavaihe: keskivartalo
+alavaihe: lihaskunto
 paineistaminen: ei
 painopiste: Keskivartalon tuki ja vartalon hallinta, kun vastakkainen käsi ja jalka nousevat yhtä aikaa
 ika: [U10, U11, U12, U13, U14, U15]
