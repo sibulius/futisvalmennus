@@ -132,7 +132,7 @@ def tarkista_harjoite(polku: Path, fm: dict, s: dict, validoija) -> None:
             if r not in sallitut:
                 virhe(p, f"rooli '{r}' ei ole sallittu vaiheessa '{fm['vaihe']}'")
     if len({r[-1] for r in roolit}) > 1:
-        virhe(p, "roolit ovat vain toiselta puolelta (H tai P), ei molemmilta")
+        virhe(p, "roolien on oltava vain toiselta puolelta (H tai P)")
     m = re.match(r"^(\d)v(\d)$", str(pk.get("tilanne", "")))
     if m:
         hyok, puol = int(m.group(1)), int(m.group(2))
