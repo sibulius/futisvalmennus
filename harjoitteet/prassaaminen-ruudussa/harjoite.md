@@ -3,7 +3,7 @@ tunniste: prassaaminen-ruudussa
 nimi: Prässääminen ruudussa
 vaihe: tekniikka
 peliteot: [prassaaminen, ohjaaminen]
-painopiste: Prässäyksen tekniikka (nopea lähestyminen, jarrutus, sivuttainen asento ja ohjaus) sekä vastaanotto pois paineesta
+painopiste: Prässäyksen tekniikka (nopea lähestyminen, jarrutus, sivuttainen asento ja ohjaus)
 ika: []
 kesto_min: 12
 pelaajat: 10
@@ -17,8 +17,7 @@ valineet: [pallot, kartiot]
 ## Tavoite
 Pelaaja oppii prässäyksen tekniikan ilman riistoa: nopea lähestyminen
 syötön aikana, jarrutus lyhyin askelin, matala sivuttainen asento ja
-vastaanottajan ohjaaminen haluttuun suuntaan. Samalla vastaanottaja harjoittelee
-paineen havaitsemista ja ensimmäistä kosketusta pois paineesta.
+vastaanottajan ohjaaminen haluttuun suuntaan.
 
 ## Järjestelyt
 - 12 × 12 m:n ruutu, kartio jokaisessa kulmassa.
@@ -52,9 +51,3 @@ Valitaan 1–2 kerrallaan.
   koukussa ja paino päkiöillä.
 - **Prässääjä:** tule kaarevasti niin, että suljet yhden suunnan ja ohjaat
   vastaanottajan toiseen.
-- **Vastaanottaja:** katso ennen syöttöä, mistä prässääjä tulee.
-- **Vastaanottaja:** ensimmäinen kosketus poispäin prässääjästä, vartalo
-  prässääjän ja pallon välissä.
-- **Vastaanottaja:** katso ensikosketuksen aikana, kumpi viereinen kulma on
-  vapaampi, ja syötä sinne.
-- **Syöttäjä:** maasyöttö vastaanottajan kauemmalle jalalle, sopivalla vauhdilla.
