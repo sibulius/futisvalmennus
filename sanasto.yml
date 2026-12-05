@@ -60,6 +60,7 @@ vaiheet:
       nopeus:     { nimi: Nopeus }
       ketteryys:  { nimi: Ketteryys }
       voima:      { nimi: Voima }
+      tasapaino:  { nimi: Tasapaino }
 
   tekniikka:
     nimi: Tekniikka
