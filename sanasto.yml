@@ -55,8 +55,9 @@ paineistaminen:
 # --- Vaiheryhmät (verkkosivun pääjako) -----------------------------------
 # Vaihe kuuluu ryhmään `pelin_vaiheet`, ellei sille ole merkitty `ryhma`-avainta.
 # `alavaiheen_nimi` = millä nimellä alavaiheet näytetään ryhmän vaiheissa.
-# Harjoitteen peliteot päätellään sen alavaiheista: alavaihe, jonka avain on myös
-# peliteko (esim. vastaanotto, prassaaminen), tai jolle on merkitty `peliteko`.
+# Harjoitteen peliteot päätellään (1) sen alavaiheista: alavaihe, jonka avain on myös
+# peliteko (esim. vastaanotto, prassaaminen), tai jolle on merkitty `peliteko`, sekä
+# (2) harjoiteltavista rooleista (pelin_keskus.roolit → roolien_peliteot).
 vaiheryhmat:
   pelin_vaiheet:    { nimi: Pelin vaiheet,    alavaiheen_nimi: Alavaihe }
   oheisharjoittelu: { nimi: Oheisharjoittelu, alavaiheen_nimi: Aihe }
