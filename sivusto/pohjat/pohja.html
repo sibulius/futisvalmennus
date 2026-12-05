@@ -10,11 +10,9 @@
 <body>
 <header class="ylapalkki">
   <a class="logo" href="{{ juuri }}">⚽ Harjoitepankki</a>
-  <nav>
-    <a href="{{ juuri }}">Vaiheet</a>
-    <a href="{{ juuri }}harjoitteet/">Kaikki harjoitteet</a>
-    <a href="{{ juuri }}sanasto/">Sanasto</a>
-    <a href="https://github.com/{{ repo }}">GitHub</a>
+  <nav aria-label="Päävalikko">
+    {% for o in osiot %}<a href="{{ juuri }}{{ o.avain }}/"{% if osio == o.avain %} aria-current="page"{% endif %}>{{ o.nimi }}</a>
+    {% endfor %}
   </nav>
 </header>
 <main>

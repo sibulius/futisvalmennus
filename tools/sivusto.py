@@ -89,11 +89,30 @@ class Sanasto:
         for va, vt in self.vaiheet.items():
             for aa, at in vt["alavaiheet"].items():
                 self.alavaiheet[aa] = (va, at)
+        self.ryhmat = s.get("vaiheryhmat") or {"pelin_vaiheet": {"nimi": "Pelin vaiheet"}}
         r = s["pelin_keskus"]["roolit"]
         self.roolit = {**r["hyokkaaminen"], **r["puolustaminen"]}
+        self.peliteot = {tk: tt for ryhma in (s.get("peliteot") or {}).values()
+                         for tk, tt in ryhma["teot"].items()}
+
+    def peliteot_alavaiheista(self, alavaiheet):
+        """Harjoitteen peliteot: alavaiheet, jotka ovat myös pelitekoja (tai niille merkitty peliteko)."""
+        teot = [self.alavaiheet[a][1].get("peliteko", a) for a in alavaiheet]
+        return list(dict.fromkeys(x for x in teot if x in self.peliteot))
+
+    def ryhmasivu(self, ryhma):
+        """Vaiheryhmän sivun polku: pelin vaiheet → vaiheet/, muut ryhmän avaimella."""
+        return "vaiheet" if ryhma == "pelin_vaiheet" else ryhma
 
     def vaihe(self, k):
         return self.vaiheet[k]["nimi"]
+
+    def ryhma(self, vaihe):
+        return self.vaiheet[vaihe].get("ryhma", "pelin_vaiheet")
+
+    def alavaiheen_nimi(self, vaihe):
+        """Alavaiheen näkyvä nimi vaiheen ryhmässä (esim. oheisharjoitteissa "Aihe")."""
+        return self.ryhmat[self.ryhma(vaihe)].get("alavaiheen_nimi", "Alavaihe")
 
     def alavaihe(self, k):
         return self.alavaiheet[k][1]["nimi"]
@@ -154,6 +173,7 @@ def rakenna() -> int:
     for h in harjoitteet:
         h["kaikki_alavaiheet"] = [h["alavaihe"]] + list(h.get("myos_alavaiheet") or [])
         h["kaikki_vaiheet"] = list(dict.fromkeys(sn.alavaiheet[a][0] for a in h["kaikki_alavaiheet"]))
+        h["peliteot"] = sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
 
     if KOHDE.exists():
         shutil.rmtree(KOHDE)
@@ -167,29 +187,90 @@ def rakenna() -> int:
         trim_blocks=True,
         lstrip_blocks=True,
     )
+    env.tests["ryhmassa"] = lambda vk, rk: sn.ryhma(vk) == rk
     yhteiset = {"sn": sn, "repo": REPO, "haara": HAARA}
 
-    # Etusivu: vaiheet kortteina (sanaston järjestyksessä, myös tyhjät).
-    vaihekortit = []
-    for vk, v in sn.vaiheet.items():
-        omat = [h for h in harjoitteet if vk in h["kaikki_vaiheet"]]
-        vaihekortit.append({
-            "avain": vk, "nimi": v["nimi"], "maara": len(omat),
-            "alavaiheet": [(a, at["nimi"], sum(a in h["kaikki_alavaiheet"] for h in omat))
-                           for a, at in v["alavaiheet"].items()],
-        })
+    listaus = env.get_template("listaus.html")
+    alue = env.get_template("alue.html")
+
+    def kirjoita(polku, pohja, **arvot):
+        kohde = KOHDE / polku
+        kohde.mkdir(parents=True, exist_ok=True)
+        syvyys = len(Path(polku).parts)
+        (kohde / "index.html").write_text(pohja.render(
+            **yhteiset, juuri="../" * syvyys, **arvot), encoding="utf-8")
+
+    def lkm(ehto):
+        return sum(1 for h in harjoitteet if ehto(h))
+
+    # Vaiheryhmien vaihekortit (sanaston järjestyksessä, myös tyhjät).
+    def vaihekortit(rk):
+        kortit = []
+        for vk, v in sn.vaiheet.items():
+            if sn.ryhma(vk) != rk:
+                continue
+            omat = [h for h in harjoitteet if vk in h["kaikki_vaiheet"]]
+            kortit.append({
+                "avain": vk, "nimi": v["nimi"], "maara": len(omat),
+                "alavaiheet": [(a, at["nimi"], sum(a in h["kaikki_alavaiheet"] for h in omat))
+                               for a, at in v["alavaiheet"].items()],
+            })
+        return kortit
+
+    def ryhman_harjoitteet(rk):
+        return [h for h in harjoitteet if any(sn.ryhma(v) == rk for v in h["kaikki_vaiheet"])]
+
+    pk_harjoitteet = [h for h in harjoitteet if h.get("pelin_keskus")]
+    pt_harjoitteet = [h for h in harjoitteet if h["peliteot"]]
+    tilanteet = [t for t in s["pelin_keskus"]["tilanteet"]
+                 if any(h["pelin_keskus"]["tilanne"] == t for h in pk_harjoitteet)]
+
+    def roolin_harjoitteet(r):
+        return [h for h in pk_harjoitteet
+                if r in h["pelin_keskus"]["roolit"] + (h["pelin_keskus"].get("vastaroolit") or [])]
+
+    # Päävalikon osiot (etusivun kortit). Linkit ovat juuren suhteen.
+    osiot = [
+        {"avain": "vaiheet", "nimi": sn.ryhmat["pelin_vaiheet"]["nimi"],
+         "kuvaus": "Hyökkääminen, siirtymät, puolustaminen ja vakiotilanteet.",
+         "maara": len(ryhman_harjoitteet("pelin_vaiheet")),
+         "linkit": [(f"vaiheet/{v['avain']}/", v["nimi"], v["maara"]) for v in vaihekortit("pelin_vaiheet")]},
+        {"avain": "pelin-keskus", "nimi": "Pelin keskus",
+         "kuvaus": "Harjoitteet pelitilanteen (1v1, 2v1 …) ja pelin keskuksen roolin mukaan.",
+         "maara": len(pk_harjoitteet),
+         "linkit": [(f"pelin-keskus/?tilanne={t}", t,
+                     sum(h["pelin_keskus"]["tilanne"] == t for h in pk_harjoitteet)) for t in tilanteet]},
+        {"avain": "peliteot", "nimi": "Peliteot",
+         "kuvaus": "Harjoitteet pelaajan kentällä suorittaman teon mukaan.",
+         "maara": len(pt_harjoitteet),
+         "linkit": [(f"peliteot/?peliteko={tk}", tt["nimi"], n) for tk, tt in sn.peliteot.items()
+                    if (n := sum(tk in h["peliteot"] for h in pt_harjoitteet))]},
+        {"avain": "oheisharjoittelu", "nimi": sn.ryhmat["oheisharjoittelu"]["nimi"],
+         "kuvaus": "Alkulämmittely, fysiikka ja loppufysiikka aiheittain.",
+         "maara": len(ryhman_harjoitteet("oheisharjoittelu")),
+         "linkit": [(f"vaiheet/{v['avain']}/", v["nimi"], v["maara"]) for v in vaihekortit("oheisharjoittelu")]},
+        {"avain": "muut", "nimi": sn.ryhmat["muut"]["nimi"],
+         "kuvaus": "Tekniikka, kaikki harjoitteet yhdessä listassa ja sanasto.",
+         "maara": None,
+         "linkit": [(f"vaiheet/{v['avain']}/", v["nimi"], v["maara"]) for v in vaihekortit("muut")]
+                   + [("harjoitteet/", "Kaikki harjoitteet", len(harjoitteet)), ("sanasto/", "Sanasto", None)]},
+    ]
+    yhteiset["osiot"] = osiot
     (KOHDE / "index.html").write_text(env.get_template("etusivu.html").render(
-        **yhteiset, juuri="", vaihekortit=vaihekortit, maara=len(harjoitteet),
+        **yhteiset, juuri="", maara=len(harjoitteet),
         alavaihe_vaihe={a: va for a, (va, _) in sn.alavaiheet.items()},
         otsikko="Harjoitepankki"), encoding="utf-8")
 
     # Kaikki harjoitteet: kaikki suodattimet vaiheiden yli.
-    listaus = env.get_template("listaus.html")
-    (KOHDE / "harjoitteet").mkdir()
-    (KOHDE / "harjoitteet" / "index.html").write_text(listaus.render(
-        **yhteiset, juuri="../", harjoitteet=harjoitteet, ryhmat=[(None, None, harjoitteet)],
-        suodattimet=suodatinvalinnat(s, sn, harjoitteet), vaihe=None,
-        otsikko="Kaikki harjoitteet"), encoding="utf-8")
+    kirjoita("harjoitteet", listaus, harjoitteet=harjoitteet, ryhmat=[(None, None, harjoitteet)],
+             suodattimet=suodatinvalinnat(s, sn, harjoitteet), vaihe=None, osio="muut",
+             otsikko="Kaikki harjoitteet")
+
+    # Vaiheryhmien sivut: pelin vaiheet ja muut vaihekortteina.
+    for rk in ("pelin_vaiheet", "muut"):
+        kirjoita(sn.ryhmasivu(rk), alue, osio=sn.ryhmasivu(rk), vaihekortit=vaihekortit(rk),
+                 lisalinkit=[l for l in osiot[-1]["linkit"] if not l[0].startswith("vaiheet/")]
+                 if rk == "muut" else [], otsikko=sn.ryhmat[rk]["nimi"])
 
     # Vaihesivut: alavaihenapit ja lista ryhmiteltynä alavaiheittain.
     for vk in kaytetyt_vaiheet(harjoitteet):
@@ -197,18 +278,54 @@ def rakenna() -> int:
         ryhmat = [(a, at["nimi"], [h for h in omat if a in h["kaikki_alavaiheet"]])
                   for a, at in sn.vaiheet[vk]["alavaiheet"].items()]
         ryhmat = [r for r in ryhmat if r[2]]
-        kohde = KOHDE / "vaiheet" / vk
-        kohde.mkdir(parents=True)
-        (kohde / "index.html").write_text(listaus.render(
-            **yhteiset, juuri="../../", harjoitteet=omat, ryhmat=ryhmat,
-            suodattimet=suodatinvalinnat(s, sn, omat), vaihe=vk,
-            otsikko=sn.vaihe(vk)), encoding="utf-8")
+        rk = sn.ryhma(vk)
+        kirjoita(f"vaiheet/{vk}", listaus, harjoitteet=omat, ryhmat=ryhmat, ryhma_kentta="alavaiheet",
+                 napit=[{"kentta": "alavaihe", "otsikko": sn.alavaiheen_nimi(vk),
+                         "rivit": [(None, [(a, n, len(l)) for a, n, l in ryhmat])]}],
+                 suodattimet=suodatinvalinnat(s, sn, omat), vaihe=vk, osio=sn.ryhmasivu(rk),
+                 ylataso=(sn.ryhmasivu(rk), sn.ryhmat[rk]["nimi"]), otsikko=sn.vaihe(vk))
+
+    # Oheisharjoittelu: kaikki ryhmän harjoitteet, aiheet napeiksi vaiheittain.
+    rk = "oheisharjoittelu"
+    vaiheet = [vk for vk in sn.vaiheet if sn.ryhma(vk) == rk]
+    omat = ryhman_harjoitteet(rk)
+    ryhmat = [(a, at["nimi"], [h for h in omat if a in h["kaikki_alavaiheet"]])
+              for vk in vaiheet for a, at in sn.vaiheet[vk]["alavaiheet"].items()]
+    ryhmat = [x for x in ryhmat if x[2]]
+    kirjoita(rk, listaus, harjoitteet=omat, ryhmat=ryhmat, ryhma_kentta="alavaiheet", vaihe=rk, osio=rk,
+             napit=[{"kentta": "alavaihe", "otsikko": sn.ryhmat[rk]["alavaiheen_nimi"],
+                     "rivit": [(sn.vaihe(vk), [(a, n, len(l)) for a, n, l in ryhmat
+                                               if sn.alavaiheet[a][0] == vk]) for vk in vaiheet]}],
+             suodattimet=suodatinvalinnat(s, sn, omat), otsikko=sn.ryhmat[rk]["nimi"])
+
+    # Pelin keskus: tilanne- ja roolinapit, lista ryhmiteltynä tilanteittain.
+    r = s["pelin_keskus"]["roolit"]
+    kirjoita("pelin-keskus", listaus, harjoitteet=pk_harjoitteet, vaihe="pelin-keskus", osio="pelin-keskus",
+             ryhmat=[(t, t, [h for h in pk_harjoitteet if h["pelin_keskus"]["tilanne"] == t]) for t in tilanteet],
+             napit=[{"kentta": "tilanne", "otsikko": "Tilanne",
+                     "rivit": [(None, [(t, t, sum(h["pelin_keskus"]["tilanne"] == t for h in pk_harjoitteet))
+                                       for t in tilanteet])]},
+                    {"kentta": "rooli", "otsikko": "Rooli",
+                     "rivit": [(nimi, [(k, f"{k} – {v}", len(roolin_harjoitteet(k))) for k, v in r[ryhma].items()
+                                       if roolin_harjoitteet(k)])
+                               for ryhma, nimi in (("hyokkaaminen", "Hyökätessä"), ("puolustaminen", "Puolustaessa"))]}],
+             piilota={"tilanne", "rooli"},
+             suodattimet=suodatinvalinnat(s, sn, pk_harjoitteet), otsikko="Pelin keskus")
+
+    # Peliteot: tekonapit ryhmittäin, lista ryhmiteltynä teoittain.
+    teko_lkm = {tk: sum(tk in h["peliteot"] for h in pt_harjoitteet) for tk in sn.peliteot}
+    kirjoita("peliteot", listaus, harjoitteet=pt_harjoitteet, vaihe="peliteot", osio="peliteot",
+             ryhma_kentta="peliteot",
+             ryhmat=[(tk, sn.peliteot[tk]["nimi"], [h for h in pt_harjoitteet if tk in h["peliteot"]])
+                     for tk, n in teko_lkm.items() if n],
+             napit=[{"kentta": "peliteko", "otsikko": "Peliteko",
+                     "rivit": [(ryhma["nimi"], [(tk, tt["nimi"], teko_lkm[tk]) for tk, tt in ryhma["teot"].items()])
+                               for ryhma in s["peliteot"].values()]}],
+             suodattimet=suodatinvalinnat(s, sn, pt_harjoitteet), otsikko="Peliteot")
 
     # Sanasto
-    (KOHDE / "sanasto").mkdir()
-    (KOHDE / "sanasto" / "index.html").write_text(env.get_template("sanasto.html").render(
-        **yhteiset, juuri="../", s=s, kaytetyt_vaiheet=kaytetyt_vaiheet(harjoitteet),
-        otsikko="Sanasto"), encoding="utf-8")
+    kirjoita("sanasto", env.get_template("sanasto.html"), s=s, osio="muut",
+             kaytetyt_vaiheet=kaytetyt_vaiheet(harjoitteet), otsikko="Sanasto")
 
     # Harjoitesivut
     pohja = env.get_template("harjoite.html")
@@ -221,11 +338,13 @@ def rakenna() -> int:
         vastinparin = [x for x in harjoitteet if vp and vp in x["kaikki_alavaiheet"]]
         (kohde / "index.html").write_text(pohja.render(
             **yhteiset, juuri="../../", h=h, vastinpari=vp, vastinparin=vastinparin,
+            osio=sn.ryhmasivu(sn.ryhma(h["vaihe"])),
             otsikko=h["nimi"]), encoding="utf-8")
 
     # Koneluettava hakemisto muille työkaluille.
     hakemisto = [{k: v for k, v in h.items() if k not in ("kansio", "runko_html", "variaatiot_html",
-                                                          "kaikki_alavaiheet", "kaikki_vaiheet")}
+                                                          "kaikki_alavaiheet", "kaikki_vaiheet",
+                                                          "peliteot")}
                  | {"osoite": f"harjoitteet/{h['tunniste']}/"} for h in harjoitteet]
     (KOHDE / "harjoitteet.json").write_text(
         json.dumps(hakemisto, ensure_ascii=False, indent=1), encoding="utf-8")

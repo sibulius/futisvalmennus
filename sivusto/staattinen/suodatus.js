@@ -1,4 +1,4 @@
-// Harjoitelistan suodatus (vaihesivut ja Kaikki harjoitteet). Valinnat tallentuvat
+// Harjoitelistan suodatus (vaihe-, pelin keskus-, peliteko- ja oheisharjoittelusivut sekä Kaikki harjoitteet). Valinnat tallentuvat
 // osoitteeseen (?alavaihe=…&tilanne=…), joten suodatetun näkymän voi jakaa linkkinä.
 (function () {
   const lomake = document.getElementById("suodattimet");
@@ -9,10 +9,12 @@
   const lisat = document.getElementById("lisasuodattimet");
   const vaiheValikko = lomake.elements.vaihe;          // vain Kaikki harjoitteet -sivulla
   const alavaihe = lomake.elements.alavaihe;          // select tai radionapit
-  const kentat = ["haku", "vaihe", "alavaihe", "alue", "tilanne", "rooli",
+  const kentat = ["haku", "vaihe", "alavaihe", "peliteko", "alue", "tilanne", "rooli",
                   "paineistaminen", "ika", "kaista", "puoli", "kesto", "pelaajat"];
   const kaikkiaan = new Set(kortit.map((k) => k.dataset.tunniste)).size;
-  const lisaKentat = kentat.filter((k) => k !== "vaihe" && k !== "alavaihe");
+  // Napit (radio) ovat aina näkyvissä; lisäsuodattimiin kuuluvat muut kentät.
+  const lisaKentat = kentat.filter((k) => k !== "vaihe" && k !== "alavaihe" &&
+                                        !(lomake.elements[k] instanceof RadioNodeList));
 
   function arvot() {
     const a = {};
@@ -28,6 +30,7 @@
     if (a.haku && !d.teksti.includes(a.haku.toLowerCase())) return false;
     if (a.vaihe && !lista(d.vaiheet).includes(a.vaihe)) return false;
     if (a.alavaihe && !lista(d.alavaiheet).includes(a.alavaihe)) return false;
+    if (a.peliteko && !lista(d.peliteot).includes(a.peliteko)) return false;
     for (const k of ["alue", "tilanne", "paineistaminen", "puoli"]) {
       if (a[k] && d[k] !== a[k]) return false;
     }
