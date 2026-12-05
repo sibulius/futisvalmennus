@@ -8,7 +8,7 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Suunnanmuutos käännöksellä tai leikkauksella sivuttaisasennosta ja hyökkäys maaliin 1v1-tilanteessa; puolustajalla nopea reaktio ja maalin puoleisen linjan sulkeminen
+painopiste: Suunnanmuutos käännöksellä tai leikkauksella sivuttaisasennosta ja hyökkäys maaliin 1v1-tilanteessa
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 8
@@ -20,11 +20,8 @@ valineet: [pallot, kartiot, iso maali]
 ![Sivuttaislähdöstä maalille 1v1](kaavio.svg)
 
 ## Tavoite
-Hyökkääjä oppii irrottamaan pallon puolustajasta käännöksellä tai leikkauksella,
-kiihdyttämään kohti maalia ja viimeistelemään. Puolustaja oppii reagoimaan
-nopeasti käännökseen, sulkemaan maalin puoleisen linjan ja ohjaamaan
-hyökkääjän pois maalin edestä. Pallon vaihtaessa omistajaa molemmat harjoittelevat
-siirtymää.
+Hyökkääjä oppii irrottamaan pallon puolustajasta käännöksellä tai
+leikkauksella, kiihdyttämään kohti maalia ja viimeistelemään.
 
 ## Järjestelyt
 - Alue 18 × 10 m: lähtöpäädyssä 2 m syvä päätyalue, joka on rajattu
@@ -63,11 +60,6 @@ Valitaan 1–2 kerrallaan.
 - **1H:** tempon muutos: kiihdytys heti käännöksen jälkeen kohti maalia.
 - **1H:** vartalo pallon ja puolustajan väliin suojaamaan palloa.
 - **1H:** pallon menetyksen jälkeen heti puolustamaan, ettei puolustaja pääse kuljettamaan rajan yli.
-- **1P:** pysy päätyalueen rajan läheisyydessä ja liiku rajan suuntaisesti hyökkääjän mukana; älä lähde harhautuksiin.
-- **1P:** nopea reaktio hyökkääjän aloitteeseen ja käännökseen ja maalin puoleisen linjan sulkeminen.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua, ettei hyökkääjä pääse ohi suunnanmuutoksella.
-- **1P:** ohjaa hyökkääjä kohti sivurajaa, pois maalin edestä.
-- **1P:** pallon voiton jälkeen nopea kuljetus lähtöpäädyn rajan yli.
 
 ## Onnistumisen mittari
 Hyökkääjät saavat käännöksellä etumatkan ja pääsevät laukaisemaan yhä useammin.

@@ -7,7 +7,7 @@ myos_alavaiheet: [vastahyokkays, vastaprassi]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Hyökkäys puolustajaa kohti kovassa vauhdissa ja läpimurto auki jäävään pikkumaaliin; puolustajalla nopea lähtö vastaan, jarrutus ja ohjaaminen; molemmilla siirtymä pallon vaihtaessa omistajaa
+painopiste: Hyökkäys puolustajaa kohti kovassa vauhdissa ja läpimurto auki jäävään pikkumaaliin
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 6
@@ -19,11 +19,8 @@ valineet: [pallot, kartiot, liivit, iso maali, pikkumaalit]
 ![Läpimurto pikkumaaleihin 1v1](kaavio.svg)
 
 ## Tavoite
-Hyökkääjä oppii hyökkäämään puolustajaa kohti kovassa vauhdissa, havainnoimaan,
-kumpi pikkumaaleista jää auki, ja murtautumaan sitä kohti. Puolustaja oppii
-lähtemään nopeasti vastaan, jarruttamaan ennen kaksinkamppailua ja ohjaamaan
-hyökkääjän toiseen pikkumaaliin tai sivurajaa kohti. Pallon vaihtaessa
-omistajaa molemmat harjoittelevat siirtymää.
+Hyökkääjä oppii hyökkäämään puolustajaa kohti kovassa vauhdissa,
+havainnoimaan, kumpi pikkumaaleista jää auki, ja murtautumaan sitä kohti.
 
 ## Järjestelyt
 - Alue 18 × 15 m (päädystä päätyyn 18 m, leveys 15 m).
@@ -57,16 +54,9 @@ Valitaan 1–2 kerrallaan.
 - **1H:** pidemmät kosketukset vapaassa tilassa, lyhyemmät puolustajan lähellä.
 - **1H:** katse ylös – hyökkää siihen pikkumaaliin, jonka puolustaja jättää auki.
 - **1H:** harhautus ja kiihdytys heti sen jälkeen.
-- **1P:** nopea lähtö vastaan, jotta hyökkääjän vauhti katkeaa.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua, ettei hyökkääjä
-  pääse ohi yhdellä liikkeellä.
-- **1P:** asetu niin, että toinen pikkumaali jää varjoon, ja ohjaa hyökkääjä
-  kohti toista maalia tai sivurajaa.
 - **Pallon vaihtaessa omistajaa:** riistäjä hyökkää heti isoon maaliin;
   pallon menettänyt siirtyy heti puolustamaan.
 
 ## Onnistumisen mittari
 Hyökkääjät tulevat puolustajaa kohti vauhdilla eivätkä pysähdy pallon kanssa,
-ja maalit syntyvät auki jääneeseen pikkumaaliin. Puolustajat pysäyttävät
-hyökkääjän vauhdin yhä useammin ennen viivaa, ja pallon vaihtaessa omistajaa
-kumpikin reagoi ilman viivettä.
+ja maalit syntyvät auki jääneeseen pikkumaaliin.

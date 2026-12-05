@@ -7,7 +7,7 @@ myos_alavaiheet: [keskialueen_puolustaminen]
 pelin_keskus:
   tilanne: 3v2
   roolit: [1H, 2H, 3H]
-painopiste: Pelattavaksi liikkuminen ja etenemisen valinta syötöllä tai kuljettamalla ylivoimassa päädystä päätyyn; puolustajilla 1P:n painostuksen ajoitus ja keskustan sulkeminen
+painopiste: Pelattavaksi liikkuminen ja etenemisen valinta syötöllä tai kuljettamalla ylivoimassa päädystä päätyyn
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 8
@@ -20,10 +20,9 @@ valineet: [pallot, kartiot, liivit]
 
 ## Tavoite
 Pallollinen joukkue oppii liikkumaan pelattavaksi ja valitsemaan, eteneekö se
-syötöllä vai kuljettamalla, kun sillä on päätypelaajien ansiosta kahden pelaajan
-ylivoima. Tavoitteena on edetä maata pitkin mahdollisimman nopeasti päädystä
-päätyyn. Puolustava joukkue oppii ajoittamaan painostuksen ja sulkemaan
-syöttölinjat keskelle.
+syötöllä vai kuljettamalla, kun sillä on päätypelaajien ansiosta kahden
+pelaajan ylivoima. Tavoitteena on edetä maata pitkin mahdollisimman nopeasti
+päädystä päätyyn.
 
 ## Järjestelyt
 - Alue 20 × 15 m (päädystä päätyyn 20 m). Kulmat merkitään kartioilla.
@@ -58,11 +57,7 @@ Valitaan 1–2 kerrallaan.
 - **2H:** jos etenemismahdollisuutta ei ole, pelaa pallo tuelle ja liiku
   uudestaan tukemaan pallollista.
 - **3H:** anna syvyyttä tai leveyttä ja liiku heti syötön jälkeen.
-- **1P:** lähde painostamaan, kun pallo on matkalla, ja ohjaa pallollinen pois
-  keskeltä.
-- **2P:** sulje syöttölinja keskelle ja ole valmiina ottamaan seuraava pelaaja.
 
 ## Onnistumisen mittari
-Pallollinen joukkue saa pallon päädystä päätyyn yhä useammin maata pitkin, ja
-puolustava joukkue riistää pallon useammin oikea-aikaisella painostuksella kuin
-syöksymällä. Läpipelejä lasketaan intervallin aikana.
+Pallollinen joukkue saa pallon päädystä päätyyn yhä useammin maata pitkin.
+Läpipelejä lasketaan intervallin aikana.

@@ -55,8 +55,6 @@ luovat maalialueelle ylivoiman.
   hyökkääjälle aukeaa.
 - **Kiinteä hyökkääjä:** liiku pois puolustajan varjosta ja ota pallo vastaan
   avoimella vartalolla.
-- **1P, 2P, 3P:** 1P painostaa pallollista ja sulkee syöttölinjan kiinteälle
-  hyökkääjälle, 2P ja 3P peittävät syöttölinjoja ja tilaa maalialueen edessä.
 
 ## Onnistumisen mittari
 Pallo kulkee omalta alueelta kiinteälle hyökkääjälle muutamalla syötöllä, ja

@@ -7,7 +7,7 @@ myos_alavaiheet: [viimeistely]
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-painopiste: Nopea roolin tunnistaminen ja 2v1-ylivoiman hyödyntäminen maalivahtia vastaan, kun rooli selviää vasta lähtöhetkellä; puolustajalla nopea reaktio, syöttölinjan peittäminen ja hidastaminen
+painopiste: Nopea roolin tunnistaminen ja 2v1-ylivoiman hyödyntäminen maalivahtia vastaan, kun rooli selviää vasta lähtöhetkellä
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 10
@@ -21,10 +21,8 @@ valineet: [pallot, kartiot, liivit, iso maali]
 ## Tavoite
 Pelaajat oppivat tunnistamaan roolinsa nopeasti, kun se selviää vasta
 lähtöhetkellä. Hyökkääjät oppivat käyttämään 2v1-ylivoiman: pallollinen
-painostaa puolustajaa kuljettamalla ja ratkaisee, syöttääkö vai jatkaako
-itse, ja pallottomana oleva liikkuu pois puolustajan varjosta. Puolustaja
-oppii reagoimaan nopeasti, peittämään syöttölinjan ja hidastamaan
-yhteistyössä maalivahdin kanssa.
+painostaa puolustajaa kuljettamalla ja ratkaisee, syöttääkö vai jatkaako itse,
+ja pallottomana oleva liikkuu pois puolustajan varjosta.
 
 ## Järjestelyt
 - Alue 25 × 18 m (lähtörajasta maaliin 25 m, leveys 18 m).
@@ -61,12 +59,8 @@ Valitaan 1–2 kerrallaan.
   peittää syöttölinjan.
 - **2H:** liiku pois puolustajan varjosta.
 - **1H ja 2H:** laukaus kummalla tahansa jalalla.
-- **1P:** nopea reaktio, kun valmentaja ilmoittaa roolit.
-- **1P:** asetu niin, että syöttölinja on varjossa ja pallollinen joutuu
-  ratkaisemaan itse.
-- **1P ja maalivahti:** hidasta pallollista yhteistyössä maalivahdin kanssa.
 
 ## Onnistumisen mittari
-Pelaajat lähtevät liikkeelle oikeassa roolissa ilman empimistä, ja
-hyökkääjät ratkaisevat tilanteen ennen kuin puolustaja ehtii palata pallon ja
-maalin väliin. Puolustajat saavat yhä useammin pallollisen ratkaisemaan itse.
+Pelaajat lähtevät liikkeelle oikeassa roolissa ilman empimistä, ja hyökkääjät
+ratkaisevat tilanteen ennen kuin puolustaja ehtii palata pallon ja maalin
+väliin.

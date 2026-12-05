@@ -44,8 +44,6 @@ Puolustajat harjoittelevat parina kahden maalin suojaamista.
   vaihda tarvittaessa pelin painopistettä toiseen maaliin.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä ja tarkista olan yli,
   kumpi maali on vapaana; ensimmäinen kosketus pois paineesta sitä kohti.
-- **1P:** painosta pallollista ja ohjaa hänet kohti sivurajaa.
-- **2P:** pysy pallon puolella ja peitä 2H:n syöttölinja, mutta älä jätä toista maalia tyhjäksi.
 - **Kaikki:** maali vain laukaisualueelta – hae tilaa ja ajoitusta, älä laukaise kaukaa.
 
 ## Onnistumisen mittari

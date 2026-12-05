@@ -22,8 +22,7 @@ valineet: [pallot, kartiot, liivit, iso maali]
 Hyökkääjäpari oppii ohittamaan puolustajan 2v1-ylivoimalla kahdesti peräkkäin
 ja tekemään syötön tai kuljetuksen ratkaisun kummallakin kerralla puolustajan
 sijainnin mukaan. Pallottomana oleva hyökkääjä oppii liikkumaan leveyteen tai
-syvyyteen pois puolustajan varjosta. Puolustajat oppivat peittämään
-syöttölinjan ja hidastamaan pallollista sitoutumatta liian aikaisin.
+syvyyteen pois puolustajan varjosta.
 
 ## Järjestelyt
 - Alue 14 × 9 m (pituus maaliin 14 m, leveys 9 m).
@@ -62,13 +61,8 @@ Valitaan 1–2 kerrallaan.
   kerta puolustajan sijainnin mukaan.
 - **2H:** liiku leveyteen tai syvyyteen pois puolustajan varjosta.
 - **1H ja 2H:** laukaus heti, kun viimeinen puolustaja on ohitettu.
-- **1P:** asetu niin, että syöttölinja on varjossa.
-- **1P:** hidasta pallollista sitoutumatta liian aikaisin.
-- **1P riiston jälkeen:** vastahyökkäys heti ulos edessä olevien vyöhykkeiden reunoilta.
-- **1P (ensimmäinen puolustaja):** ohjaa pallollinen toisen puolustajan puolelle.
 - **Maalivahti:** ohjaa viimeistä puolustajaa ja ottaa laukaisijan.
 
 ## Onnistumisen mittari
-Parit pääsevät molempien vyöhykerajojen yli pysähtymättä, ja ratkaisu
-(syöttö tai kuljetus) vaihtelee puolustajan sijainnin mukaan eikä ole sama
-joka kerta. Puolustajat saavat yhä useammin pallollisen ratkaisemaan itse.
+Parit pääsevät molempien vyöhykerajojen yli pysähtymättä, ja ratkaisu (syöttö
+tai kuljetus) vaihtelee puolustajan sijainnin mukaan eikä ole sama joka kerta.

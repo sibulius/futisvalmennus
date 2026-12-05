@@ -41,7 +41,6 @@ eteenpäin pois paineesta.
 - **1H:** katso ennen syöttöä, kuka on vapautunut varjosta, ja syötä etummaiselle jalalle.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä ja ota ensimmäinen
   kosketus eteenpäin pois paineesta.
-- **1P, 2P:** pidä syöttölinja varjossa ja painosta, kun vastaanottaja on selkä menosuuntaan.
 - Valmentaja pysäyttää pelin harvoin ja kehuu ääneen onnistuneita teeman mukaisia ratkaisuja.
 
 ## Onnistumisen mittari

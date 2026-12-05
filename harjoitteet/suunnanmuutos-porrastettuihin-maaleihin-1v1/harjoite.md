@@ -7,7 +7,7 @@ myos_alavaiheet: [ohittaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Suunnanmuutos ja vartaloharhautus kahden eri suuntaan avautuvan maalin välillä; puolustajalla nopea lähtö, jarrutus ja asettuminen maalien väliin
+painopiste: Suunnanmuutos ja vartaloharhautus kahden eri suuntaan avautuvan maalin välillä
 ika: [U12, U13]
 kesto_min: 12
 pelaajat: 6
@@ -69,9 +69,6 @@ Valitaan 1–2 kerrallaan.
 - **1H:** vartaloharhautus – näytä yhteen maaliin ja lähde toiseen.
 - **1H:** kiihdytys heti harhautuksen jälkeen puolustajan ohi.
 - **1H:** pallo lähellä jalkoja, jotta suuntaa voi vaihtaa nopeasti.
-- **1P:** spurtti painostamaan heti, kun hyökkääjä lähtee.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** asetu kahden maalin väliin niin, ettei kumpikaan ole helposti auki.
 - **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti oman joukkueen
   maaleja; pallon menettänyt siirtyy heti puolustamaan.
 

@@ -7,7 +7,7 @@ myos_alavaiheet: [ohittaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Puolustajan ohittaminen kuljettaen harhautuksella sekä suunnan ja tempon muutoksilla ja maalin valinta eriarvoisista porteista; puolustajalla nopea lähtö vastaan, jarrutus ja ohjaaminen
+painopiste: Puolustajan ohittaminen kuljettaen harhautuksella sekä suunnan ja tempon muutoksilla ja maalin valinta eriarvoisista porteista
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 6
@@ -21,9 +21,6 @@ valineet: [pallot, kartiot, liivit]
 ## Tavoite
 Hyökkääjä oppii ohittamaan puolustajan kuljettaen harhautuksen sekä suunnan ja
 tempon muutosten avulla ja valitsemaan, kumpaan porttiin hyökkää.
-Puolustaja oppii lähtemään nopeasti vastaan, jarruttamaan ennen
-kaksinkamppailua ja ohjaamaan hyökkääjän kohti vähemmän arvokasta porttia
-tai sivurajaa.
 
 ## Järjestelyt
 - Suorakaiteen muotoinen alue 14 × 10 m (päätyrajalta päätyrajalle 14 m,
@@ -63,15 +60,9 @@ Valitaan 1–2 kerrallaan.
 - **1H:** vartaloharhautus tai kuljetusharhautus ja räjähtävä kiihdytys sen jälkeen.
 - **1H:** houkuttele puolustaja toisen portin eteen ja hyökkää toiseen.
 - **1H:** pallo lähellä jalkaa kaksinkamppailussa, pidempi kosketus vasta ohituksen jälkeen.
-- **1P:** nopea lähtö vastaan, jotta hyökkääjällä on vähemmän tilaa.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** asetu niin, että 2 pisteen portti on suljettu, ja ohjaa hyökkääjä
-  kohti 1 pisteen porttia tai sivurajaa.
 - **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti vastakkaista
   päätyä; pallon menettänyt siirtyy heti puolustamaan.
 
 ## Onnistumisen mittari
 Hyökkääjät hyökkäävät puolustajaa kohti, harhauttavat ja ohittavat vauhdilla
-eivätkä pysähdy pallon kanssa. Puolustajat sulkevat 2 pisteen portin yhä
-useammin ja pakottavat hyökkääjän 1 pisteen porttiin tai sivulle.
-Pisteitä lasketaan kierroksittain.
+eivätkä pysähdy pallon kanssa. Pisteitä lasketaan kierroksittain.

@@ -55,8 +55,6 @@ syöttökulmiin ja antavat pelille leveyttä.
   pallon kanssa pelialueelle.
 - **Lähin kenttäpelaaja:** kun tukipelaaja nousee pallon kanssa, siirry heti
   maalialueelle uudeksi tukipelaajaksi.
-- **1P, 2P, 3P:** siirry pallon puolelle, painosta tukipelaajaa niin, ettei
-  kääntösyöttö onnistu, ja asetu nopeasti uudelleen pelinkäännön jälkeen.
 
 ## Onnistumisen mittari
 Joukkue pelaa paineen alta taakse tukipelaajalle eikä menetä palloa, ja

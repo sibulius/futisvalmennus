@@ -53,8 +53,6 @@ vastaan ennen kuin peli vapautuu.
 - **Keskivyöhykkeen pelaaja:** liiku pois puolustajan varjosta, jotta pallo
   voidaan pelata suoraan keskivyöhykkeelle. Kun pallollinen etenee
   keskivyöhykkeelle, suuntaa juoksu eteenpäin vastustajan maalia kohti.
-- **1P:** prässää kaarella niin, että peität toisen syöttölinjan ja ohjaat
-  pallon sivurajaa kohti.
 
 ## Onnistumisen mittari
 Joukkue saa pallon maalivahdilta keskivyöhykkeelle hallitusti useammin kuin

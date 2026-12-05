@@ -8,7 +8,7 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Puolustajan ohittaminen kuljettaen ja nopea laukaus 1v1-tilanteessa; puolustajalla nopea lähtö ja ohjaaminen sivuun
+painopiste: Puolustajan ohittaminen kuljettaen ja nopea laukaus 1v1-tilanteessa
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 9
@@ -21,8 +21,7 @@ valineet: [pallot, kartiot, iso maali]
 
 ## Tavoite
 Hyökkääjä oppii hyökkäämään puolustajaa kohti vauhdilla, ohittamaan hänet ja
-laukaisemaan nopeasti. Puolustaja oppii sulkemaan tilan nopeasti, jarruttamaan
-ennen kaksinkamppailua ja ohjaamaan hyökkääjän pois maalin edestä.
+laukaisemaan nopeasti.
 
 ## Järjestelyt
 - Alue 18 × 10 m (pituus maaliin 18 m, leveys 10 m) ja sen päässä 2 m syvä
@@ -51,10 +50,6 @@ Valitaan 1–2 kerrallaan.
 - **1H:** hyökkää puolustajaa kohti vauhdilla, jotta hänen on pakko pysähtyä.
 - **1H:** harhautus ajoissa ja kiihdytys ohituksen jälkeen.
 - **1H:** nopea laukaus ohituksen jälkeen, sillä aikaa on vain 5 sekuntia.
-- **1P:** nopea lähtö syötön jälkeen, jotta hyökkääjällä on vähemmän tilaa ja aikaa.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** ohjaa hyökkääjä kohti sivurajaa, pois maalin edestä.
-- **1P:** pysy pallon ja maalin välissä.
 
 ## Onnistumisen mittari
 Hyökkääjät lähtevät vastaanotosta suoraan eteenpäin ja ehtivät laukaista

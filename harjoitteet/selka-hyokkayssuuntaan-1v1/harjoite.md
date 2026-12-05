@@ -23,8 +23,7 @@ valineet: [pallot, kartiot, iso maali, pikkumaalit]
 Hyökkääjä oppii tarkistamaan olan yli ennen vastaanottoa ja viemään pallon
 ensimmäisellä kosketuksella pois puolustajasta sille puolelle, jossa on tilaa,
 kun hän saa pallon selkä hyökkäyssuuntaan. Jos kääntyminen ei heti onnistu,
-hän suojaa palloa vartalolla. Puolustaja harjoittelee oikeaa etäisyyttä ja
-painostusta jo syötön aikana, ja pallon voiton jälkeen siirtymää hyökkäykseen.
+hän suojaa palloa vartalolla.
 
 ## Järjestelyt
 - Alue noin 18 × 15 m.
@@ -55,10 +54,7 @@ Valitaan 1–2 kerrallaan.
 - **1H:** katse olan yli ennen vastaanottoa: missä puolustaja on, missä on tilaa.
 - **1H:** ensimmäinen kosketus pois puolustajasta, sille puolelle jossa on tilaa.
 - **1H:** vartalo pallon ja puolustajan väliin, jos kääntyminen ei heti onnistu.
-- **1P:** oikea etäisyys, ei liian kauas eikä kiinni.
-- **1P:** painostus jo syötön aikana.
 
 ## Onnistumisen mittari
 Hyökkääjät tarkistavat olan yli ennen jokaista vastaanottoa ja kääntyvät
-ensimmäisellä kosketuksella yhä useammin. Puolustajat ehtivät painostamaan
-syötön aikana ilman, että hyökkääjä pääsee kääntymään heidän ohitseen.
+ensimmäisellä kosketuksella yhä useammin.

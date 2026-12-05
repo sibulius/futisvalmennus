@@ -54,8 +54,6 @@ joten pallollisella joukkueella on avauksessa ylivoima 3v2.
   pallon kanssa pelialueelle.
 - **Lähin kenttäpelaaja:** kun tukipelaaja nousee pallon kanssa, siirry heti
   maalialueelle uudeksi tukipelaajaksi.
-- **1P, 2P:** 1P painostaa pallollista ja ohjaa peliä, 2P peittää
-  kääntösyötön kohteen. Asetu nopeasti uudelleen pelinkäännön jälkeen.
 
 ## Onnistumisen mittari
 Joukkue pelaa paineen alta taakse tukipelaajalle eikä menetä palloa, ja

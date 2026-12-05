@@ -22,8 +22,7 @@ valineet: [pallot, kartiot, liivit]
 ## Tavoite
 Keskipelaajat oppivat irtautumaan puolustajan varjosta syöttölinjalle ja
 valmistelemaan ensimmäisen kosketuksen niin, että pallo jatkaa päädystä
-toiseen. Puolustajat harjoittelevat syöttölinjojen sulkemista ja riistoa,
-ja molemmat joukkueet nopeaa roolinvaihtoa riiston jälkeen.
+toiseen.
 
 ## Järjestelyt
 - Neliö 15 × 15 m, kartiot kulmissa.
@@ -52,8 +51,6 @@ ja molemmat joukkueet nopeaa roolinvaihtoa riiston jälkeen.
   kosketus menosuuntaan – molemmilla jaloilla.
 - **2H:** ota kulma 1H:hon, jotta syöttövaihtoehto on aina tarjolla.
 - **Päätypelaaja:** katso ennen syöttöä, kumpi keskipelaaja on vapaana; syötä etummaiselle jalalle.
-- **1P:** sulje pallollisen syöttölinja ja pakota kääntymään taaksepäin.
-- **2P:** pidä keskimmäinen syöttölinja varjossa ja lue seuraava syöttö.
 - **Roolinvaihto:** riiston jälkeen katse heti omaan päätypelaajaan; pallon
   menettänyt joukkue siirtyy välittömästi puolustamaan.
 - **Kaikki:** katso olan yli ennen vastaanottoa.
