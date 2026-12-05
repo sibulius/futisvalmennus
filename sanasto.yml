@@ -171,7 +171,6 @@ vaiheet:
     sallitut_roolit: []
     ilman_pelin_keskusta: true
     alavaiheet:
-      keskivartalo:     { nimi: Keskivartalo }
       lihaskunto:       { nimi: Lihaskunto }
       loppujuoksut:     { nimi: Loppujuoksut }
       loppuverryttely:  { nimi: Loppuverryttely }
