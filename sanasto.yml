@@ -55,16 +55,19 @@ paineistaminen:
 # --- Vaiheryhmät (verkkosivun pääjako) -----------------------------------
 # Vaihe kuuluu ryhmään `pelin_vaiheet`, ellei sille ole merkitty `ryhma`-avainta.
 # `alavaiheen_nimi` = millä nimellä alavaiheet näytetään ryhmän vaiheissa.
+# Harjoitteen peliteot päätellään sen alavaiheista: alavaihe, jonka avain on myös
+# peliteko (esim. vastaanotto, prassaaminen), tai jolle on merkitty `peliteko`.
 vaiheryhmat:
   pelin_vaiheet:    { nimi: Pelin vaiheet,    alavaiheen_nimi: Alavaihe }
-  oheisharjoitteet: { nimi: Oheisharjoitteet, alavaiheen_nimi: Aihe }
+  oheisharjoittelu: { nimi: Oheisharjoittelu, alavaiheen_nimi: Aihe }
+  muut:             { nimi: Muut,             alavaiheen_nimi: Alavaihe }
 
 # --- Pelin vaiheet ja alavaiheet ------------------------------------------
 vaiheet:
 
   alkulammittely:
     nimi: Alkulämmittely
-    ryhma: oheisharjoitteet
+    ryhma: oheisharjoittelu
     sallitut_roolit: []
     ilman_pelin_keskusta: true     # pelin keskusta ja aluetta ei merkitä
     alavaiheet:
@@ -75,7 +78,7 @@ vaiheet:
 
   fysiikka:
     nimi: Fysiikka
-    ryhma: oheisharjoitteet
+    ryhma: oheisharjoittelu
     sallitut_roolit: []
     ilman_pelin_keskusta: true
     alavaiheet:
@@ -86,6 +89,7 @@ vaiheet:
 
   tekniikka:
     nimi: Tekniikka
+    ryhma: muut
     sallitut_roolit: []            # tekninen drilli ilman pelin keskusta
     ilman_pelin_keskusta: true
     alavaiheet:
@@ -97,7 +101,7 @@ vaiheet:
       laukominen:    { nimi: Laukominen }
       puskeminen:    { nimi: Puskeminen }
       havainnointi:  { nimi: Havainnointi }
-      pallon_suojaaminen: { nimi: Pallon suojaaminen }
+      pallon_suojaaminen: { nimi: Pallon suojaaminen, peliteko: suojaaminen }
 
   hyokkaaminen:
     nimi: Hyökkääminen
@@ -191,7 +195,7 @@ vaiheet:
 
   loppufysiikka:
     nimi: Loppufysiikka
-    ryhma: oheisharjoitteet
+    ryhma: oheisharjoittelu
     sallitut_roolit: []
     ilman_pelin_keskusta: true
     alavaiheet:

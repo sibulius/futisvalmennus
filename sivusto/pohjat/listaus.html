@@ -1,28 +1,23 @@
 {% extends "pohja.html" %}
 {% block sisalto %}
-<p class="murupolku"><a href="{{ juuri }}">Harjoitepankki</a> ›{% if ylataso %} <a href="{{ juuri }}{{ ylataso_avain }}/">{{ ylataso.nimi }}</a> ›{% endif %} {{ otsikko }}</p>
+<p class="murupolku"><a href="{{ juuri }}">Harjoitepankki</a> ›{% if ylataso %} <a href="{{ juuri }}{{ ylataso[0] }}/">{{ ylataso[1] }}</a> ›{% endif %} {{ otsikko }}</p>
 <h1>{{ otsikko }}</h1>
 
 <form id="suodattimet" class="suodattimet{% if vaihe %} vaihesivu{% endif %}" role="search">
-  {% if vaihe %}
+  {% for n in napit or [] %}
   <fieldset class="alavaihenapit">
-    <legend class="piilo">{{ alavaiheen_nimi or "Alavaihe" }}</legend>
-    <label><input type="radio" name="alavaihe" value="" checked><span>Kaikki</span></label>
-    {% if napit_vaiheittain %}
-    {% for vnimi, napit in napit_vaiheittain if napit %}
-    <div class="aiherivi"><span class="aiherivi-otsikko">{{ vnimi }}</span>
-      {% for a, nimi, lista in napit %}
-      <label><input type="radio" name="alavaihe" value="{{ a }}"><span>{{ nimi }} <span class="lkm">{{ lista | length }}</span></span></label>
+    <legend{% if napit | length == 1 %} class="piilo"{% endif %}>{{ n.otsikko }}</legend>
+    <label><input type="radio" name="{{ n.kentta }}" value="" checked><span>Kaikki</span></label>
+    {% for rivi, arvot in n.rivit if arvot %}
+    {% if rivi %}<div class="aiherivi"><span class="aiherivi-otsikko">{{ rivi }}</span>{% endif %}
+      {% for arvo, nimi, lkm in arvot %}
+      {% if lkm %}<label><input type="radio" name="{{ n.kentta }}" value="{{ arvo }}"><span>{{ nimi }} <span class="lkm">{{ lkm }}</span></span></label>
+      {% else %}<span class="tyhja-nappi" title="Ei vielä harjoitteita">{{ nimi }}</span>{% endif %}
       {% endfor %}
-    </div>
+    {% if rivi %}</div>{% endif %}
     {% endfor %}
-    {% else %}
-    {% for a, nimi, lista in ryhmat %}
-    <label><input type="radio" name="alavaihe" value="{{ a }}"><span>{{ nimi }} <span class="lkm">{{ lista | length }}</span></span></label>
-    {% endfor %}
-    {% endif %}
   </fieldset>
-  {% endif %}
+  {% endfor %}
   <details id="lisasuodattimet" class="lisasuodattimet">
     <summary>Lisää suodattimia</summary>
     <div class="suodatinruudukko">
@@ -51,14 +46,14 @@
         </select>
       </label>
       {% endif %}
-      {% if suodattimet.tilanteet %}
+      {% if suodattimet.tilanteet and "tilanne" not in (piilota or ()) %}
       <label>Tilanne
         <select name="tilanne"><option value="">Kaikki</option>
           {% for t in suodattimet.tilanteet %}<option>{{ t }}</option>{% endfor %}
         </select>
       </label>
       {% endif %}
-      {% if suodattimet.roolit %}
+      {% if suodattimet.roolit and "rooli" not in (piilota or ()) %}
       <label>Rooli
         <select name="rooli"><option value="">Kaikki</option>
           {% for r in suodattimet.roolit %}<option value="{{ r }}">{{ r }} – {{ sn.roolit[r] }}</option>{% endfor %}

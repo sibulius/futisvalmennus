@@ -66,6 +66,9 @@ def tarkista_sanasto(s: dict) -> None:
                 virhe(p, f"peliteko '{tk}' esiintyy useassa ryhmässä")
             teot.add(tk)
     roolit = {r for ryhma in s["pelin_keskus"]["roolit"].values() for r in ryhma}
+    for ak, a in kaikki_alavaiheet.items():
+        if a.get("peliteko") and a["peliteko"] not in teot:
+            virhe(p, f"{ak}: tuntematon peliteko '{a['peliteko']}'")
     for rooli, lista in (s["pelin_keskus"].get("roolien_peliteot") or {}).items():
         if rooli not in roolit:
             virhe(p, f"roolien_peliteot: tuntematon rooli '{rooli}'")
