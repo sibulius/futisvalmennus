@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 2v2
   roolit: [1H, 2H]
-  vastaroolit: [1P, 2P]
 painopiste: Päivän teema pelissä – vapautuminen varjosta ja ensimmäinen kosketus eteenpäin
 ika: [U12, U13]
 kesto_min: 15

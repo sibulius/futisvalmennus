@@ -8,7 +8,6 @@ kaistat: []                     # valinnainen, esim. [oikea_laitakaista, oikea_s
 pelin_keskus:
   tilanne: 2v1                  # sanasto.yml → pelin_keskus.tilanteet
   roolit: [1H, 2H]
-  vastaroolit: [1P]
 # puoli: hyokkaava              # vain vakiotilanteissa
 # tehtavat: []                  # vain vakiotilanteissa
 painopiste: Lyhyt kuvaus opetettavasta asiasta

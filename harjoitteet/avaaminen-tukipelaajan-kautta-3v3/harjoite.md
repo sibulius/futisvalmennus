@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 3v3
   roolit: [1H, 2H, 3H]
-  vastaroolit: [1P, 2P, 3P]
 painopiste: Pallo taakse tukipelaajalle ja peli käännetään vapaaseen tilaan
 ika: [U12, U13]
 kesto_min: 15

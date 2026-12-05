@@ -7,7 +7,6 @@ myos_alavaiheet: [viimeistely]
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-  vastaroolit: [1P]
 painopiste: Nopea roolin tunnistaminen ja 2v1-ylivoiman hyödyntäminen maalivahtia vastaan, kun rooli selviää vasta lähtöhetkellä; puolustajalla nopea reaktio, syöttölinjan peittäminen ja hidastaminen
 ika: [U12, U13]
 kesto_min: 15

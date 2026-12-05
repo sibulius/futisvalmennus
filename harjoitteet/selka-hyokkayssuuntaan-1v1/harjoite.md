@@ -8,7 +8,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Tilanteen tarkistaminen olan yli ja kääntyminen ensimmäisellä kosketuksella pois puolustajasta, kun vastaanotetaan selkä hyökkäyssuuntaan
 ika: [U12, U13]
 kesto_min: 15

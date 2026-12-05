@@ -8,7 +8,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Puolustajan ohittaminen kuljettaen ja nopea laukaus 1v1-tilanteessa; puolustajalla nopea lähtö ja ohjaaminen sivuun
 ika: [U12, U13]
 kesto_min: 15

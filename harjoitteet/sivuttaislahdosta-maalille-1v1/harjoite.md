@@ -8,7 +8,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Suunnanmuutos käännöksellä tai leikkauksella sivuttaisasennosta ja hyökkäys maaliin 1v1-tilanteessa; puolustajalla nopea reaktio ja maalin puoleisen linjan sulkeminen
 ika: [U12, U13]
 kesto_min: 15

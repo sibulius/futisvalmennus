@@ -7,7 +7,6 @@ myos_alavaiheet: [ohittaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-  vastaroolit: [1P]
 painopiste: Puolustajan ohittaminen kuljettaen harhautuksella sekä suunnan ja tempon muutoksilla ja maalin valinta eriarvoisista porteista; puolustajalla nopea lähtö vastaan, jarrutus ja ohjaaminen
 ika: [U12, U13]
 kesto_min: 15

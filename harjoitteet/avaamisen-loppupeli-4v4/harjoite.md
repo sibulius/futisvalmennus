@@ -7,7 +7,6 @@ kaistat: []
 pelin_keskus:
   tilanne: 3v2
   roolit: [1H, 2H, 3H]
-  vastaroolit: [1P, 2P]
 painopiste: Maalivahdin avaus ylivoimalla 3v2 ja pallo hallitusti keskivyöhykkeelle
 ika: [U12, U13]
 kesto_min: 20
