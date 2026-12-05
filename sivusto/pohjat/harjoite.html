@@ -16,7 +16,6 @@
   {% if h.peliteot %}<tr><th>Peliteot</th><td>{% for tk in h.peliteot %}<a href="{{ juuri }}peliteot/?peliteko={{ tk }}">{{ sn.peliteot[tk].nimi }}</a>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
   {% if pk.tilanne %}<tr><th>Pelin keskus</th><td>{{ suodatin("tilanne", pk.tilanne, pk.tilanne) }}:
     {% for r in pk.roolit %}{{ suodatin("rooli", r, r) }}{{ ", " if not loop.last }}{% endfor %}
-    {% if pk.vastaroolit %} vastaan {% for r in pk.vastaroolit %}{{ suodatin("rooli", r, r) }}{{ ", " if not loop.last }}{% endfor %}{% endif %}
   </td></tr>{% endif %}
   {% if h.kaistat %}<tr><th>Kaistat</th><td>{% for k in h.kaistat %}{{ suodatin("kaista", k, sn.kaista_lyh(k)) }} <span class="pieni">({{ sn.kaista(k) }})</span>{{ ", " if not loop.last }}{% endfor %}</td></tr>{% endif %}
   {% if h.puoli %}<tr><th>Puoli</th><td>{{ h.puoli }}</td></tr>{% endif %}

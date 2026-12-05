@@ -5,7 +5,7 @@
     data-alavaiheet="{{ ryhma if ryhma and ryhma_kentta == 'alavaiheet' else h.kaikki_alavaiheet | join(' ') }}"
     data-peliteot="{{ ryhma if ryhma and ryhma_kentta == 'peliteot' else h.peliteot | join(' ') }}"
     data-tilanne="{{ pk.tilanne or '' }}"
-    data-roolit="{{ ((pk.roolit or []) + (pk.vastaroolit or [])) | join(' ') }}"
+    data-roolit="{{ (pk.roolit or []) | join(' ') }}"
     data-ika="{{ (h.ika or []) | join(' ') }}"
     data-kaistat="{{ (h.kaistat or []) | join(' ') }}" data-puoli="{{ h.puoli or '' }}"
     data-kesto="{{ h.kesto_min }}" data-pelaajat="{{ h.pelaajat }}"

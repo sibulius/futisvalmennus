@@ -18,9 +18,9 @@ Jos käyttäjä antaa vapaan kuvauksen, päättele luokittelu ja näytä se hyv�
 ## 3. Tarkista luokittelu
 - Yksi päävaihe ja yksi alavaihe. Jos harjoite opettaa selvästi myös toista
   alavaihetta, lisää se `myos_alavaiheet`-kenttään (enintään 2) ja kerro siitä käyttäjälle.
-- Roolit kuuluvat vaiheen `sallitut_roolit`-listaan. Hyökkäämisen harjoitteissa luetellaan
-  vain hyökkäyksen roolit (1H–3H) ja puolustamisen harjoitteissa vain puolustuksen
-  roolit (1P–3P), ei `vastaroolit`-kenttää.
+- Roolit kuuluvat vaiheen `sallitut_roolit`-listaan. Merkitse vain harjoittelevan
+  puolen roolit (hyökkäämisessä 1H–3H, puolustamisessa 1P–3P); vastustajan rooleja ei merkitä.
+  Siirtymissä tilanne on jo muuttunut: roolit ovat joko hyökkäyksen (1H) tai puolustuksen (1P).
 - Tilanteen lukumäärä ja roolit eivät ole ristiriidassa (2v1 → enintään 1H, 2H).
 - Kaistat vain, jos harjoite kohdistuu niihin; vasen/oikea hyökkäyssuuntaan.
 - Vakiotilanteissa `puoli` ja `tehtavat`.
