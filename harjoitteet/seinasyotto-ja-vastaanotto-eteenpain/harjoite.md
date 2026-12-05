@@ -58,7 +58,3 @@ Valitaan 1–2 kerrallaan.
   ensimmäinen kosketus vie pallon eteenpäin.
 - Syöttäjä: syötä vasta, kun liikkuva pelaaja on pelattavissa, ja toinen syöttö
   vasta, kun hän on toisella reunalla peliasennossa.
-
-## Onnistumisen mittari
-Liikkuva pelaaja palauttaa seinäsyötön yhdellä kosketuksella ja syöttää
-eteenpäin kahdella kosketuksella yhä useammin, myös heikommalla jalalla.

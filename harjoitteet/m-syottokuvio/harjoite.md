@@ -57,8 +57,3 @@ Valitaan 1–2 kerrallaan.
 - **Paluupelaaja:** avaa vartalo sakaraa kohti ja ota vastaanotto jonon
   suuntaan.
 - **Kaikki:** puhu ja näytä, mihin haluat pallon.
-
-## Onnistumisen mittari
-Pallo kulkee keskikartiolta sakaralle kahdella kosketuksella ilman
-korjaavaa kosketusta, ja kierros pysyy käynnissä ilman pysähdyksiä
-molempiin suuntiin.

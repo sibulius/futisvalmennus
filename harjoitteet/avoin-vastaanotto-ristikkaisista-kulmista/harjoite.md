@@ -51,7 +51,3 @@ Valitaan 1–2 kerrallaan.
 - **Syöttäjä:** maasyöttö sopivalla vauhdilla vastaanottajan jalkaan.
 - **Kaikki:** katse ylös, koska toisen parin syötöt ja juoksut risteävät
   keskellä.
-
-## Onnistumisen mittari
-Vastaanottaja saa pallon jalkaan, kääntää sen yhdellä kosketuksella
-syöttösuuntaan ja pallot kiertävät neliössä keskeytyksettä.

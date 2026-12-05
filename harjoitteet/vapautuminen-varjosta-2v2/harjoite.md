@@ -53,8 +53,3 @@ toiseen.
 - **Roolinvaihto:** riiston jälkeen katse heti omaan päätypelaajaan; pallon
   menettänyt joukkue siirtyy välittömästi puolustamaan.
 - **Kaikki:** katso olan yli ennen vastaanottoa.
-
-## Onnistumisen mittari
-Hyökkääjät saavat pallon päädystä toiseen useammin kuin puolustajat riistävät,
-ja keskipelaaja kääntyy eteenpäin enintään kahdella kosketuksella.
-

@@ -44,7 +44,3 @@ Valitaan 1–2 kerrallaan.
 - Lantio osoittaa maata kohti eikä kierry auki koukistetun jalan puolelle.
 - Tukijalan polvi on hieman koukussa.
 - Katse on maassa noin metrin päässä, mikä auttaa tasapainossa.
-
-## Onnistumisen mittari
-Pelaaja pysyy tasapainossa koko toiston ajan, ja koukistetun jalan polvi
-nousee taakse ilman, että lantio kiertyy.

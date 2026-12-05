@@ -60,8 +60,3 @@ Valitaan 1–2 kerrallaan.
   tavalla.
 - **1P:** pyri pallon ja hyökkääjän väliin ja sulje hyökkääjän pallonpuoleinen
   jalka.
-
-## Onnistumisen mittari
-Puolustajat pääsevät yhä useammin hyökkääjän rinnalle ja pallon ja hyökkääjän
-väliin ennen kuin hän ehtii laukaista. Riistot syntyvät vartalon
-asettamisella eivätkä takaa potkaisemalla.

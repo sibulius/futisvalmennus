@@ -55,7 +55,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** harhautus ja kiihdytys heti sen jälkeen.
 - **Pallon vaihtaessa omistajaa:** riistäjä hyökkää heti isoon maaliin;
   pallon menettänyt siirtyy heti puolustamaan.
-
-## Onnistumisen mittari
-Hyökkääjät tulevat puolustajaa kohti vauhdilla eivätkä pysähdy pallon kanssa,
-ja maalit syntyvät auki jääneeseen pikkumaaliin.

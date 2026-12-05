@@ -58,7 +58,3 @@ Valitaan 1–2 kerrallaan.
 - Syöttäjä: syötä maalin eteen kohtaan, johon laukoja ehtii juosta ja laukoa
   pysähtymättä.
 - Syöttäjä: maasyöttö sopivalla vauhdilla, ei liian kovaa eikä liian hiljaa.
-
-## Onnistumisen mittari
-Laukoja kohtaa pallon vauhdissa ja yhä useampi suoralaukaus menee maaliin,
-myös heikommalla jalalla.

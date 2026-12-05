@@ -47,7 +47,3 @@ valitsemaan ensimmäisellä kosketuksella hyökkäyssuunnan pois paineesta.
 - **2H:** liiku syötön jälkeen ulos varjosta ja tarjoa syöttösuunta
   valitun hyökkäyssuunnan puolelle.
 - **Riiston jälkeen:** puolustajat pelaavat heti eteenpäin vastakkaisen päädyn maaleja kohti.
-
-## Onnistumisen mittari
-Hyökkääjien ensimmäinen kosketus vie pallon poispäin lähimmästä puolustajasta,
-ja hyökkäävä pari saa maalin vähintään puolessa kuudesta hyökkäyksestä.

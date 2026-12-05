@@ -40,7 +40,3 @@ Valitaan 1–2 kerrallaan.
 - Lantio ei nouse linjan yli, eikä selkä notkistu.
 - Polvet pysyvät lantion levyisinä eivätkä painu sisäänpäin.
 - Päkiät pysyvät ilmassa koko liikkeen ajan, ja liike on rauhallinen.
-
-## Onnistumisen mittari
-Pelaaja nostaa lantion joka toistolla suoraan linjaan hartioiden ja
-polvien kanssa.

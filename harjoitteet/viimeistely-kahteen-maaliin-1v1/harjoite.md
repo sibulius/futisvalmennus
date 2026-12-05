@@ -51,7 +51,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** harhautus ja suunnanmuutos, kun puolustaja on noin kahden metrin päässä.
 - **1H:** ohituksen jälkeen kiihdytys ja laukaus heti, kun laukaisupaikka aukeaa.
 - **1H:** laukaus maalin kulmaan, ja maalivahdin torjunnan jälkeen valmiina paluupalloon.
-
-## Onnistumisen mittari
-Hyökkääjät pääsevät ohittamaan puolustajan ja laukaisemaan yhä useammin, ja
-tilanteet vaihtuvat nopeasti ilman taukoja.

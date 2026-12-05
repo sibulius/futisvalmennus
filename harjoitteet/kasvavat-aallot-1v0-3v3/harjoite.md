@@ -68,9 +68,3 @@ Valitaan 1–2 kerrallaan.
 - **Roolin vaihtuessa:** kun pallo menee toiselle jonolle, käänny heti
   puolustamaan ja ota lähin vastustaja tai syöttölinja.
 - **Maalivahti:** ohjaa puolustajia ja asetu laukaisukulman mukaan.
-
-## Onnistumisen mittari
-Hyökkäykset päättyvät laukaukseen nopeasti, myös tasaväkisissä aalloissa.
-Pelaajat vaihtavat roolia viiveettä, eikä seuraava hyökkäävä jono pääse
-maalille tyhjää kenttää vasten. Maaleja lasketaan jonoittain kierroksen
-aikana.

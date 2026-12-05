@@ -46,7 +46,3 @@ Valitaan 1–2 kerrallaan.
 - Pidossa paino on koko jalkapohjalla, ylävartalo pysyy ryhdikkäänä ja
   kädet edessä tasapainona.
 - Pito on liikkumaton: jalat eivät liu'u eikä pelaaja horju eteen.
-
-## Onnistumisen mittari
-Pelaaja laskeutuu jokaisella loikalla pehmeästi ja pitää asennon 2
-sekuntia ilman lisäaskelta.

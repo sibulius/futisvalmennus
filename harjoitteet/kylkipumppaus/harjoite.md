@@ -38,7 +38,3 @@ Valitaan 1–2 kerrallaan.
 - Ylhäällä vartalo on suora: lantio ei jää taakse eikä nouse liian ylös.
 - Lantio vain koskettaa maata, ei jää lepäämään.
 - Liike on rauhallinen ja tasainen.
-
-## Onnistumisen mittari
-Pelaaja nostaa lantion joka toistolla suoraan linjaan molemmilla
-kyljillä.

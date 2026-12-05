@@ -52,8 +52,3 @@ Valitaan 1–2 kerrallaan.
 - Pallottomana prässää nopeasti, mutta hidasta viimeisillä askelilla ja
   riistä vasta, kun pallo on irti jalasta.
 - Vaihda kohdetta heti, kun pallollinen pääsee turvaan.
-
-## Onnistumisen mittari
-Pallottomat prässäävät koko erän ajan, ja riistoja syntyy. Pallolliset
-suojaavat palloa vartalolla ja käyttävät turva-alueita harkiten eivätkä
-jää niihin piiloon.

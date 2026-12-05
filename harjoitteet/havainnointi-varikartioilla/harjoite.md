@@ -51,7 +51,3 @@ Valitaan 1–2 kerrallaan.
   kosketus sitä kohti.
 - **Ulkopelaajat:** pidä kartio korkealla ja valitse väri arvaamattomasti,
   älä vain vaihda aina toiseen väriin.
-
-## Onnistumisen mittari
-Keskipelaaja syöttää oikealle pelaajalle yhä useammin kahdella kosketuksella,
-eikä hänen tarvitse pysähtyä katsomaan pallon saatuaan.

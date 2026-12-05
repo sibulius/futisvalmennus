@@ -50,7 +50,3 @@ Valitaan 1–2 kerrallaan.
 - **Molemmat:** maasyöttö sopivalla vauhdilla, yhden kosketuksen syöttö
   liikkeen suuntaan.
 - **Kulman pelaaja:** ota viimeinen syöttö vastaan suoraan kuljetukseen.
-
-## Onnistumisen mittari
-Syötöt kulkevat yhdellä kosketuksella liikkuvan pelaajan eteen, kumpikaan
-pelaaja ei pysähdy ja pallot kiertävät neliössä keskeytyksettä.

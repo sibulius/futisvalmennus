@@ -68,8 +68,3 @@ Valitaan 1–2 kerrallaan.
 - **2H:** liiku pois puolustajan varjosta syvyyteen tai leveyteen, jotta
   syöttölinja aukeaa.
 - **2H:** laukaus kummalla tahansa jalalla, mieluiten ensimmäisellä kosketuksella.
-
-## Onnistumisen mittari
-Vastaanotot lähtevät eteenpäin ilman pysähtymistä, pallolliset tulevat vyöhykerajan yli puolustajaa kohti eivätkä syötä liian
-aikaisin, ja syvyystuki on syötön hetkellä varjon ulkopuolella. Maalit syntyvät
-sekä syötöistä että omista laukauksista sen mukaan, mitä puolustaja tekee.

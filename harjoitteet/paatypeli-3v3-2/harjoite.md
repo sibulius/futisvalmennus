@@ -56,7 +56,3 @@ Valitaan 1–2 kerrallaan.
 - **2H:** jos etenemismahdollisuutta ei ole, pelaa pallo tuelle ja liiku
   uudestaan tukemaan pallollista.
 - **3H:** anna syvyyttä tai leveyttä ja liiku heti syötön jälkeen.
-
-## Onnistumisen mittari
-Pallollinen joukkue saa pallon päädystä päätyyn yhä useammin maata pitkin.
-Läpipelejä lasketaan intervallin aikana.

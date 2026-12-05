@@ -50,7 +50,3 @@ Valitaan 1–2 kerrallaan.
 - **Kuljettaja:** harhautus ajoissa ja selvä kiihdytys jokaisen harhautuksen jälkeen.
 - **Syöttäjä:** maasyöttö vastaanottajan jalkaan sopivalla vauhdilla.
 - **Vastaanottaja:** vastaa palloa ja ota ensimmäinen kosketus kulkusuuntaan.
-
-## Onnistumisen mittari
-Kuljetukset kulkevat keskeytyksettä ja ilman törmäyksiä, pallo pysyy hallinnassa
-myös vauhdin kasvaessa ja syötöt kulkevat maata pitkin vastaanottajan jalkaan.

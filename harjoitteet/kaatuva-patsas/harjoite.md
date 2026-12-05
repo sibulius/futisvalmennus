@@ -43,7 +43,3 @@ Valitaan 1–2 kerrallaan.
 - Pakarat ja vatsa ovat tiukkana koko liikkeen ajan.
 - Kaatuminen on hidasta alusta loppuun, ei äkillistä romahdusta.
 - Pari pitää jalat tukevasti maassa koko toiston ajan.
-
-## Onnistumisen mittari
-Pelaaja jarruttaa vartalo suorana ja pidentää hallitun kaatumisen
-matkaa harjoituskertojen välillä.

@@ -57,7 +57,3 @@ Valitaan 1–2 kerrallaan.
 - Tukijalka pallon viereen ja vartalo pallon päälle, jotta laukaus pysyy matalana.
 - Osu palloon nilkka lukittuna rinnalla tai sisäsyrjällä ja tähtää maalin kulmaan.
 - Seuraa laukausta heti maalille ja viimeistele eteen torjuttu pallo ensimmäisellä kosketuksella.
-
-## Onnistumisen mittari
-Pelaajat kiertävät kartion pysähtymättä ja laukovat yhä useammin matalia ja
-tarkkoja laukauksia maalin kulmiin, myös heikommalla jalalla.

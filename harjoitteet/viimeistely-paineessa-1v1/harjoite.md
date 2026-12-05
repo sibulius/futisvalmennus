@@ -54,7 +54,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** laukaise heti, kun laukaisupaikka aukeaa, ennen kuin puolustaja ehtii väliin.
 - **1H:** jos puolustaja ehtii eteen, vartalo pallon ja puolustajan väliin ja suunnanmuutos.
 - **1H:** pallon menetyksen jälkeen heti puolustamaan, ettei puolustaja pääse kuljettamaan kartioiden välistä.
-
-## Onnistumisen mittari
-Hyökkääjät pääsevät laukaisemaan yhä useammin ennen kuin puolustaja ehtii
-väliin.

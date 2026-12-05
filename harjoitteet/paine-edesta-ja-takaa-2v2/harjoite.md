@@ -61,8 +61,3 @@ Valitaan 1–2 kerrallaan.
 - **Takaa tuleva (2P):** täysi spurtti ja paluu pallon ja maalin väliin.
 - **Kommunikointi:** kumpi painostaa pallollista, kumpi ottaa vapaan.
 - **Pallon voiton jälkeen:** nopea hyökkäys isoon maaliin.
-
-## Onnistumisen mittari
-Edestä painostava puolustaja hidastaa hyökkäystä niin, että takaa tuleva ehtii
-yhä useammin mukaan ennen maalintekoaluetta. Puolustajat puhuvat jokaisessa
-tilanteessa siitä, kumpi ottaa pallollisen.

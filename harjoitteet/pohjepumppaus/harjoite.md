@@ -41,7 +41,3 @@ Valitaan 1–2 kerrallaan.
 - Kädet painavat maata, ja selkä pysyy suorana.
 - Kantapää painetaan maata kohti rauhallisesti, ei nykäisten.
 - Pää on rentona käsivarsien välissä.
-
-## Onnistumisen mittari
-Pelaaja pitää lantion paikallaan koko sarjan ajan, ja kantapää painuu
-toistojen aikana yhä lähemmäs maata.

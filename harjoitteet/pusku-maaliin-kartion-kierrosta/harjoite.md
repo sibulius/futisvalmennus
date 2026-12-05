@@ -47,7 +47,3 @@ Valitaan 1–2 kerrallaan.
   vaikea torjua.
 - **Heittäjä:** heitä pallo puskijan juoksun eteen otsan korkeudelle.
 - **Maalivahti:** siirry nopeasti maaliin ja ota valmiusasento ennen heittoa.
-
-## Onnistumisen mittari
-Pusku lähtee otsasta liikkeestä kohti maalia, ja yli puolet puskuista menee
-maalia kohti.

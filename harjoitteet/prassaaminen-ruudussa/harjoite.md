@@ -58,8 +58,3 @@ Valitaan 1–2 kerrallaan.
 - **Vastaanottaja:** katso ensikosketuksen aikana, kumpi viereinen kulma on
   vapaampi, ja syötä sinne.
 - **Syöttäjä:** maasyöttö vastaanottajan kauemmalle jalalle, sopivalla vauhdilla.
-
-## Onnistumisen mittari
-Prässääjä pysähtyy hallitusti oikealle etäisyydelle ilman, että vastaanottaja
-pääsee hänen ohitseen, ja vastaanottajan ensimmäinen kosketus menee yhä useammin
-poispäin paineesta.

@@ -55,7 +55,3 @@ syöttökulmiin ja antavat pelille leveyttä.
   pallon kanssa pelialueelle.
 - **Lähin kenttäpelaaja:** kun tukipelaaja nousee pallon kanssa, siirry heti
   maalialueelle uudeksi tukipelaajaksi.
-
-## Onnistumisen mittari
-Joukkue pelaa paineen alta taakse tukipelaajalle eikä menetä palloa, ja
-pelinkäännöt tukipelaajan kautta vievät pallon vastustajan puoliskolle.

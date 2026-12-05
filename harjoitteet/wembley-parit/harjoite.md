@@ -54,7 +54,3 @@ Valitaan 1–2 kerrallaan.
   väliin ja pallo kauemmalla jalalla.
 - **2H:** tarjoudu pallolliselle vapaaseen tilaan, ei samaan ruuhkaan.
 - **2H:** seuraa laukausta maalia kohti toisen pallon varalle.
-
-## Onnistumisen mittari
-Laukaukset lähtevät vähillä kosketuksilla, parit tekevät maaleja myös
-yhteistyöllä ja toisista palloista.

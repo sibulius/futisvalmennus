@@ -33,6 +33,3 @@ Kentän koko, pelaajat, välineet, aloitus.
 ## Valmennuspisteet
 - Pelin keskuksen roolien toiminta (1H, 2H, 3H / 1P, 2P, 3P)
 - …
-
-## Onnistumisen mittari
-Miten valmentaja näkee, että harjoite toimii.

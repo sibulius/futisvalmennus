@@ -61,7 +61,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** pallo lähellä jalkaa kaksinkamppailussa, pidempi kosketus vasta ohituksen jälkeen.
 - **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti vastakkaista
   päätyä; pallon menettänyt siirtyy heti puolustamaan.
-
-## Onnistumisen mittari
-Hyökkääjät hyökkäävät puolustajaa kohti, harhauttavat ja ohittavat vauhdilla
-eivätkä pysähdy pallon kanssa. Pisteitä lasketaan kierroksittain.

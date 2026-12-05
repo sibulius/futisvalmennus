@@ -42,7 +42,3 @@ eteenpäin pois paineesta.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä ja ota ensimmäinen
   kosketus eteenpäin pois paineesta.
 - Valmentaja pysäyttää pelin harvoin ja kehuu ääneen onnistuneita teeman mukaisia ratkaisuja.
-
-## Onnistumisen mittari
-Pelaajat kääntyvät vastaanotossa eteenpäin useammin kuin harjoituksen alussa,
-ja maalit syntyvät pelaajista, jotka ovat vapautuneet varjosta.

@@ -50,8 +50,3 @@ Valitaan 1–2 kerrallaan.
   työntäen.
 - Väistelijänä pidä katse hippaajassa ja reagoi hänen suuntaansa.
 - Käytä koko ruutua, mutta älä jää kulmaan jumiin.
-
-## Onnistumisen mittari
-Hippaajat liikkuvat koko 10 sekunnin ajan täydellä teholla, väistelijät
-välttävät hipat suunnanmuutoksilla eivätkä pelkästään juoksemalla
-karkuun, ja ruutu tyhjenee kierros kierrokselta nopeammin.

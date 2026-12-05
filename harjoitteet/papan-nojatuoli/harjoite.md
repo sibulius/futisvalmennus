@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Pakarat ja vatsa ovat tiukkana koko liikkeen ajan.
 - Liike on hidas sekä taakse että takaisin.
 - Kallistus on vain niin syvä, että paluu onnistuu ilman nykäisyä.
-
-## Onnistumisen mittari
-Pelaaja kallistuu ja palaa vartalo suorana kaikissa toistoissa, myös
-sarjan viimeisillä.

@@ -53,7 +53,3 @@ Valitaan 1–2 kerrallaan.
 - Pelaaja: tarkkuus ennen voimaa – ohi mennyt laukaus ei voita pistettä.
 - Maalivahti: perusasento ennen laukausta ja asettuminen pallon ja maalin
   keskikohdan väliselle linjalle.
-
-## Onnistumisen mittari
-Pelaaja kuljettaa vauhdilla menettämättä palloa ja yhä useampi laukaus
-menee maalivahdin ohi maaliin.

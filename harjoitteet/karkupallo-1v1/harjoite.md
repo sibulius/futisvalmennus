@@ -49,8 +49,3 @@ Valitaan 1–2 kerrallaan.
 - **Karkaaja:** katse ylös – missä jahtaaja on.
 - **Jahtaaja:** lyhyt reitti kartion ympäri ja tiukka käännös.
 - **Jahtaaja:** täysi kiihdytys suoralla, ei hölkkäämistä kartioiden välissä.
-
-## Onnistumisen mittari
-Pelaajat kiertävät kartiot tiukasti pallo hallinnassa, eikä vauhti hidastu
-käännöksissä. Jahtaajat saavat karkaajan kiinni yhä useammin kiertämällä
-kartiot tiukasti.

@@ -51,7 +51,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** harhautus ajoissa ja kiihdytys ohituksen jälkeen.
 - **1H:** pallo lähellä jalkaa maalialueelle tultaessa, jotta pysäytys onnistuu hallitusti.
 - **1H:** käänny maalin jälkeen nopeasti ja hyökkää heti, kun puolustaja tulee alueelle.
-
-## Onnistumisen mittari
-Hyökkääjät hyökkäävät puolustajaa kohti ja ohittavat hänet vauhdilla eivätkä
-pysähdy pallon kanssa. Maaleja lasketaan intervallin aikana.

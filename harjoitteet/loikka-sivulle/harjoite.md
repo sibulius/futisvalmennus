@@ -45,7 +45,3 @@ Valitaan 1–2 kerrallaan.
 - Ylävartalo pysyy pystyssä, ja kädet auttavat tasapainossa.
 - Ensin hallinta, sitten pituus: loikkaa vain niin pitkälle kuin pystyt
   pysähtymään.
-
-## Onnistumisen mittari
-Pelaaja pysähtyy jokaisessa alastulossa yhdelle jalalle ja pitää
-tasapainon 2 sekuntia horjumatta.

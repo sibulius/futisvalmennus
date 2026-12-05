@@ -47,7 +47,3 @@ Valitaan 1–2 kerrallaan.
 - Ylävartalo pysyy pystyssä, katse eteenpäin.
 - Takapolvi laskeutuu hallitusti, se ei kopsahda maahan.
 - Ponnistus takaisin tulee etujalan kantapäästä.
-
-## Onnistumisen mittari
-Jokaisen pelaajan polvi pysyy linjassa varpaiden kanssa koko sarjan ajan,
-ja liike on tasainen myös viimeisillä toistoilla.

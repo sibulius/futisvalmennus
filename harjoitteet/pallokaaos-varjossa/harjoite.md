@@ -43,7 +43,3 @@ liikkuvista varjoista ja ottavat ensimmäisen kosketuksen avoimella vartalolla.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä, avaa vartalo ja ota
   ensimmäinen kosketus menosuuntaan, molemmilla jaloilla.
 - **Taso 2:** vastaanottaja tarkistaa ennen vastaanottoa, kuka on vapaana seuraavaksi.
-
-## Onnistumisen mittari
-Onnistuneiden syöttöjen määrä minuutissa kasvaa jaksosta toiseen, ja
-vastaanottajat ovat valmiiksi liikkeellä ennen syöttöä.

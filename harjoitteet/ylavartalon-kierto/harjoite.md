@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Kädet pysyvät suorina hartioiden korkeudella.
 - Katse seuraa taakse menevää kättä.
 - Liike on rento ja rytmikäs, ei nykivä.
-
-## Onnistumisen mittari
-Pelaaja kiertää ylävartaloa tasaisessa rytmissä niin, että lantio pysyy
-paikallaan ja liikelaajuus kasvaa sarjan aikana.

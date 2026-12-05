@@ -42,7 +42,3 @@ Valitaan 1–2 kerrallaan.
 - Ylävartalo pysyy mahdollisimman pystyssä, katse eteenpäin.
 - Kädet ovat suorina eteenpäin ja auttavat tasapainossa.
 - Polvet osoittavat varpaiden suuntaan.
-
-## Onnistumisen mittari
-Pelaaja etenee koko matkan kyykyssä lantion nousematta, ja kädet pysyvät
-suorina eteenpäin loppuun asti.
