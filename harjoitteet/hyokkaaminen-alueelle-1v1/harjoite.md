@@ -8,7 +8,7 @@ kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Puolustajan ohittaminen kuljettaen ja pallon hallinta ohituksen jälkeen; puolustajalla nopea paluu, jarrutus ja ohjaaminen sivuun
+painopiste: Puolustajan ohittaminen kuljettaen ja pallon hallinta ohituksen jälkeen
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 6
@@ -21,9 +21,7 @@ valineet: [pallot, kartiot, liivit]
 
 ## Tavoite
 Hyökkääjä oppii hyökkäämään puolustajaa kohti, ohittamaan hänet kuljettaen ja
-pitämään pallon hallinnassa ohituksen jälkeen. Puolustaja oppii palaamaan
-nopeasti pallon ja maalialueen väliin, jarruttamaan ennen kaksinkamppailua ja
-estämään läpimurron.
+pitämään pallon hallinnassa ohituksen jälkeen.
 
 ## Järjestelyt
 - Suorakaiteen muotoinen alue 16 × 8 m: pelialue 12 m ja sen kummassakin
@@ -54,12 +52,7 @@ Valitaan 1–2 kerrallaan.
 - **1H:** harhautus ajoissa ja kiihdytys ohituksen jälkeen.
 - **1H:** pallo lähellä jalkaa maalialueelle tultaessa, jotta pysäytys onnistuu hallitusti.
 - **1H:** käänny maalin jälkeen nopeasti ja hyökkää heti, kun puolustaja tulee alueelle.
-- **1P:** paluu maalin jälkeen nopeasti pallon ja maalialueen väliin.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** ohjaa hyökkääjä kohti sivurajaa, pois maalialueen keskeltä.
 
 ## Onnistumisen mittari
 Hyökkääjät hyökkäävät puolustajaa kohti ja ohittavat hänet vauhdilla eivätkä
-pysähdy pallon kanssa. Puolustajat palaavat nopeasti ja pakottavat yhä
-useamman hyökkääjän sivulle ennen maalialuetta. Maaleja lasketaan intervallin
-aikana.
+pysähdy pallon kanssa. Maaleja lasketaan intervallin aikana.

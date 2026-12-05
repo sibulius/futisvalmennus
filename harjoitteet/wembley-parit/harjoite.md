@@ -54,9 +54,7 @@ Valitaan 1–2 kerrallaan.
   väliin ja pallo kauemmalla jalalla.
 - **2H:** tarjoudu pallolliselle vapaaseen tilaan, ei samaan ruuhkaan.
 - **2H:** seuraa laukausta maalia kohti toisen pallon varalle.
-- **1P:** pallon menetyksen jälkeen heti painostamaan ja estämään laukaus.
-- **2P:** peitä pallollisen syöttölinja pariinsa ja ole valmis voittamaan toinen pallo.
 
 ## Onnistumisen mittari
 Laukaukset lähtevät vähillä kosketuksilla, parit tekevät maaleja myös
-yhteistyöllä ja toisista palloista, ja pallon menettänyt pari painostaa heti.
+yhteistyöllä ja toisista palloista.

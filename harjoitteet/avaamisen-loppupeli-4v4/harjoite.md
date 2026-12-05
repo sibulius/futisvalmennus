@@ -58,8 +58,6 @@ vastaan ja vie sen hallitusti keskivyöhykkeelle.
 - **Keskivyöhykkeen pelaaja:** liiku pois puolustajan varjosta, jotta pallo
   voidaan pelata linjojen läpi. Kun pallollinen etenee keskivyöhykkeelle,
   suuntaa juoksu eteenpäin vastustajan maalia kohti.
-- **1P, 2P:** 1P prässää kaarella ja peittää syöttölinjan, 2P peittää
-  lähimmän vapaan pelaajan ja ohjaa peliä sivurajaa kohti.
 
 ## Onnistumisen mittari
 Joukkue kerää avauspisteitä useammin kuin harjoituksen alussa, ja

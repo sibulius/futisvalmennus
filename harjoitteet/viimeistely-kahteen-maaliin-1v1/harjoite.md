@@ -21,8 +21,7 @@ valineet: [pallot, kartiot, 2 isoa maalia]
 
 ## Tavoite
 Hyökkääjä oppii hyökkäämään rohkeasti puolustajaa vastaan, ohittamaan hänet ja
-viimeistelemään nopeasti maalivahdin ohi. Hyökkäyksen jälkeen pelaaja siirtyy
-heti puolustamaan, ehtii seuraavan hyökkääjän ja maalin väliin ja estää laukauksen.
+viimeistelemään nopeasti maalivahdin ohi.
 
 ## Järjestelyt
 - Neliö 15 × 15 m, kulmissa kartiot.
@@ -53,12 +52,7 @@ Valitaan 1–2 kerrallaan.
 - **1H:** harhautus ja suunnanmuutos, kun puolustaja on noin kahden metrin päässä.
 - **1H:** ohituksen jälkeen kiihdytys ja laukaus heti, kun laukaisupaikka aukeaa.
 - **1H:** laukaus maalin kulmaan, ja maalivahdin torjunnan jälkeen valmiina paluupalloon.
-- **1H → 1P:** laukauksen jälkeen heti puolustamaan, ei jäädä katsomaan.
-- **1P:** juoksu hyökkääjän ja maalin väliselle linjalle, ei suoraan palloon.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** ohjaa hyökkääjä kohti pallon puoleista sivurajaa, pois maalin edestä, ja blokkaa laukaus.
 
 ## Onnistumisen mittari
-Hyökkääjät pääsevät ohittamaan puolustajan ja laukaisemaan yhä useammin.
-Puolustajat ehtivät hyökkääjän ja maalin väliin ja ohjaavat hyökkääjiä sivuun,
-ja tilanteet vaihtuvat nopeasti ilman taukoja.
+Hyökkääjät pääsevät ohittamaan puolustajan ja laukaisemaan yhä useammin, ja
+tilanteet vaihtuvat nopeasti ilman taukoja.

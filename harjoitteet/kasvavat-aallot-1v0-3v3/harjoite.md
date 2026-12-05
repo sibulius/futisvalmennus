@@ -68,9 +68,6 @@ Valitaan 1–2 kerrallaan.
 - **2H ja 3H:** seuraa laukausta maalille toisen pallon varalta.
 - **Roolin vaihtuessa:** kun pallo menee toiselle jonolle, käänny heti
   puolustamaan ja ota lähin vastustaja tai syöttölinja.
-- **1P:** lähde pallolliselle vastaan ja hidasta häntä; ohjaa sivulle pois
-  maalin edestä.
-- **2P ja 3P:** suojaa 1P:tä ja peitä maalin edustan tila.
 - **Maalivahti:** ohjaa puolustajia ja asetu laukaisukulman mukaan.
 
 ## Onnistumisen mittari

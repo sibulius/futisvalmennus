@@ -22,8 +22,7 @@ valineet: [pallot, kartiot, liivit, iso maali, pikkumaalit]
 Puolustaja oppii lähtemään nopeasti painostamaan, jarruttamaan ennen
 kaksinkamppailua ja asettumaan niin, että yksi kolmesta maalista jää varjoon,
 sekä ohjaamaan hyökkääjän sitä kohti. Riiston jälkeen puolustaja hyökkää
-nopeasti isoon maaliin. Hyökkääjä oppii valitsemaan maalin, jonka puolustaja
-jättää auki, ja painostamaan heti takaisin, jos pallo menetetään.
+nopeasti isoon maaliin.
 
 ## Järjestelyt
 - Alue 18 × 15 m (päädystä päätyyn 18 m, leveys 15 m).
@@ -63,8 +62,6 @@ Valitaan 1–2 kerrallaan.
   kosketuksen.
 - **1P riiston jälkeen:** ensimmäinen kosketus pois painostajasta ja nopea
   hyökkäys isoon maaliin.
-- **1H:** katse ylös ja maalin valinta puolustajan sijainnin mukaan.
-- **1H pallon menetettyään:** heti painostamaan pallon ja ison maalin väliin.
 
 ## Onnistumisen mittari
 Puolustajat pysäyttävät hyökkääjän vauhdin ennen maaleja ja pakottavat hänet

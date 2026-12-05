@@ -22,7 +22,6 @@ valineet: [pallot, kartiot, liivit, pikkumaalit]
 ## Tavoite
 Vastaanottaja oppii katsomaan ennen vastaanottoa, mistä paine tulee, ja
 valitsemaan ensimmäisellä kosketuksella hyökkäyssuunnan pois paineesta.
-Puolustajat harjoittelevat painostamista ja nopeaa vastahyökkäystä riiston jälkeen.
 
 ## Järjestelyt
 - Kenttä 20 × 16 m, kaksi pikkumaalia (2 m) kummassakin päädyssä.
@@ -48,8 +47,6 @@ Puolustajat harjoittelevat painostamista ja nopeaa vastahyökkäystä riiston j�
   avaa vartalo ja ota ensimmäinen kosketus pois paineesta – suunta valitaan ennen palloa.
 - **2H:** liiku syötön jälkeen ulos varjosta ja tarjoa syöttösuunta
   valitun hyökkäyssuunnan puolelle.
-- **1P:** painosta vastaanottajaa nopeasti ja ohjaa hänet kohti toista puolustajaa.
-- **2P:** peitä 1P:n selusta ja 2H:n syöttölinja.
 - **Riiston jälkeen:** puolustajat pelaavat heti eteenpäin vastakkaisen päädyn maaleja kohti.
 
 ## Onnistumisen mittari

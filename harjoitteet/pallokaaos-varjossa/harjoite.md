@@ -19,10 +19,8 @@ valineet: [pallot, kartiot, liivit]
 ![Pallokaaos varjossa](kaavio.svg)
 
 ## Tavoite
-Lämmittely, jossa jokainen käsittelee palloa koko ajan. Hyökkääjät
-vapautuvat liikkuvista varjoista ja ottavat ensimmäisen kosketuksen
-avoimella vartalolla. Puolustajat opettelevat sulkemaan syöttölinjoja
-asemoitumalla, ilman riistoa.
+Lämmittely, jossa jokainen käsittelee palloa koko ajan. Hyökkääjät vapautuvat
+liikkuvista varjoista ja ottavat ensimmäisen kosketuksen avoimella vartalolla.
 
 ## Järjestelyt
 - Ruutu 20 × 20 m, kulmakartiot.
@@ -44,7 +42,6 @@ asemoitumalla, ilman riistoa.
 - **1H:** katso ennen syöttöä, onko linja vapaa – odota tai kuljeta, kunnes on.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä, avaa vartalo ja ota
   ensimmäinen kosketus menosuuntaan, molemmilla jaloilla.
-- **1P, 2P:** katse ylös kuljettaessa; asetu pallollisen ja vastaanottajan väliin.
 - **Taso 2:** vastaanottaja tarkistaa ennen vastaanottoa, kuka on vapaana seuraavaksi.
 
 ## Onnistumisen mittari

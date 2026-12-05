@@ -6,7 +6,7 @@ alavaihe: viimeistely
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-painopiste: Pallollinen sitoo puolustajan kuljettamalla, syvyystuki vapautuu varjosta, ja kaksikko ratkaisee syötön tai oman laukauksen maalivahtia vastaan; puolustajalla syöttölinjan peittäminen ja hidastaminen
+painopiste: Pallollinen sitoo puolustajan kuljettamalla, syvyystuki vapautuu varjosta, ja kaksikko ratkaisee syötön tai oman laukauksen maalivahtia vastaan
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 7
@@ -21,8 +21,7 @@ valineet: [pallot, kartiot, liivit, iso maali]
 Pallollinen hyökkääjä oppii sitomaan puolustajan kuljettamalla häntä kohti ja
 ratkaisemaan, syöttääkö vai laukaiseeko itse. Pallottomana syvyystukena oleva
 hyökkääjä oppii liikkumaan pois puolustajan varjosta niin, että syöttölinja
-aukeaa, ja viimeistelemään nopeasti. Puolustaja oppii peittämään syöttölinjan,
-hidastamaan pallollista ja tekemään yhteistyötä maalivahdin kanssa.
+aukeaa, ja viimeistelemään nopeasti.
 
 ## Järjestelyt
 - Alue 14 × 9 m (pituus maaliin 14 m, leveys 9 m).
@@ -69,11 +68,6 @@ Valitaan 1–2 kerrallaan.
 - **2H:** liiku pois puolustajan varjosta syvyyteen tai leveyteen, jotta
   syöttölinja aukeaa.
 - **2H:** laukaus kummalla tahansa jalalla, mieluiten ensimmäisellä kosketuksella.
-- **1P:** asetu niin, että syöttölinja on varjossa ja pallollinen joutuu
-  ratkaisemaan itse.
-- **1P:** hidasta pallollista ennen kuin hän pääsee laukaisupaikalle, mutta älä
-  sitoudu liian aikaisin.
-- **1P ja maalivahti:** maalivahti ottaa laukaisijan, puolustaja syöttölinjan.
 
 ## Onnistumisen mittari
 Vastaanotot lähtevät eteenpäin ilman pysähtymistä, pallolliset tulevat vyöhykerajan yli puolustajaa kohti eivätkä syötä liian

@@ -7,7 +7,7 @@ kaistat: []
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]
-painopiste: Nopea eteneminen kohti maalia ja laukaus, kun puolustaja painostaa sivulta; puolustajalla kiri, kulma pallolliseen ja laukauksen estäminen
+painopiste: Nopea eteneminen kohti maalia ja laukaus, kun puolustaja painostaa sivulta
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 8
@@ -20,9 +20,7 @@ valineet: [pallot, kartiot, iso maali]
 
 ## Tavoite
 Hyökkääjä oppii ottamaan syötön haltuun suuntaan, etenemään nopeasti kohti
-maalia ja viimeistelemään ennen kuin puolustaja ehtii väliin. Puolustaja oppii
-kirimään pallollisen tasalle, tulemaan oikeassa kulmassa ja estämään laukauksen
-tai ohjaamaan hyökkääjän pois maalin edestä.
+maalia ja viimeistelemään ennen kuin puolustaja ehtii väliin.
 
 ## Järjestelyt
 - Alue 20 × 15 m (pituus maaliin 20 m, leveys 15 m).
@@ -56,14 +54,7 @@ Valitaan 1–2 kerrallaan.
 - **1H:** laukaise heti, kun laukaisupaikka aukeaa, ennen kuin puolustaja ehtii väliin.
 - **1H:** jos puolustaja ehtii eteen, vartalo pallon ja puolustajan väliin ja suunnanmuutos.
 - **1H:** pallon menetyksen jälkeen heti puolustamaan, ettei puolustaja pääse kuljettamaan kartioiden välistä.
-- **1P:** lähtö heti syötön jälkeen ja tiukka kierto kartion ympäri.
-- **1P:** kiri kohti hyökkääjän ja maalin välistä linjaa, ei suoraan palloon.
-- **1P:** jarrutus ja matala asento ennen kaksinkamppailua.
-- **1P:** ohjaa hyökkääjä kohti pallon puoleista sivurajaa, pois maalin edestä, ja blokkaa laukaus.
-- **1P:** pallon voiton jälkeen nopea kuljetus kartioiden välistä.
 
 ## Onnistumisen mittari
 Hyökkääjät pääsevät laukaisemaan yhä useammin ennen kuin puolustaja ehtii
-väliin. Puolustajat ehtivät hyökkääjän ja maalin väliin, estävät laukauksia ja
-ohjaavat hyökkääjiä sivulle, ja pallon voitot johtavat kuljetukseen kartioiden
-välistä.
+väliin.

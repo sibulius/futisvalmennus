@@ -7,7 +7,7 @@ myos_alavaiheet: [vastaprassi, vastahyokkays]
 pelin_keskus:
   tilanne: 2v1
   roolit: [1H, 2H]
-painopiste: 2v1-ylivoiman hyödyntäminen ennen kuin puolustaja ehtii asettua ja läpimurto pikkumaaliin; pallonmenetyksen jälkeen välitön vastaprässi; puolustajalla spurtti painostamaan, syöttölinjan peittäminen ja siirtymä isoon maaliin
+painopiste: 2v1-ylivoiman hyödyntäminen ennen kuin puolustaja ehtii asettua ja läpimurto pikkumaaliin; pallonmenetyksen jälkeen välitön vastaprässi
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 8
@@ -22,9 +22,7 @@ valineet: [pallot, kartiot, liivit, iso maali, pikkumaalit]
 Hyökkääjäpari oppii käyttämään 2v1-ylivoiman nopeasti, ennen kuin puolustaja
 ehtii asettua: pallollinen kuljettaa puolustajaa kohti ja syöttää, kun tämä
 sitoutuu, ja pallottomana oleva pysyy leveällä tai syvällä. Pallon
-menetettyään pari painostaa heti takaisin. Puolustaja oppii spurttaamaan
-painostamaan, peittämään syöttölinjan ja hyökkäämään nopeasti isoon maaliin
-pallon voitettuaan.
+menetettyään pari painostaa heti takaisin.
 
 ## Järjestelyt
 - Alue 18 × 15 m (päädystä päätyyn 18 m, leveys 15 m).
@@ -63,11 +61,6 @@ Valitaan 1–2 kerrallaan.
 - **2H:** pysy leveällä tai syvällä, jotta puolustaja ei voi peittää molempia.
 - **1H ja 2H pallonmenetyksen jälkeen:** heti painostamaan ja pallo takaisin
   viidessä sekunnissa, ettei puolustaja pääse isolle maalille.
-- **1P:** spurtti painostamaan ja hidastaminen ennen hyökkääjiä, jotta he
-  joutuvat tekemään päätöksen.
-- **1P:** asetu hyökkääjien väliin niin, että syöttölinja on varjossa.
-- **1P:** ohjaa pallollinen sivulle ja pois maalien edestä.
-- **1P pallon voiton jälkeen:** nopea hyökkäys isoon maaliin.
 
 ## Onnistumisen mittari
 Parit tekevät ratkaisunsa ennen kuin puolustaja on ehtinyt asettua, ja maalit

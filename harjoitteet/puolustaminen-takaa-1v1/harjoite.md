@@ -21,8 +21,7 @@ valineet: [pallot, kartiot, liivit, pikkumaalit]
 ## Tavoite
 Puolustaja oppii juoksemaan takaa kiinni pallollisen hyökkääjän, käyttämään
 vartaloa ja käsiä sääntöjen sallimalla tavalla ja pääsemään pallon ja
-hyökkääjän väliin. Hyökkääjä oppii kuljettamaan kovassa vauhdissa niin, että
-pallo pysyy hallinnassa, ja suojaamaan palloa takaa tulevalta puolustajalta.
+hyökkääjän väliin.
 
 ## Järjestelyt
 - Alue 15 × 8 m (lähtörajalta päätyrajalle 15 m, leveys 8 m). Päätyrajan
@@ -62,9 +61,6 @@ Valitaan 1–2 kerrallaan.
   tavalla.
 - **1P:** pyri pallon ja hyökkääjän väliin ja sulje hyökkääjän pallonpuoleinen
   jalka.
-- **1H:** kuljeta kovassa vauhdissa, mutta pidä pallo niin lähellä, ettei
-  puolustaja pääse väliin.
-- **1H:** suojaa palloa vartalolla, kun puolustaja tulee rinnalle.
 
 ## Onnistumisen mittari
 Puolustajat pääsevät yhä useammin hyökkääjän rinnalle ja pallon ja hyökkääjän
