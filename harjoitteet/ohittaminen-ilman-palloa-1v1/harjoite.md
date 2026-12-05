@@ -56,14 +56,8 @@ reagoimaan nopeasti, kun tilanne kääntyy.
 
 ## Valmennuspisteet
 Valitaan 1–2 kerrallaan.
-- **1H:** vartaloharhautus: olkapäät ja ensimmäinen askel yhteen suuntaan, lähtö toiseen.
-- **1H:** suunnanmuutos: houkuttele puolustaja yhdelle puolelle ja ohita toiselta.
-- **1H:** tempon muutos: hidasta ennen harhautusta ja kiihdytä räjähtävästi heti sen jälkeen.
-- **1H:** hyökkää puolustajaa kohti, jotta hänen on pakko pysähtyä ja valita suunta.
-- **1H:** valitse portti vasta, kun puolustaja on sitoutunut toiselle puolelle.
-- **1P:** nopea lähtö vastaan, jotta hyökkääjällä on vähemmän tilaa.
-- **1P:** jarrutus ja matala asento ennen kohtaamista, painopiste päkiöillä.
-- **1P:** katse hyökkääjän lantioon, ei olkapäihin, joilla hän harhauttaa.
-- **1P:** ohjaa hyökkääjä sivurajaa kohti.
-- **Roolin vaihtuessa:** koskettanut kääntyy heti kohti vastakkaista päätyä
-  ja kiihdyttää; kosketettu siirtyy heti puolustamaan.
+- **Hyökkääjä:** vartaloharhautus: olkapäät ja ensimmäinen askel yhteen suuntaan, lähtö toiseen.
+- **Hyökkääjä:** suunnanmuutos: houkuttele puolustaja yhdelle puolelle ja ohita toiselta.
+- **Hyökkääjä:** tempon muutos: hidasta ennen harhautusta ja kiihdytä räjähtävästi heti sen jälkeen.
+- **Hyökkääjä:** hyökkää puolustajaa kohti, jotta hänen on pakko pysähtyä ja valita suunta.
+- **Hyökkääjä:** valitse portti vasta, kun puolustaja on sitoutunut toiselle puolelle.

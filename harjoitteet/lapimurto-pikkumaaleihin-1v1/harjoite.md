@@ -53,5 +53,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** pidemmät kosketukset vapaassa tilassa, lyhyemmät puolustajan lähellä.
 - **1H:** katse ylös – hyökkää siihen pikkumaaliin, jonka puolustaja jättää auki.
 - **1H:** harhautus ja kiihdytys heti sen jälkeen.
-- **Pallon vaihtaessa omistajaa:** riistäjä hyökkää heti isoon maaliin;
-  pallon menettänyt siirtyy heti puolustamaan.

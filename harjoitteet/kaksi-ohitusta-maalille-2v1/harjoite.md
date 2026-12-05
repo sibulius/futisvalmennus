@@ -60,4 +60,3 @@ Valitaan 1–2 kerrallaan.
   kerta puolustajan sijainnin mukaan.
 - **2H:** liiku leveyteen tai syvyyteen pois puolustajan varjosta.
 - **1H ja 2H:** laukaus heti, kun viimeinen puolustaja on ohitettu.
-- **Maalivahti:** ohjaa viimeistä puolustajaa ja ottaa laukaisijan.

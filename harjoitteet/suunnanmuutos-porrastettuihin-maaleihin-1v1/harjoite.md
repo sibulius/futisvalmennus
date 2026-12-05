@@ -68,5 +68,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** vartaloharhautus – näytä yhteen maaliin ja lähde toiseen.
 - **1H:** kiihdytys heti harhautuksen jälkeen puolustajan ohi.
 - **1H:** pallo lähellä jalkoja, jotta suuntaa voi vaihtaa nopeasti.
-- **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti oman joukkueen
-  maaleja; pallon menettänyt siirtyy heti puolustamaan.

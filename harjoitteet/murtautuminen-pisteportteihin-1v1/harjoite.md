@@ -59,5 +59,3 @@ Valitaan 1–2 kerrallaan.
 - **1H:** vartaloharhautus tai kuljetusharhautus ja räjähtävä kiihdytys sen jälkeen.
 - **1H:** houkuttele puolustaja toisen portin eteen ja hyökkää toiseen.
 - **1H:** pallo lähellä jalkaa kaksinkamppailussa, pidempi kosketus vasta ohituksen jälkeen.
-- **Pallon vaihtaessa omistajaa:** riistäjä kääntyy heti kohti vastakkaista
-  päätyä; pallon menettänyt siirtyy heti puolustamaan.

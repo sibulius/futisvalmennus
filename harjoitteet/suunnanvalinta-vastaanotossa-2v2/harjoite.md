@@ -46,4 +46,3 @@ valitsemaan ensimmäisellä kosketuksella hyökkäyssuunnan pois paineesta.
   avaa vartalo ja ota ensimmäinen kosketus pois paineesta – suunta valitaan ennen palloa.
 - **2H:** liiku syötön jälkeen ulos varjosta ja tarjoa syöttösuunta
   valitun hyökkäyssuunnan puolelle.
-- **Riiston jälkeen:** puolustajat pelaavat heti eteenpäin vastakkaisen päädyn maaleja kohti.

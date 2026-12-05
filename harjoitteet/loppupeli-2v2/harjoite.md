@@ -38,7 +38,7 @@ eteenpäin pois paineesta.
    vaihtopelaaja tulee peliin, joten jokainen on vuorollaan vaihdossa ja maalissa.
 
 ## Valmennuspisteet
+Valitaan 1–2 kerrallaan.
 - **1H:** katso ennen syöttöä, kuka on vapautunut varjosta, ja syötä etummaiselle jalalle.
 - **2H:** liiku ulos puolustajan varjosta ennen syöttöä ja ota ensimmäinen
   kosketus eteenpäin pois paineesta.
-- Valmentaja pysäyttää pelin harvoin ja kehuu ääneen onnistuneita teeman mukaisia ratkaisuja.
