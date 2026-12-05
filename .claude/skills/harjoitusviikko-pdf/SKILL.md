@@ -56,7 +56,7 @@ Lataa `harjoituspaiva-pdf`-skill, jos se on käytettävissä, ja noudata sen koh
 - **Aikajako:** 60 min = 10 + 10 + 3 × 12 + 2 × 2 · 75 min = 12 + 12 + 3 × 15 + 2 × 3 · 90 min = 15 + 15 + 3 × 18 + 2 × 3. Muilla kestoilla lämmittely ja orientaatio n. 1/6 kumpikin, rastit loput. Rastit päättyvät vuoron loppuun.
 - Kerro alueen muutokset alue-rivillä (esim. "Sali: 13 × 10 m (pankissa 18 × 15 m)").
 - Ei valmentajien nimiä tai tehtäviä (vain määrä), ei pelaajalistoja.
-- Harjoitesivulle aina: Kulku, Avainasiat (1–3, lihavoitu alku), Näkökulmat (Tekninen, Taktinen, Fyysinen, Psyykkinen + Puhesääntö), Kysymykset (3), Mittari, Helpotus ja vaikeutus, pankin tunniste.
+- Harjoitesivulle aina: Kulku, Avainasiat (1–3, lihavoitu alku), Näkökulmat (Tekninen, Taktinen, Fyysinen, Psyykkinen + Puhesääntö), Kysymykset (3), Helpotus ja vaikeutus, pankin tunniste.
 - Terminologia: 1. puolustaja / 1P, "Pallo takaisin", "sisempi laitakaista".
 
 ## 5. Viikon yhteenveto (sivu 1)
@@ -104,7 +104,7 @@ Lataa `harjoituspaiva-pdf`-skill, jos se on käytettävissä, ja noudata sen koh
          "valineet": "...", "alue": "...",
          "kulku": ["..."], "avainasiat": ["<b>...</b> ..."],
          "nakokulmat": [["Tekninen", "..."], ["Taktinen", "..."], ["Fyysinen", "..."], ["Psyykkinen", "..."], ["Puhesääntö", "..."]],
-         "kysymykset": ["...", "...", "..."], "mittari": "...", "helpotus": "...", "vaikeutus": "..."}
+         "kysymykset": ["...", "...", "..."], "helpotus": "...", "vaikeutus": "..."}
       ]
     }
   ]
@@ -221,7 +221,6 @@ def harjoitesivu(o):
  <h2>Avainasiat pelaajille</h2><ol>{li(o['avainasiat'])}</ol>
  <h2>Näkökulmat</h2><table class="nak">{nak}</table>
  <h2>Kysymykset</h2><ul>{li(o['kysymykset'])}</ul>
- <h2>Mittari</h2><div>{o['mittari']}</div>
  <h2>Helpotus ja vaikeutus</h2><div><b>Helpotus:</b> {o['helpotus']}<br><b>Vaikeutus:</b> {o['vaikeutus']}</div>
  <div class="lahde">Harjoitepankki: {o['tunniste']}</div>
 </div></div></div>"""
