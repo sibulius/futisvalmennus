@@ -37,7 +37,6 @@ def lue_frontmatter(polku: Path):
 # --- Sanasto ---------------------------------------------------------------
 def tarkista_sanasto(s: dict) -> None:
     p = "sanasto.yml"
-    alueet = set(s["alueet"])
     kaikki_alavaiheet = {}
     ryhmat = set(s.get("vaiheryhmat") or {"pelin_vaiheet": None})
     for vk, v in s["vaiheet"].items():
@@ -47,8 +46,6 @@ def tarkista_sanasto(s: dict) -> None:
             if ak in kaikki_alavaiheet:
                 virhe(p, f"alavaihe '{ak}' esiintyy useassa vaiheessa")
             kaikki_alavaiheet[ak] = a or {}
-            if a and "alue" in a and a["alue"] not in alueet:
-                virhe(p, f"{vk}.{ak}: tuntematon alue '{a['alue']}'")
     for ak, a in kaikki_alavaiheet.items():
         vp = a.get("vastinpari")
         if vp is None:

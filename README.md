@@ -1,7 +1,7 @@
 # Futisvalmennus – harjoitepankki
 
 Avoin jalkapallon harjoitepankki valmentajille. Harjoitteet luokitellaan pelin
-vaiheiden, alavaiheiden, pelin keskuksen roolien, kenttäalueiden ja kaistojen
+vaiheiden, alavaiheiden, pelin keskuksen roolien ja kaistojen
 mukaan, jotta niitä voi hakea ja yhdistellä harjoituspäiviksi.
 
 ## Luokittelu lyhyesti
@@ -15,7 +15,6 @@ mukaan, jotta niitä voi hakea ja yhdistellä harjoituspäiviksi.
 | Vakiotilanne | kulmapotku, vapaapotku, rajaheitto, maalipotku, aloitus, rangaistuspotku |
 
 - **Pelin keskus:** 1H, 2H, 3H (hyökätessä) ja 1P, 2P, 3P (puolustaessa)
-- **Kenttäalueet:** oma kolmannes, keskikolmannes, hyökkäyskolmannes, rangaistusalue
 - **Kaistat:** VLK, VSLK, KK, OSLK, OLK
 
 Täydet määritelmät ja säännöt: [`sanasto.yml`](sanasto.yml).
