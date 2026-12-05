@@ -3,6 +3,7 @@ tunniste: kaannokset-sukkulakuljetuksessa
 nimi: Käännökset sukkulakuljetuksessa
 vaihe: tekniikka
 alavaihe: kaantyminen
+peliteot: [kaantyminen, kuljettaminen]
 painopiste: Nopea 180 asteen käännös pallon kanssa, pallo lähellä jarrutuksessa ja räjähtävä kiihdytys käännöksen jälkeen
 ika: [U10, U11, U12, U13]
 kesto_min: 15

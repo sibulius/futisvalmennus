@@ -3,6 +3,7 @@ tunniste: laukaise-ja-torju
 nimi: Laukaise ja torju
 vaihe: tekniikka
 alavaihe: laukominen
+peliteot: [laukominen]
 painopiste: Tarkka laukaus omalta puoliskolta maalivahdin ohi ja nopea siirtyminen omaan maaliin torjumaan vastajoukkueen seuraava laukaus; joukkueiden välinen kilpailu ensimmäisenä kymmeneen maaliin
 ika: [U10, U11, U12, U13]
 kesto_min: 15

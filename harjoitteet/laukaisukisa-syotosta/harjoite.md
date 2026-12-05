@@ -3,6 +3,7 @@ tunniste: laukaisukisa-syotosta
 nimi: Laukaisukisa syötöstä
 vaihe: tekniikka
 alavaihe: laukominen
+peliteot: [laukominen, syottaminen, juoksun_ajoittaminen]
 painopiste: Ajoitettu kiertävä liike maalintekoalueelle ja suoralaukaus yhdellä kosketuksella syötöstä maaliin; joukkueiden välinen kilpailu, jossa laukoja menee seuraavaksi maalivahdiksi
 ika: [U10, U11, U12, U13]
 kesto_min: 15

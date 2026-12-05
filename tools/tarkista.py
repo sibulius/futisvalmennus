@@ -76,6 +76,7 @@ def rakenna_skeema(s: dict) -> dict:
     vakio = s["vaiheet"].get("vakiotilanne", {})
     pr["vaihe"]["enum"] = list(s["vaiheet"])
     pr["alavaihe"]["enum"] = [a for v in s["vaiheet"].values() for a in v["alavaiheet"]]
+    pr["peliteot"]["items"]["enum"] = [t for r in (s.get("peliteot") or {}).values() for t in r["teot"]]
     pr["kaistat"]["items"]["enum"] = list(s.get("kaistat", {}))
     pk = pr["pelin_keskus"]["properties"]
     pk["tilanne"]["enum"] = s["pelin_keskus"]["tilanteet"]
