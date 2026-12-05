@@ -176,6 +176,65 @@ vaiheet:
       loppujuoksut:     { nimi: Loppujuoksut }
       loppuverryttely:  { nimi: Loppuverryttely }
 
+# --- Peliteot --------------------------------------------------------------
+# Yksittäisen pelaajan kentällä suorittamat teot. Peliteot eivät ole sidottuja
+# pelin vaiheeseen: sama teko voi esiintyä missä tahansa vaiheessa.
+peliteot:
+
+  pallollisena_hyokatessa:
+    nimi: Pallollisena hyökätessä
+    teot:
+      vastaanotto:      { nimi: Vastaanotto,      kuvaus: Pallon haltuunotto maasta tai ilmasta, myös suunnattu ensikosketus }
+      syottaminen:      { nimi: Syöttäminen,      kuvaus: Lyhyet ja pitkät syötöt, seinät, syvyyssyötöt }
+      keskittaminen:    { nimi: Keskittäminen,    kuvaus: Pallon toimittaminen laidalta rangaistusalueelle }
+      kuljettaminen:    { nimi: Kuljettaminen,    kuvaus: Pallon kanssa eteneminen ja tilaan kuljettaminen }
+      harhauttaminen:   { nimi: Harhauttaminen,   kuvaus: Vartalo- ja pallon käsittelyharhautukset vastustajan liikuttamiseksi }
+      ohittaminen:      { nimi: Ohittaminen,      kuvaus: Vastustajan ohittaminen rytmillä, suunnanmuutoksella tai harhautuksella }
+      kaantyminen:      { nimi: Kääntyminen,      kuvaus: Pelisuunnan kääntäminen pallon kanssa }
+      suojaaminen:      { nimi: Suojaaminen,      kuvaus: Pallon pitäminen vartalolla vastustajalta }
+      laukominen:       { nimi: Laukominen,       kuvaus: Laukaukset jalalla, myös suoralaukaukset }
+      puskeminen:       { nimi: Puskeminen,       kuvaus: Pallon pelaaminen päällä }
+      heittaminen:      { nimi: Heittäminen,      kuvaus: Rajaheitto kentälle }
+
+  pallottomana_hyokatessa:
+    nimi: Pallottomana hyökätessä
+    teot:
+      havainnointi:              { nimi: Havainnointi,              kuvaus: Ympäristön tarkkailu ennen palloa (olan yli katsominen) }
+      tilan_tayttaminen:         { nimi: Tilan täyttäminen,         kuvaus: Liikkuminen vapaaseen tai tyhjennettyyn tilaan }
+      tilan_tyhjentaminen:       { nimi: Tilan tyhjentäminen,       kuvaus: Liikkuminen pois tilasta, jotta toinen pelaaja voi käyttää sen }
+      kaistan_vaihtaminen:       { nimi: Kaistan vaihtaminen,       kuvaus: Siirtyminen toiselle kaistalle pallon tai tilanteen mukaan }
+      syottolinjan_tarjoaminen:  { nimi: Syöttölinjan tarjoaminen,  kuvaus: Liikkuminen avoimeen syöttölinjaan pallollisen näkökenttään }
+      juoksun_ajoittaminen:      { nimi: Juoksun ajoittaminen,      kuvaus: Juoksun aloittaminen oikealla hetkellä syötön ja paitsion suhteen }
+      juoksun_suuntaaminen:      { nimi: Juoksun suuntaaminen,      kuvaus: Juoksun suunnan valinta niin, että syöttö ja jatko ovat mahdollisia }
+      tuki_alapuolelta:          { nimi: Tuki alapuolelta,          kuvaus: Hätätuki pallollisen pelaajan alapuolelta, turvallinen syöttövaihtoehto taaksepäin }
+      tuki_ylapuolelta:          { nimi: Tuki yläpuolelta,          kuvaus: Tuki pallollisen pelaajan yläpuolelta, tukipaikka hyökkäyssuuntaan }
+
+  puolustaessa:
+    nimi: Puolustaessa
+    teot:
+      prassaaminen:     { nimi: Prässääminen,     kuvaus: Pallollisen lähestyminen ja painostaminen (1P) }
+      hidastaminen:     { nimi: Hidastaminen,     kuvaus: Pallollisen etenemisen viivyttäminen ilman riistoyritystä }
+      ohjaaminen:       { nimi: Ohjaaminen,       kuvaus: Pallollisen ohjaaminen haluttuun suuntaan, yleensä laitaan }
+      riistaminen:      { nimi: Riistäminen,      kuvaus: Pallon voittaminen pallolliselta }
+      katkaiseminen:    { nimi: Katkaiseminen,    kuvaus: Syötön katkaiseminen syöttölinjasta }
+      peittaminen:      { nimi: Peittäminen,      kuvaus: Prässäävän pelaajan tukeminen ja syöttölinjojen peittäminen (2P) }
+      merkkaaminen:     { nimi: Merkkaaminen,     kuvaus: Vastustajan seuraaminen ja vartioiminen }
+      purkaminen:       { nimi: Purkaminen,       kuvaus: Pallon pelaaminen pois vaaralliselta alueelta }
+      blokkaaminen:     { nimi: Blokkaaminen,     kuvaus: Laukauksen tai keskityksen estäminen vartalolla }
+
+  maalivahtina:
+    nimi: Maalivahtina
+    teot:
+      puolustuksen_ohjaaminen:      { nimi: Ohjaaminen,                     kuvaus: Puolustuksen ohjaaminen ja käskyttäminen puhumalla }
+      pelaaminen_ulkona:            { nimi: Pelaaminen ulkona,              kuvaus: Pelaaminen maalialueen ulkopuolella, esim. selustaan tulevat pallot }
+      keskityspallojen_hakeminen:   { nimi: Keskityspallojen hakeminen,     kuvaus: Keskitysten kiinniotto tai nyrkkeily ilmasta }
+      torjuntaan_valmistautuminen:  { nimi: Torjuntaan valmistautuminen,    kuvaus: Sijoittuminen ja perusasento ennen laukausta }
+      lahitorjunta:                 { nimi: Lähitorjunta,                   kuvaus: Torjunnat läheltä tulevista laukauksista ja läpiajoista }
+      kaukotorjunta:                { nimi: Kaukotorjunta,                  kuvaus: Torjunnat kaukaa tulevista laukauksista }
+      avaaminen_jalalla:            { nimi: Avaaminen jalalla,              kuvaus: Pelin avaaminen syöttämällä tai potkaisemalla maassa olevaa palloa }
+      avaaminen_heittamalla:        { nimi: Avaaminen heittämällä,          kuvaus: Pelin avaaminen käsiheitolla }
+      avaaminen_kasista_potkaisten: { nimi: Avaaminen käsistä potkaisemalla, kuvaus: Pelin avaaminen pudottamalla pallo käsistä ja potkaisemalla }
+
 # --- Luokittelusäännöt (skillit ja CLAUDE.md) -----------------------------
 saannot:
   - Harjoitteella on yksi päävaihe ja yksi alavaihe, vaikka se sivuaisi muitakin.
