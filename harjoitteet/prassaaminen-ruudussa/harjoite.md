@@ -3,7 +3,7 @@ tunniste: prassaaminen-ruudussa
 nimi: Prässääminen ruudussa
 vaihe: tekniikka
 alavaihe: vastaanotto
-peliteot: [prassaaminen, ohjaaminen, vastaanotto, syottaminen]
+peliteot: [prassaaminen, ohjaaminen]
 painopiste: Prässäyksen tekniikka (nopea lähestyminen, jarrutus, sivuttainen asento ja ohjaus) sekä vastaanotto pois paineesta
 ika: []
 kesto_min: 12
