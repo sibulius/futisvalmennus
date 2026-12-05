@@ -160,8 +160,8 @@ def rakenna() -> int:
     harjoitteet = lue_harjoitteet(s)
     # Harjoitteen alavaihe ja vaihe listoina (suodatus ja ryhmittely käsittelevät listoja).
     for h in harjoitteet:
-        h["kaikki_alavaiheet"] = [h["alavaihe"]]
-        h["kaikki_vaiheet"] = list(dict.fromkeys(sn.alavaiheet[a][0] for a in h["kaikki_alavaiheet"]))
+        h["kaikki_alavaiheet"] = [h["alavaihe"]] if h.get("alavaihe") else []
+        h["kaikki_vaiheet"] = [h["vaihe"]]
         h["peliteot"] = h.get("peliteot") or sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
 
     if KOHDE.exists():
@@ -261,9 +261,20 @@ def rakenna() -> int:
                  lisalinkit=[l for l in osiot[-1]["linkit"] if not l[0].startswith("vaiheet/")]
                  if rk == "muut" else [], otsikko=sn.ryhmat[rk]["nimi"])
 
-    # Vaihesivut: alavaihenapit ja lista ryhmiteltynä alavaiheittain.
+    # Vaihesivut: alavaihenapit ja lista ryhmiteltynä alavaiheittain
+    # (vaiheessa ilman alavaihetta peliteoittain).
     for vk in kaytetyt_vaiheet(harjoitteet):
         omat = [h for h in harjoitteet if vk in h["kaikki_vaiheet"]]
+        rk = sn.ryhma(vk)
+        if sn.vaiheet[vk].get("ilman_alavaihetta"):
+            ryhmat = [(tk, tt["nimi"], [h for h in omat if tk in h["peliteot"]]) for tk, tt in sn.peliteot.items()]
+            ryhmat = [r for r in ryhmat if r[2]]
+            kirjoita(f"vaiheet/{vk}", listaus, harjoitteet=omat, ryhmat=ryhmat, ryhma_kentta="peliteot",
+                     napit=[{"kentta": "peliteko", "otsikko": "Peliteko",
+                             "rivit": [(None, [(a, n, len(l)) for a, n, l in ryhmat])]}],
+                     suodattimet=suodatinvalinnat(s, sn, omat), vaihe=vk, osio=sn.ryhmasivu(rk),
+                     ylataso=(sn.ryhmasivu(rk), sn.ryhmat[rk]["nimi"]), otsikko=sn.vaihe(vk))
+            continue
         ryhmat = [(a, at["nimi"], [h for h in omat if a in h["kaikki_alavaiheet"]])
                   for a, at in sn.vaiheet[vk]["alavaiheet"].items()]
         ryhmat = [r for r in ryhmat if r[2]]

@@ -78,16 +78,8 @@ vaiheet:
     ryhma: muut
     sallitut_roolit: []            # tekninen drilli ilman pelin keskusta
     ilman_pelin_keskusta: true
-    alavaiheet:
-      vastaanotto:   { nimi: Vastaanotto }
-      syottaminen:   { nimi: Syöttäminen }
-      kuljettaminen: { nimi: Kuljettaminen }
-      kaantyminen:   { nimi: Kääntyminen }
-      ohittaminen:   { nimi: Ohittaminen }
-      laukominen:    { nimi: Laukominen }
-      puskeminen:    { nimi: Puskeminen }
-      havainnointi:  { nimi: Havainnointi }
-      pallon_suojaaminen: { nimi: Pallon suojaaminen, peliteko: suojaaminen }
+    ilman_alavaihetta: true        # harjoite luokitellaan peliteoilla (kenttä peliteot)
+    alavaiheet: {}
 
   hyokkaaminen:
     nimi: Hyökkääminen
@@ -235,8 +227,8 @@ peliteot:
 saannot:
   - Harjoitteella on yksi päävaihe ja yksi alavaihe, vaikka se sivuaisi muitakin.
   - "Rakentaminen = keskikolmanneksen vaihe, ei omalta alueelta avaamista (se on avaaminen)."
-  - Tekniikka = tekninen drilli, jossa ei ole pelin vaihetta eikä pelin keskusta; alavaihe on harjoiteltava taito. Pelin keskusta ei merkitä.
-  - Alkulämmittely, fysiikka ja loppufysiikka luokitellaan kuten tekniikka – alavaihe on harjoitteen pääasiallinen sisältö, eikä pelin keskusta merkitä. Loppufysiikka on harjoituksen lopuksi tehtävä fyysinen osio; muut fyysiset harjoitteet ovat fysiikkaa.
+  - Tekniikka = tekninen drilli, jossa ei ole pelin vaihetta eikä pelin keskusta. Alavaihetta ja pelin keskusta ei merkitä; harjoitellut taidot merkitään peliteot-kenttään, pääpeliteko ensin.
+  - Alkulämmittely, fysiikka ja loppufysiikka luokitellaan ilman pelin keskusta – alavaihe on harjoitteen pääasiallinen sisältö. Loppufysiikka on harjoituksen lopuksi tehtävä fyysinen osio; muut fyysiset harjoitteet ovat fysiikkaa.
   - Pallollinen lämmittely, jonka pääsisältö on yksi tekninen taito, luokitellaan tekniikaksi; alkulämmittely-vaihe on harjoitteille, jotka on tehty nimenomaan lämmittelyksi.
   - Vakiotilanteen kuviota opettava harjoite on vakiotilanne; vakiotilanteen jälkeistä peliä opettava luokitellaan alavaiheen mukaan.
   - Roolien on kuuluttava vaiheen sallittuihin rooleihin; siirtymissä sekä H- että P-roolit ovat sallittuja. Harjoitteeseen merkitään vain harjoittelevan puolen roolit (hyökkäämisessä 1H–3H, puolustamisessa 1P–3P); vastustajan rooleja ei merkitä. Siirtymässä tilanne on jo muuttunut, joten roolit ovat joko hyökkäyksen (pallollinen 1H) tai puolustuksen (1P).

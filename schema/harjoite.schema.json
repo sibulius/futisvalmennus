@@ -4,7 +4,7 @@
   "title": "Harjoitteen frontmatter",
   "description": "Rakenne. Sallitut arvot (vaiheet, alavaiheet, kaistat, roolit, tilanteet, puolet, tehtävät) lisätään sanasto.yml:stä tarkistusskriptissä.",
   "type": "object",
-  "required": ["tunniste", "nimi", "vaihe", "alavaihe", "painopiste", "kesto_min", "pelaajat"],
+  "required": ["tunniste", "nimi", "vaihe", "painopiste", "kesto_min", "pelaajat"],
   "additionalProperties": false,
   "properties": {
     "tunniste": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },

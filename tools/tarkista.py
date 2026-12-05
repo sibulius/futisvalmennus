@@ -99,7 +99,12 @@ def tarkista_harjoite(polku: Path, fm: dict, s: dict, validoija) -> None:
     vaihe = s["vaiheet"].get(fm.get("vaihe"))
     if not vaihe:
         return
-    if fm.get("alavaihe") not in vaihe["alavaiheet"]:
+    if vaihe.get("ilman_alavaihetta"):
+        if "alavaihe" in fm:
+            virhe(p, f"vaiheessa '{fm['vaihe']}' ei merkitä alavaihetta")
+        if not fm.get("peliteot"):
+            virhe(p, f"'peliteot' on pakollinen vaiheessa '{fm['vaihe']}'")
+    elif fm.get("alavaihe") not in vaihe["alavaiheet"]:
         virhe(p, f"alavaihe '{fm.get('alavaihe')}' ei kuulu vaiheeseen '{fm.get('vaihe')}'")
 
     on_vakio = fm.get("vaihe") == "vakiotilanne"

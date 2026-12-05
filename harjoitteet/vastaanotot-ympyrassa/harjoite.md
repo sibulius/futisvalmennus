@@ -2,7 +2,6 @@
 tunniste: vastaanotot-ympyrassa
 nimi: Vastaanotot ympyrässä
 vaihe: tekniikka
-alavaihe: vastaanotto
 peliteot: [vastaanotto, syottaminen]
 painopiste: Vinottainen liike syöttäjää kohti, avoin vartalo ja ensimmäinen kosketus eri pinnoilla kohti seuraavaa syöttäjää
 ika: [U12, U13]

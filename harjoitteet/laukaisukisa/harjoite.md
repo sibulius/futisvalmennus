@@ -2,7 +2,6 @@
 tunniste: laukaisukisa
 nimi: Laukaisukisa
 vaihe: tekniikka
-alavaihe: laukominen
 peliteot: [laukominen, kuljettaminen]
 painopiste: Vauhdikas kuljetus kohti maalia ja tarkka laukaus maalivahdin ohi kilpaillen siitä, kumpi tekee maalin ensin
 ika: [U10, U11, U12, U13]
