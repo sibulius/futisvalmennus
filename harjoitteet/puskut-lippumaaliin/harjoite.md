@@ -3,7 +3,6 @@ tunniste: puskut-lippumaaliin
 nimi: Puskut lippumaaliin
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
-myos_alavaiheet: [puskeminen]
 painopiste: Pallollinen lämmittely, jossa pelaajat puskevat heitetyn pallon lippumaaliin vuorotellen vastakkaisilta puolilta ja kiertävät puskijasta maalivahdiksi ja heittäjäksi
 ika: []
 kesto_min: 10

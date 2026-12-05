@@ -3,7 +3,6 @@ tunniste: alueen-puolustaminen-3v3
 nimi: Alueen puolustaminen 3v3
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
-myos_alavaiheet: [prassaaminen]
 kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 3v3

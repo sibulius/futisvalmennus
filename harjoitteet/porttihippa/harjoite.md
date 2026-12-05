@@ -3,7 +3,6 @@ tunniste: porttihippa
 nimi: Porttihippa
 vaihe: fysiikka
 alavaihe: nopeus
-myos_alavaiheet: [ketteryys]
 painopiste: Räjähtävä lähtö, kääntyminen täydestä vauhdista ja maksimaalinen nopeus lyhyellä matkalla hippaajana ja karkuun juoksijana
 ika: [U8, U9, U10, U11, U12, U13]
 kesto_min: 10

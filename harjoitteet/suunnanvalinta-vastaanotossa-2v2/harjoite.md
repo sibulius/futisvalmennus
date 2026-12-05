@@ -3,7 +3,6 @@ tunniste: suunnanvalinta-vastaanotossa-2v2
 nimi: Suunnanvalinta vastaanotossa 2v2
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [viimeistely]
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

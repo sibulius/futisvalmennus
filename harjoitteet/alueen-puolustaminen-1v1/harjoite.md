@@ -3,7 +3,6 @@ tunniste: alueen-puolustaminen-1v1
 nimi: Alueen puolustaminen 1v1
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
-myos_alavaiheet: [prassaaminen]
 kaistat: [vasen_laitakaista, keskikaista, oikea_laitakaista]
 pelin_keskus:
   tilanne: 1v1

@@ -3,7 +3,6 @@ tunniste: paatypeli-3v3-2
 nimi: Päätypeli 3v3+2
 vaihe: hyokkaaminen
 alavaihe: rakentaminen
-myos_alavaiheet: [keskialueen_puolustaminen]
 pelin_keskus:
   tilanne: 3v2
   roolit: [1H, 2H, 3H]

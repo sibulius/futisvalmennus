@@ -3,7 +3,6 @@ tunniste: havainnointi-varikartioilla
 nimi: Havainnointi värikartioilla
 vaihe: tekniikka
 alavaihe: havainnointi
-myos_alavaiheet: [vastaanotto]
 painopiste: Tilannekuvan hakeminen ennen pallon saamista ja päätös syöttösuunnasta sen perusteella
 ika: [U12, U13]
 kesto_min: 12

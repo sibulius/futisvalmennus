@@ -3,7 +3,6 @@ tunniste: syotto-kiintealle-hyokkaajalle-3v3
 nimi: Syöttö kiinteälle hyökkääjälle 3v3
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [avaaminen]
 kaistat: []
 pelin_keskus:
   tilanne: 3v3

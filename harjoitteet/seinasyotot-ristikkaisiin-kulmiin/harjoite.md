@@ -3,7 +3,6 @@ tunniste: seinasyotot-ristikkaisiin-kulmiin
 nimi: Seinäsyötöt ristikkäisiin kulmiin
 vaihe: alkulammittely
 alavaihe: pallollinen_lammittely
-myos_alavaiheet: [syottaminen, kuljettaminen]
 painopiste: Pallollinen lämmittely, jossa kuljettaja ja ristikkäisen kulman pelaaja pelaavat seinäsyötöt toisilleen yhdellä kosketuksella liikkeestä
 ika: []
 kesto_min: 10

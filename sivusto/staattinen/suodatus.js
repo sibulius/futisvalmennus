@@ -56,7 +56,7 @@
   function paivita(tallenna) {
     paivitaAlavaiheet();
     const a = arvot();
-    // Sama harjoite voi olla kahdessa ryhmässä (myos_alavaiheet): lasketaan tunnisteet.
+    // Sama harjoite voi olla useassa ryhmässä (esim. peliteot): lasketaan tunnisteet.
     const nakyvat = new Set();
     for (const k of kortit) {
       const nakyy = sopii(k.dataset, a);

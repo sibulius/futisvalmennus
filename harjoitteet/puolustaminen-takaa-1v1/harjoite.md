@@ -3,7 +3,6 @@ tunniste: puolustaminen-takaa-1v1
 nimi: Puolustaminen takaa 1v1
 vaihe: puolustaminen
 alavaihe: syvyyden_puolustaminen
-myos_alavaiheet: [prassaaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]

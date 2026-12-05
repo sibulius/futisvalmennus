@@ -3,7 +3,6 @@ tunniste: kasvavat-aallot-1v0-3v3
 nimi: Kasvavat aallot 1v0–3v3
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [viimeistely]
 pelin_keskus:
   tilanne: 3v3
   roolit: [1H, 2H, 3H]

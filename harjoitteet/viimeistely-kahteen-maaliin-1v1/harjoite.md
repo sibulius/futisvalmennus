@@ -3,7 +3,6 @@ tunniste: viimeistely-kahteen-maaliin-1v1
 nimi: Viimeistely kahteen maaliin 1v1
 vaihe: hyokkaaminen
 alavaihe: viimeistely
-myos_alavaiheet: [ohittaminen]
 kaistat: []
 pelin_keskus:
   tilanne: 1v1

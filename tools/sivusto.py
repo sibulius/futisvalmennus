@@ -161,9 +161,9 @@ def rakenna() -> int:
         s = yaml.safe_load(f)
     sn = Sanasto(s)
     harjoitteet = lue_harjoitteet(s)
-    # Pää- ja toissijaiset alavaiheet (myos_alavaiheet) sekä niiden vaiheet.
+    # Harjoitteen alavaihe ja vaihe listoina (suodatus ja ryhmittely käsittelevät listoja).
     for h in harjoitteet:
-        h["kaikki_alavaiheet"] = [h["alavaihe"]] + list(h.get("myos_alavaiheet") or [])
+        h["kaikki_alavaiheet"] = [h["alavaihe"]]
         h["kaikki_vaiheet"] = list(dict.fromkeys(sn.alavaiheet[a][0] for a in h["kaikki_alavaiheet"]))
         h["peliteot"] = sn.peliteot_alavaiheista(h["kaikki_alavaiheet"])
 

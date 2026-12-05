@@ -3,7 +3,6 @@ tunniste: syotto-kiintealle-hyokkaajalle-2v2
 nimi: Syöttö kiinteälle hyökkääjälle 2v2
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [avaaminen]
 kaistat: []
 pelin_keskus:
   tilanne: 2v2

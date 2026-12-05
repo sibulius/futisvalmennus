@@ -3,7 +3,6 @@ tunniste: suunnanmuutos-porrastettuihin-maaleihin-1v1
 nimi: Suunnanmuutos porrastettuihin maaleihin 1v1
 vaihe: hyokkaaminen
 alavaihe: murtautuminen
-myos_alavaiheet: [ohittaminen]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1H]

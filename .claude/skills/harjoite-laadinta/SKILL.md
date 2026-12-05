@@ -16,8 +16,7 @@ Kysy käyttäjältä puuttuvat tiedot, enintään yhdellä kysymyskierroksella:
 Jos käyttäjä antaa vapaan kuvauksen, päättele luokittelu ja näytä se hyväksyttäväksi.
 
 ## 3. Tarkista luokittelu
-- Yksi päävaihe ja yksi alavaihe. Jos harjoite opettaa selvästi myös toista
-  alavaihetta, lisää se `myos_alavaiheet`-kenttään (enintään 2) ja kerro siitä käyttäjälle.
+- Yksi päävaihe ja yksi alavaihe; toissijaisia alavaiheita ei merkitä.
 - Roolit kuuluvat vaiheen `sallitut_roolit`-listaan. Merkitse vain harjoittelevan
   puolen roolit (hyökkäämisessä 1H–3H, puolustamisessa 1P–3P); vastustajan rooleja ei merkitä.
   Siirtymissä tilanne on jo muuttunut: roolit ovat joko hyökkäyksen (1H) tai puolustuksen (1P).
