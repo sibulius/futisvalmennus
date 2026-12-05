@@ -7,7 +7,6 @@ myos_alavaiheet: [prassaaminen, vastahyokkays]
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]
-  vastaroolit: [1H]
 painopiste: Nopea lähtö painostamaan, jarrutus ja asettuminen niin, että yksi kolmesta maalista jää varjoon; riiston jälkeen nopea hyökkäys isoon maaliin
 ika: [U12, U13]
 kesto_min: 15

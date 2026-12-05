@@ -132,8 +132,8 @@ def tarkista_harjoite(polku: Path, fm: dict, s: dict, validoija) -> None:
         for r in roolit:
             if r not in sallitut:
                 virhe(p, f"rooli '{r}' ei ole sallittu vaiheessa '{fm['vaihe']}'")
-    if fm.get("vaihe") == "hyokkaaminen" and pk.get("vastaroolit"):
-        virhe(p, "hyökkäämisen harjoitteessa luetellaan vain hyökkäyksen roolit (ei vastarooleja)")
+    if fm.get("vaihe") in ("hyokkaaminen", "puolustaminen") and pk.get("vastaroolit"):
+        virhe(p, f"vaiheessa '{fm['vaihe']}' luetellaan vain oman puolen roolit (ei vastarooleja)")
     m = re.match(r"^(\d)v(\d)$", str(pk.get("tilanne", "")))
     if m:
         hyok, puol = int(m.group(1)), int(m.group(2))

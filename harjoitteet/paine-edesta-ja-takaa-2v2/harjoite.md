@@ -6,7 +6,6 @@ alavaihe: syvyyden_puolustaminen
 pelin_keskus:
   tilanne: 2v2
   roolit: [1P, 2P]
-  vastaroolit: [1H, 2H]
 painopiste: Edestä painostava puolustaja hidastaa, kunnes takaa tuleva ehtii pallon ja maalin väliin; parin kommunikointi siitä, kumpi ottaa pallollisen ja kumpi vapaan
 ika: [U12, U13]
 kesto_min: 15
