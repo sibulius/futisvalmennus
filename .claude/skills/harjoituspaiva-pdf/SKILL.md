@@ -60,16 +60,18 @@ Aikajako vuoron keston mukaan:
 Muilla kestoilla jaa samassa suhteessa: lämmittely ja orientaatio kumpikin n. 1/6, rastit loput.
 
 - Rastit päättyvät vuoron loppuun.
-- Sovita pankin kestot ja alueet paikkaan ja aikatauluun. Kerro muutokset alue-rivillä (esim. "Sali: 13 × 15 m (pankissa 18 × 15 m)").
+- Sovita pankin kestot ja alueet paikkaan ja aikatauluun. Kerro muutokset koostesivun Alue-rivillä (esim. "Sali: 13 × 15 m (pankissa 18 × 15 m)").
 - Jos maalivahteja on, sijoita kaksi rastille, jossa on iso maali; muut pelaavat ryhmissään.
 - Pallo mukana aina kun mahdollista.
 
 ## 4. Sisältösäännöt
 
-- **Älä kirjoita valmentajien nimiä tai tehtäviä** – valmentajat jakavat tehtävät erikseen. Harjoitesivulla näytetään vain tarvittava valmentajamäärä.
+- **Älä kirjoita valmentajien nimiä tai tehtäviä** – valmentajat jakavat tehtävät erikseen.
 - Älä listaa pelaajia tai tasoryhmien kokoonpanoja.
-- Kulku ja helpotus/vaikeutus pankista tiivistettynä. Avainasiat (1–3, lihavoitu alku) valitaan pankin valmennuspisteistä.
-- Lisää aina nämä osat, vaikka ne puuttuisivat pankista: Näkökulmat (Tekninen, Taktinen, Fyysinen, Psyykkinen + Puhesääntö), Kysymykset (3).
+- Tavoite pankin Tavoite-osiosta (tarvittaessa tiivistettynä). Kulku pankista tiivistettynä (enintään 5–6 kohtaa). Avainasiat (1–3, lihavoitu alku) valitaan pankin valmennuspisteistä.
+- Pelin keskus pankin `pelin_keskus`-kentästä muodossa "tilanne · roolit" (esim. "2v1 · 1H, 2H"); jätetään pois, jos harjoitteella ei ole sitä (tekniikka- ja oheisharjoitteet).
+- Lisää aina Kysymykset (3), vaikka ne puuttuisivat pankista.
+- Harjoitesivulle **ei** tule painopistettä, perustietoja (kesto, pelaajat, valmentajat, välineet, alue), näkökulmia eikä helpotusta ja vaikeutusta.
 - Terminologia: 1. puolustaja / 1P, "Pallo takaisin", "sisempi laitakaista".
 - Kerro vastauksessa käyttäjälle, mitkä kohdat ovat omia lisäyksiä tai arvauksia (esim. salin koko, kysymykset).
 
@@ -82,13 +84,17 @@ Muilla kestoilla jaa samassa suhteessa: lämmittely ja orientaatio kumpikin n. 1
 
 ## 6. Harjoitesivut
 
-Yksi sivu per harjoite: otsikko "Osa: Nimi" + aika, painopiste, vasemmalla kaavio ja Perustiedot (Kesto, Pelaajat, Valmentajat = määrä, Välineet, Alue), oikealla Kulku, Avainasiat, Näkökulmat, Kysymykset, Helpotus ja vaikeutus sekä pankin tunniste.
+Yksi sivu per harjoite, korttiasettelu:
+
+- **Otsikkopalkki** (sininen): osa (esim. "Rasti 1") ja harjoitteen nimi; oikeassa reunassa merkit pelin keskus (esim. "1v1 · 1P", vain jos on) ja kellonaika.
+- **Vasemmalla kortit** järjestyksessä: Tavoite (punainen), Kulku (sininen), Avainasiat pelaajille (vihreä), Kysymykset (keltainen).
+- **Oikealla** iso kaavio ja sen alla pankin tunniste.
 
 ## 7. PDF:n tuottaminen
 
 1. Kirjoita päivän tiedot tiedostoon `paiva.json` (rakenne alla).
 2. Kirjoita alla oleva skripti tiedostoon `paivasuunnitelma_pdf.py` ja aja: `pip install weasyprint cairosvg --break-system-packages` ja `python paivasuunnitelma_pdf.py paiva.json YYYY-JaksoN-Viikkonn-Pv.pdf`.
-3. Tarkista: `pdfinfo` → sivumäärä = 1 + harjoitteiden määrä. Jos sivuja on enemmän, harjoitesivu ei mahdu: tiivistä sen tekstiä (kulku, näkökulmat) tai pienennä kaavion `max-height`. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
+3. Tarkista: `pdfinfo` → sivumäärä = 1 + harjoitteiden määrä. Jos sivuja on enemmän, harjoitesivu ei mahdu: tiivistä sen tekstiä (tavoite, kulku) tai pienennä kaavion `max-height`. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
 4. Lähetä PDF käyttäjälle ja kerro lyhyesti tehdyt sovitukset.
 
 ### paiva.json
@@ -104,17 +110,14 @@ Yksi sivu per harjoite: otsikko "Osa: Nimi" + aika, painopiste, vasemmalla kaavi
      "ydin": "Harjoite tarkentuu myöhemmin", "alue_lyhyt": "Koko sali", "pelaajat_lyhyt": "Kaikki"},
     {"osa": "Rasti 1", "aika": "18.20–18.32", "nimi": "Alueen puolustaminen 1v1", "tunniste": "alueen-puolustaminen-1v1",
      "ydin": "Ohjaa sivurajalle, riistä virheestä", "alue_lyhyt": "16 × 8 m", "pelaajat_lyhyt": "7–9",
-     "painopiste": "...", "kaavio": "/polku/futisvalmennus/harjoitteet/alueen-puolustaminen-1v1/kaavio.png",
-     "kesto": "12 min: ...", "pelaajat": "7–9 (2 pelaa, muut vaihdossa)", "valmentajat": "1",
-     "valineet": "...", "alue": "16 × 8 m ...",
-     "kulku": ["..."], "avainasiat": ["<b>...</b> ..."],
-     "nakokulmat": [["Tekninen", "..."], ["Taktinen", "..."], ["Fyysinen", "..."], ["Psyykkinen", "..."], ["Puhesääntö", "..."]],
-     "kysymykset": ["...", "...", "..."], "helpotus": "...", "vaikeutus": "..."}
+     "kaavio": "/polku/futisvalmennus/harjoitteet/alueen-puolustaminen-1v1/kaavio.png",
+     "pelin_keskus": "1v1 · 1P", "tavoite": "...",
+     "kulku": ["..."], "avainasiat": ["<b>...</b> ..."], "kysymykset": ["...", "...", "..."]}
   ]
 }
 ```
 
-Osa ilman `tunniste`-kenttää näkyy vain koostesivulla (paikanvaraaja). Alatunnisteeseen joukkueen nimi vain, jos käyttäjä antaa sen; muuten pelkkä päivä.
+Osa ilman `tunniste`-kenttää näkyy vain koostesivulla (paikanvaraaja). `pelin_keskus` jätetään pois, jos harjoitteella ei ole sitä. Alatunnisteeseen joukkueen nimi vain, jos käyttäjä antaa sen; muuten pelkkä päivä.
 
 ### paivasuunnitelma_pdf.py
 
@@ -126,9 +129,8 @@ import json, sys, weasyprint
 CSS = """
 @page { size: A4 landscape; margin: 11mm 13mm 10mm 13mm;
   @bottom-right { content: "__ALA__ · s. " counter(page) "/" counter(pages); font: 7.5pt Arial; color: #666; } }
-body { font-family: Arial, Helvetica, sans-serif; font-size: 9.4pt; color: #111; line-height: 1.3; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 9.8pt; color: #111; line-height: 1.3; }
 h1 { color: #b91c1c; font-size: 17pt; margin: 0 0 1mm 0; }
-h2 { color: #1e3a8a; font-size: 10.5pt; margin: 2.6mm 0 1mm 0; }
 .sub { color: #333; font-size: 10pt; margin-bottom: 3mm; } .sub b { color: #1e3a8a; }
 table { border-collapse: collapse; width: 100%; }
 td, th { border: 1px solid #9ca3af; padding: 1.4mm 2mm; vertical-align: top; text-align: left; }
@@ -138,14 +140,22 @@ td, th { border: 1px solid #9ca3af; padding: 1.4mm 2mm; vertical-align: top; tex
 .kooste td.nimi { font-weight: bold; font-size: 11.5pt; color: #b91c1c; }
 .huom { margin-top: 3mm; font-size: 9pt; } .huom li { margin-bottom: 0.6mm; }
 .sivu { page-break-before: always; }
-.cols { display: flex; gap: 6mm; } .vasen { width: 44%; } .oikea { width: 56%; }
-.vasen img { max-width: 100%; max-height: 84mm; display: block; margin: 0 auto; border: 1px solid #ccc; }
-.perus td { font-size: 9pt; padding: 1mm 1.8mm; }
-.perus td:first-child { font-weight: bold; width: 24mm; background: #f3f4f6; }
-ol, ul { margin: 0; padding-left: 5mm; } li { margin-bottom: 0.5mm; }
-.nak td { font-size: 8.8pt; padding: 1mm 1.8mm; }
-.nak td:first-child { font-weight: bold; width: 20mm; background: #f3f4f6; }
-.lahde { font-size: 8pt; color: #555; margin-top: 1.5mm; }
+/* Harjoitesivu: otsikkopalkki, tekstit kortteina vasemmalla, kaavio oikealla */
+.palkki { background: #1e3a8a; color: #fff; padding: 3mm 4mm; border-radius: 2mm; display: flex; justify-content: space-between; align-items: center; margin-bottom: 3.5mm; }
+.palkki .osa { font-size: 9pt; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+.palkki .nimi { font-size: 17pt; font-weight: bold; }
+.merkit { white-space: nowrap; }
+.merkit span { display: inline-block; background: #fff; color: #1e3a8a; border-radius: 3mm; padding: 1mm 3mm; margin-left: 2mm; font-weight: bold; font-size: 9.5pt; }
+.merkit span.aika { background: #b91c1c; color: #fff; }
+.cols { display: flex; gap: 5mm; } .vasen { width: 52%; } .oikea { width: 48%; }
+.kortti { border: 1px solid #d1d5db; border-top: 4px solid #1e3a8a; border-radius: 1.5mm; padding: 2mm 3mm; margin-bottom: 3mm; background: #fff; }
+.kortti h3 { margin: 0 0 1mm 0; font-size: 10.5pt; color: #1e3a8a; text-transform: uppercase; letter-spacing: .04em; }
+.kortti.tav { border-top-color: #b91c1c; background: #fef2f2; } .kortti.tav h3 { color: #b91c1c; }
+.kortti.av { border-top-color: #16a34a; background: #f0fdf4; } .kortti.av h3 { color: #15803d; }
+.kortti.ky { border-top-color: #ca8a04; background: #fefce8; } .kortti.ky h3 { color: #a16207; }
+.oikea img { max-width: 100%; max-height: 150mm; display: block; margin: 0 auto; border-radius: 1.5mm; }
+ol, ul { margin: 0; padding-left: 5mm; } li { margin-bottom: 0.7mm; }
+.lahde { font-size: 8pt; color: #555; text-align: right; margin-top: 2mm; }
 """
 
 def li(xs): return "".join(f"<li>{x}</li>" for x in xs)
@@ -161,22 +171,18 @@ def kooste(p):
 <ul class="huom">{li(p.get('huomiot', []))}</ul>"""
 
 def sivu(o):
-    nak = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in o["nakokulmat"])
+    # Pelin keskus -merkki vain, jos harjoitteella on se (tekniikka- ja oheisharjoitteilla ei ole)
+    keskus = f"<span>{o['pelin_keskus']}</span>" if o.get("pelin_keskus") else ""
     return f"""<div class="sivu">
-<h1>{o['osa']}: {o['nimi']} <span style="font-size:10pt;color:#555;font-weight:normal">{o['aika']}</span></h1>
-<div class="sub"><b>Painopiste:</b> {o['painopiste']}</div>
+<div class="palkki"><div><div class="osa">{o['osa']}</div><div class="nimi">{o['nimi']}</div></div>
+ <div class="merkit">{keskus}<span class="aika">{o['aika']}</span></div></div>
 <div class="cols"><div class="vasen">
- <img src="file://{o['kaavio']}">
- <h2>Perustiedot</h2><table class="perus">
-  <tr><td>Kesto</td><td>{o['kesto']}</td></tr><tr><td>Pelaajat</td><td>{o['pelaajat']}</td></tr>
-  <tr><td>Valmentajat</td><td>{o['valmentajat']}</td></tr><tr><td>Välineet</td><td>{o['valineet']}</td></tr>
-  <tr><td>Alue</td><td>{o['alue']}</td></tr></table>
+ <div class="kortti tav"><h3>Tavoite</h3>{o['tavoite']}</div>
+ <div class="kortti"><h3>Kulku</h3><ol>{li(o['kulku'])}</ol></div>
+ <div class="kortti av"><h3>Avainasiat pelaajille</h3><ol>{li(o['avainasiat'])}</ol></div>
+ <div class="kortti ky"><h3>Kysymykset</h3><ul>{li(o['kysymykset'])}</ul></div>
 </div><div class="oikea">
- <h2 style="margin-top:0">Kulku</h2><ol>{li(o['kulku'])}</ol>
- <h2>Avainasiat pelaajille</h2><ol>{li(o['avainasiat'])}</ol>
- <h2>Näkökulmat</h2><table class="nak">{nak}</table>
- <h2>Kysymykset</h2><ul>{li(o['kysymykset'])}</ul>
- <h2>Helpotus ja vaikeutus</h2><div><b>Helpotus:</b> {o['helpotus']}<br><b>Vaikeutus:</b> {o['vaikeutus']}</div>
+ <img src="file://{o['kaavio']}">
  <div class="lahde">Harjoitepankki: {o['tunniste']}</div>
 </div></div></div>"""
 
