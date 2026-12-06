@@ -1,5 +1,5 @@
 ---
-name: "harjoitekaavio"
+name: "harjoitekaavio-piirto"
 description: "Piirrä jalkapalloharjoitteiden kenttäkaaviot yhtenäisellä tyylillä (tyyli D) SVG/PNG-kuviksi. Käytä aina, kun harjoitteeseen tarvitaan kaavio tai piirros."
 ---
 

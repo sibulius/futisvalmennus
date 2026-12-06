@@ -1,11 +1,11 @@
 ---
-name: "harjoitusviikko-pdf"
+name: "suunnitelma-viikko-pdf"
 description: "Laadi jalkapallojoukkueen harjoitusviikon suunnitelma harjoitepankista yhdeksi vaakasuuntaiseksi A4-PDF:ksi (viikon yhteenveto + jokainen harjoituspäivä omille sivuilleen). Käytä, kun pyydetään viikkosuunnitelmaa tai usean harjoituksen suunnitelmaa."
 ---
 
 # Harjoitusviikon suunnitelma PDF:ksi
 
-Tuottaa yhden vaakasuuntaisen A4-PDF:n: sivulla 1 viikon yhteenveto, sen jälkeen jokainen harjoituspäivä omilla sivuillaan samalla tavalla kuin `harjoituspaiva-pdf`-skill tekee (päivän koostesivu + harjoite per sivu). Harjoitteet haetaan **aina ensin harjoitepankista**.
+Tuottaa yhden vaakasuuntaisen A4-PDF:n: sivulla 1 viikon yhteenveto, sen jälkeen jokainen harjoituspäivä omilla sivuillaan samalla tavalla kuin `suunnitelma-paiva-pdf`-skill tekee (päivän koostesivu + harjoite per sivu). Harjoitteet haetaan **aina ensin harjoitepankista**.
 
 ## 1. Kysy lähtötiedot
 
@@ -48,15 +48,15 @@ git clone --depth 1 https://github.com/sibulius/futisvalmennus.git
 - Sovita harjoitteet päivän paikkaan: salissa pienemmät alueet, ison maalin rastit sinne, missä maalivahdit ovat.
 - Jos viikolla on ottelu, viimeinen harjoitus ennen ottelua on lyhyempi tai kevyempi.
 
-## 4. Laadi jokainen päivä harjoituspaiva-pdf:n säännöillä
+## 4. Laadi jokainen päivä suunnitelma-paiva-pdf:n säännöillä
 
-Lataa `harjoituspaiva-pdf`-skill, jos se on käytettävissä, ja noudata sen kohtia 3–6 jokaiselle päivälle. Tiivistettynä:
+Lataa `suunnitelma-paiva-pdf`-skill, jos se on käytettävissä, ja noudata sen kohtia 3–6 jokaiselle päivälle. Tiivistettynä:
 
 - **Rakenne:** Alkulämmittely (pallollinen; ilman kiinnitettyä harjoitetta paikanvaraaja "Pallollinen alkulämmittely – harjoite tarkentuu myöhemmin" ilman omaa sivua) → Orientaatio (tekniikka tai rooliin johdattava harjoite koko ryhmälle) → Rastit 1–3 (ryhmät kiertävät, rastien määrä = ryhmien määrä).
 - **Aikajako:** 60 min = 10 + 10 + 3 × 12 + 2 × 2 · 75 min = 12 + 12 + 3 × 15 + 2 × 3 · 90 min = 15 + 15 + 3 × 18 + 2 × 3. Muilla kestoilla lämmittely ja orientaatio n. 1/6 kumpikin, rastit loput. Rastit päättyvät vuoron loppuun.
 - Kerro alueen muutokset päivän koostesivun Alue-rivillä (esim. "Sali: 13 × 10 m (pankissa 18 × 15 m)").
 - Ei valmentajien nimiä tai tehtäviä (vain määrä), ei pelaajalistoja.
-- Harjoitesivu korttiasettelulla kuten harjoituspaiva-pdf:ssä: otsikkopalkki (osa, nimi, merkit pelin keskus ja kellonaika), vasemmalla kortit Tavoite (pankin Tavoite-osiosta), Kulku, Avainasiat (1–3, lihavoitu alku) ja Kysymykset (3), oikealla kaavio ja pankin tunniste. Pelin keskus ("1v1 · 1P") vain, jos harjoitteella on se. Ei painopistettä, perustietoja, näkökulmia eikä helpotusta ja vaikeutusta.
+- Harjoitesivu korttiasettelulla kuten suunnitelma-paiva-pdf:ssä: otsikkopalkki (osa, nimi, merkit pelin keskus ja kellonaika), vasemmalla kortit Tavoite (pankin Tavoite-osiosta), Kulku, Avainasiat (1–3, lihavoitu alku) ja Kysymykset (3), oikealla kaavio ja pankin tunniste. Pelin keskus ("1v1 · 1P") vain, jos harjoitteella on se. Ei painopistettä, perustietoja, näkökulmia eikä helpotusta ja vaikeutusta.
 - Terminologia: 1. puolustaja / 1P, "Pallo takaisin", "sisempi laitakaista".
 
 ## 5. Viikon yhteenveto (sivu 1)
@@ -108,7 +108,7 @@ Lataa `harjoituspaiva-pdf`-skill, jos se on käytettävissä, ja noudata sen koh
 }
 ```
 
-Jokaisen päivän kentät `otsikko` … `osat` ovat samat kuin harjoituspaiva-pdf:n `paiva.json`:ssa; `lyhyt`, `aika_paikka`, `pelaajat_lyhyt` ja `painopiste_lyhyt` näkyvät viikon yhteenvedossa. Osa ilman `tunniste`-kenttää näkyy vain koosteissa. `pelin_keskus` jätetään pois, jos harjoitteella ei ole sitä. Alatunniste vaihtuu sivuittain päivän mukaan. Joukkueen nimi alatunnisteeseen vain, jos käyttäjä antaa sen.
+Jokaisen päivän kentät `otsikko` … `osat` ovat samat kuin suunnitelma-paiva-pdf:n `paiva.json`:ssa; `lyhyt`, `aika_paikka`, `pelaajat_lyhyt` ja `painopiste_lyhyt` näkyvät viikon yhteenvedossa. Osa ilman `tunniste`-kenttää näkyy vain koosteissa. `pelin_keskus` jätetään pois, jos harjoitteella ei ole sitä. Alatunniste vaihtuu sivuittain päivän mukaan. Joukkueen nimi alatunnisteeseen vain, jos käyttäjä antaa sen.
 
 ### viikkosuunnitelma_pdf.py
 

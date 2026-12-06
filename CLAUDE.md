@@ -17,9 +17,10 @@ harjoitteet/
 .claude/skills/
   harjoite-laadinta/        # uuden harjoitteen laatiminen
   harjoituspaiva-kokoaminen/# harjoituspäivän kokoaminen pankista
-  harjoitekaavio/           # kenttäkaaviot (tyyli D)
-  harjoituspaiva-pdf/       # harjoituspäivän suunnitelma A4-PDF:ksi
-  harjoitusviikko-pdf/      # harjoitusviikon suunnitelma A4-PDF:ksi
+  harjoitekaavio-piirto/    # kenttäkaaviot (tyyli D)
+  suunnitelma-paiva-pdf/    # harjoituspäivän suunnitelma A4-PDF:ksi
+  suunnitelma-viikko-pdf/   # harjoitusviikon suunnitelma A4-PDF:ksi
+  suunnitelma-jakso-pdf/    # usean viikon harjoitusjakso A4-PDF:ksi
 schema/harjoite.schema.json # frontmatterin rakenne
 tools/tarkista.py           # tarkistus (ajetaan myös GitHub Actionsissa)
 tools/kaavio.py             # kaaviokirjasto (tyyli D)
@@ -37,7 +38,7 @@ sivusto/                    # sivuston pohjat (Jinja2), tyylit ja suodatus-JS
   väliviivoilla (esim. `syottopeli-4v4-2`). Tunniste ei muutu julkaisun jälkeen,
   koska harjoituspäivät viittaavat siihen.
 - Uusi harjoite tehdään `harjoite-laadinta`-skillillä ja pohjasta `harjoitteet/_malli/`.
-- Kaaviot piirretään harjoitekaavio-skillillä (tyyli D), roolit merkitään
+- Kaaviot piirretään harjoitekaavio-piirto-skillillä (tyyli D), roolit merkitään
   lyhenteillä 1H–3H ja 1P–3P, kaistat lyhenteillä VLK, VSLK, KK, OSLK, OLK.
   Tässä repossa kaavio tallennetaan harjoitteen kansioon nimellä `kaavio.svg`
   (ei skillin oletuspolkuun `kaaviot/NN-nimi.svg`). Käytä kirjastoa

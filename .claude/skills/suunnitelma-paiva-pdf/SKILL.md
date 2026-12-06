@@ -1,5 +1,5 @@
 ---
-name: "harjoituspaiva-pdf"
+name: "suunnitelma-paiva-pdf"
 description: "Laadi jalkapallojoukkueen harjoituspäivän suunnitelma harjoitepankin harjoitteista vaakasuuntaiseksi A4-PDF:ksi (koostesivu + harjoite per sivu). Käytä, kun pyydetään harjoitusta tai päiväsuunnitelmaa."
 ---
 
