@@ -94,7 +94,7 @@ Yksi sivu per harjoite, korttiasettelu:
 
 1. Kirjoita päivän tiedot tiedostoon `paiva.json` (rakenne alla).
 2. Kirjoita alla oleva skripti tiedostoon `paivasuunnitelma_pdf.py` ja aja: `pip install weasyprint cairosvg --break-system-packages` ja `python paivasuunnitelma_pdf.py paiva.json YYYY-JaksoN-Viikkonn-Pv.pdf`.
-3. Tarkista: `pdfinfo` → sivumäärä = 1 + harjoitteiden määrä. Jos sivuja on enemmän, harjoitesivu ei mahdu: tiivistä sen tekstiä (kulku, näkökulmat) tai pienennä kaavion `max-height`. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
+3. Tarkista: `pdfinfo` → sivumäärä = 1 + harjoitteiden määrä. Jos sivuja on enemmän, harjoitesivu ei mahdu: tiivistä sen tekstiä (tavoite, kulku) tai pienennä kaavion `max-height`. Renderöi sivut (`pdftoppm -r 50 -png`) ja katso ne itse.
 4. Lähetä PDF käyttäjälle ja kerro lyhyesti tehdyt sovitukset.
 
 ### paiva.json
