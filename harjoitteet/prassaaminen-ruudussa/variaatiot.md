@@ -1,11 +1,12 @@
 # Prässääminen ruudussa – variaatiot
 
 ## Helpotukset
-- Pienempi ruutu (10 × 10 m), jolloin prässäysmatka on lyhyempi.
+- Isompi ruutu (10 × 10 m), jolloin vastaanottajalla ja prässääjällä on
+  enemmän aikaa.
 - Valmentaja kertoo etukäteen, kumpaan kulmaan syötetään.
 
 ## Vaikeutukset
-- Isompi ruutu (15 × 15 m), jolloin prässääjän pitää jarruttaa kovemmasta vauhdista.
+- Pienempi ruutu (6 × 6 m), jolloin toiminta on vielä nopeampaa.
 - Prässääjä ohjaa liikkeellään seuraavan syötön haluttuun suuntaan: hän
   tulee kaarevasti ja sulkee syöttölinjan toiseen viereiseen kulmaan, jolloin
   vastaanottaja syöttää avoimeen kulmaan. Sen kulman ristikkäisen kulman
