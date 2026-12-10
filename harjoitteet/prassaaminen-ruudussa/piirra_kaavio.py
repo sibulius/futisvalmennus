@@ -6,7 +6,7 @@ TAMA = Path(__file__).resolve().parent
 sys.path.insert(0, str(TAMA.parents[1] / "tools"))
 from kaavio import Kaavio  # noqa: E402
 
-# Alue 18 × 18 m; keskellä 12 × 12 m:n ruutu, jono jokaisessa kulmassa.
+# Alue 18 × 18 m; keskellä ruutu (8 × 8 m, kaaviossa väljemmin), jono jokaisessa kulmassa.
 
 
 def nro(x, y, n):
@@ -19,7 +19,7 @@ def nro(x, y, n):
 k = Kaavio(18, 18, "Prässääminen ruudussa")
 for x, y in [(3, 3), (15, 3), (3, 15), (15, 15)]:
     k.cone(x, y, "corner")
-k.text(9, 2.3, "12 m")
+k.text(9, 2.3, "8 m")
 k.p(2.2, 15.8, "A")                                # syöttäjä
 k.p(1.1, 16.9, "B")                                # seuraava prässääjä
 k.ball(3.0, 15.2)

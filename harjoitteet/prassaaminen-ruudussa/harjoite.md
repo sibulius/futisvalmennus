@@ -20,7 +20,8 @@ syötön aikana, jarrutus lyhyin askelin, matala sivuttainen asento ja
 vastaanottajan ohjaaminen haluttuun suuntaan.
 
 ## Järjestelyt
-- 12 × 12 m:n ruutu, kartio jokaisessa kulmassa.
+- 8 × 8 m:n ruutu, kartio jokaisessa kulmassa. Pieni ruutu pitää
+  toiminnan nopeana: prässäysmatka on lyhyt ja vastaanottajalla on vähän aikaa.
 - Jono jokaisessa kulmassa, 2–3 pelaajaa jonossa. Isommalle ryhmälle tehdään
   toinen ruutu viereen.
 - Pallo yhden kulman ensimmäisellä pelaajalla, varapalloja kulmien taakse.

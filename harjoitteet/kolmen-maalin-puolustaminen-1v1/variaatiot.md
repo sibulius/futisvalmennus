@@ -14,3 +14,5 @@
 
 ## Esiharjoite
 - Läpimurto pikkumaaleihin 1v1: sama asetelma kahdella pikkumaalilla.
+- Kahden maalin puolustaminen 1v1: pienempi alue ja kaksi maalia, jolloin
+  tilanteet ovat nopeampia ja suunnan valinta selkeämpi.
