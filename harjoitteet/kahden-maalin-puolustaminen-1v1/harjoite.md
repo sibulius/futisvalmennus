@@ -18,11 +18,11 @@ valineet: [pallot, kartiot, liivit, iso maali]
 ![Kahden maalin puolustaminen 1v1](kaavio.svg)
 
 ## Tavoite
-Puolustaja oppii lähtemään nopeasti painostamaan, jarruttamaan ennen
-kaksinkamppailua ja asettumaan niin, että toinen kahdesta maalista jää
-varjoon, sekä ohjaamaan hyökkääjän sitä kohti. Pieni alue ja kaksi maalia
-pitävät tilanteet nopeina ja pakottavat puolustajan valitsemaan suunnan.
-Riiston jälkeen puolustaja hyökkää nopeasti isoon maaliin.
+Puolustaja oppii lähtemään prässäämään heti oman syötön jälkeen ja
+jarruttamaan ennen kaksinkamppailua. Puolustaja yrittää jättää toisen maalin
+varjoon ja ohjata hyökkääjän pallon kanssa yli sivurajan niin, ettei
+hyökkääjä pääse maalintekoon. Riiston jälkeen puolustaja hyökkää nopeasti
+isoon maaliin.
 
 ## Järjestelyt
 - Alue 14 × 12 m (päädystä päätyyn 14 m, leveys 12 m).
