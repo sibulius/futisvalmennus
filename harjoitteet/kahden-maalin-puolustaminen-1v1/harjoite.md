@@ -6,7 +6,7 @@ alavaihe: syvyyden_puolustaminen
 pelin_keskus:
   tilanne: 1v1
   roolit: [1P]
-painopiste: Nopea lähtö painostamaan, jarrutus ja asettuminen niin, että toinen kahdesta maalista jää varjoon; riiston jälkeen nopea hyökkäys isoon maaliin
+painopiste: Nopea lähtö prässäämään oman syötön jälkeen, jarrutus ja asettuminen niin, että toinen kahdesta maalista jää varjoon; riiston jälkeen nopea hyökkäys isoon maaliin
 ika: [U12, U13]
 kesto_min: 15
 pelaajat: 6
@@ -18,19 +18,18 @@ valineet: [pallot, kartiot, liivit, iso maali]
 ![Kahden maalin puolustaminen 1v1](kaavio.svg)
 
 ## Tavoite
-Puolustaja oppii lähtemään nopeasti painostamaan, jarruttamaan ennen
-kaksinkamppailua ja asettumaan niin, että toinen kahdesta maalista jää
-varjoon, sekä ohjaamaan hyökkääjän sitä kohti. Pieni alue ja kaksi maalia
-pitävät tilanteet nopeina ja pakottavat puolustajan valitsemaan suunnan.
-Riiston jälkeen puolustaja hyökkää nopeasti isoon maaliin.
+Puolustaja oppii lähtemään prässäämään heti oman syötön jälkeen ja
+jarruttamaan ennen kaksinkamppailua. Puolustaja yrittää jättää toisen maalin
+varjoon ja ohjata hyökkääjän sivurajasta yli tai riistää pallon hyökkääjältä
+vastahyökkäystä varten.
 
 ## Järjestelyt
 - Alue 14 × 12 m (päädystä päätyyn 14 m, leveys 12 m).
 - Toisessa päädyssä on iso maali. Vastakkaisessa päässä kummallakin
   sivurajalla on päädyn lähellä noin 3 m leveä kartiomaali. Päädyn keskellä
   ei ole maalia.
-- Hyökkääjät jonottavat palloineen ison maalin vieressä ja puolustajat
-  vastakkaisen päädyn takana. Valmentaja seisoo sivurajalla palloineen.
+- Hyökkääjät jonottavat ison maalin vieressä ja puolustajat palloineen
+  vastakkaisen päädyn takana. Valmentaja seisoo sivurajalla varapalloineen.
 - 3–6 pelaajaa per suorituspaikka. Pieniä alueita mahtuu useita rinnakkain,
   jolloin jonot pysyvät lyhyinä. Jos isoja maaleja ei ole tarpeeksi, ison
   maalin tilalla voi käyttää pikkumaalia.
@@ -38,9 +37,9 @@ Riiston jälkeen puolustaja hyökkää nopeasti isoon maaliin.
   palloja.
 
 ## Kulku
-1. Hyökkääjä lähtee omasta aloitteestaan pallon kanssa ison maalin edestä.
-   Puolustaja lähtee samalla hetkellä päädyn keskeltä ja spurttaa
-   painostamaan.
+1. Puolustaja syöttää pallon päädyn keskeltä hyökkääjälle, joka odottaa
+   ison maalin edessä. Heti syötön jälkeen puolustaja spurttaa prässäämään.
+   Hyökkääjä ottaa pallon haltuun ja lähtee hyökkäämään.
 2. Hyökkääjä yrittää kuljettaa pallon jommankumman sivurajan kartiomaalin
    läpi.
 3. Puolustaja yrittää estää maalin ja voittaa pallon. Riistosta hän saa
@@ -54,7 +53,8 @@ Riiston jälkeen puolustaja hyökkää nopeasti isoon maaliin.
 
 ## Valmennuspisteet
 Valitaan 1–2 kerrallaan.
-- **1P:** spurtti painostamaan heti, kun hyökkääjä lähtee liikkeelle.
+- **1P:** syötä maata pitkin hyökkääjälle ja spurttaa prässäämään heti
+  syötön jälkeen – pallon kulkiessa.
 - **1P:** jarrutus ja matala asento ennen kaksinkamppailua, ettei hyökkääjä
   pääse ohi yhdellä liikkeellä.
 - **1P:** asetu niin, että toinen maali jää varjoon, ja ohjaa hyökkääjä
