@@ -20,9 +20,8 @@ valineet: [pallot, kartiot, liivit, iso maali]
 ## Tavoite
 Puolustaja oppii lähtemään prässäämään heti oman syötön jälkeen ja
 jarruttamaan ennen kaksinkamppailua. Puolustaja yrittää jättää toisen maalin
-varjoon ja ohjata hyökkääjän pallon kanssa yli sivurajan niin, ettei
-hyökkääjä pääse maalintekoon. Riiston jälkeen puolustaja hyökkää nopeasti
-isoon maaliin.
+varjoon ja ohjata hyökkääjän sivurajasta yli tai riistää pallon hyökkääjältä
+vastahyökkäystä varten.
 
 ## Järjestelyt
 - Alue 14 × 12 m (päädystä päätyyn 14 m, leveys 12 m).
